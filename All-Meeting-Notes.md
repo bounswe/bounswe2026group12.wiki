@@ -6,5 +6,5 @@
 
 ### Past Meetings
 
-* [[Meeting 1 - Introduction]]
+* [[Meeting 01 - Introduction]]
 
