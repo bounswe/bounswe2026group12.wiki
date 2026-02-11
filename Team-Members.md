@@ -1,7 +1,7 @@
 # 👨‍🍳 Meet the Team
 
 ## Team Summary
-**Group Number:** <Group 12>
+**Group Number:** Group 12
 **Project Name:** Cross-Generational Recipe & Food Heritage Platform
 
 ---
