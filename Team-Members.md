@@ -9,10 +9,10 @@
 ## 👥 Members
 
 ### 1. <Mustafa Ocak>
-<img src="https://github.com/<mustafaocakxyz>.png" width="100" height="100" align="left" style="margin-right: 20px;">
+<img src="https://github.com/mustafaocakxyz.png" width="100" height="100" align="left" style="margin-right: 20px;">
 
 **Role:** Lead of Operations
-**GitHub:** [@<mustafaocakxyz>](https://github.com/<mustafaocakxyz>)
+**GitHub:** [@mustafaocakxyz](https://github.com/mustafaocakxyz)
 **Email:** <mustafa.ocak1@std.bogazici.edu.tr>
 
 **Bio:**
