@@ -13,10 +13,10 @@
 
 **Role:** Lead of Operations
 **GitHub:** [@mustafaocakxyz](https://github.com/mustafaocakxyz)
-**Email:** <mustafa.ocak1@std.bogazici.edu.tr>
+**Email:** mustafa.ocak1@std.bogazici.edu.tr
 
 **Bio:**
-<Short bio: e.g., Senior CS student with a focus on Natural Language Processing. Experienced in Python and API design.>
+Senior CS student, entrepreneur and money enthusiast.
 
 **Project Responsibilities:**
 * Leading the meetings and general communication.
