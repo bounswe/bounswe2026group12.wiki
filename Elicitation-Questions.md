@@ -55,6 +55,8 @@ Should users retain ownership and editing control of content?
 * Should ingredient quantities automatically scale if a user changes the number of servings, or would that interfere with the "handful/pinch" style of traditional cooking?
 * Is an Offline Mode required to allow users to access their saved recipes in areas with poor internet or to avoid screen-timeout while cooking?
 * Should search and discovery be influenced by a cultural calendar (e.g., suggesting specific recipes during Ramadan, Passover, or local harvest festivals) and have Seasonal & Event Tagging?
+* Should there be an option to follow other users?
+*Should there be a rating system for recipes?
 
 
 ## Ahmet Akdağ's Questions
