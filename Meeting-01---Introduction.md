@@ -3,9 +3,9 @@
 **Date:** 12th February 2026
 
 ### Participants
-* [ ] Mustafa Ocak
-* [ ] Ahmet Akdağ
-* [ ] Uygar Apan
+* [x] Mustafa Ocak
+* [*] Ahmet Akdağ
+* [-] Uygar Apan
 * [ ] Ege Uslu
 * [ ] Mustafa Çağan İslam
 * [ ] Ufuk Altunbulak
