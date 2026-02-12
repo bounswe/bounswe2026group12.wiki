@@ -45,7 +45,7 @@
 
 ### Emirhan Şimşek
 * Created my personal Wiki page [Issue #17](https://github.com/bounswe/bounswe2026group12/issues/17)
-* Discussed elicitation questions with my friends, suggested questions and wrote to the wiki page. We will ask the questions [Issue #31](https://github.com/bounswe/bounswe2026group12/issues/31)
+* Discussed elicitation questions with my team mates, suggested questions and wrote to the wiki page. We will ask the questions [Issue #31](https://github.com/bounswe/bounswe2026group12/issues/31)
 
 
 ### Uygar Apan 
