@@ -1,7 +1,7 @@
 ## About Me
 <img src="https://github.com/user-attachments/assets/ad167be3-47cf-4c3f-9086-c28091a795e1" width="200" />
 
-## 👋 Introduction
+## Introduction
 Hi, I'm **Emirhan Şimşek**. I'm currently pursuing a double major in Computer Engineering and Industrial Engineering at **Boğaziçi University**. 
 
 I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful.
