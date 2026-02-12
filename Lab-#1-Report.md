@@ -26,8 +26,8 @@
 ### Mustafa Ocak
 * Created my personal wikipage [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
 * Decided on elicitation questions with my team [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
-* Create Non-Collapsible Meeting Section in Sidebar [#23] (https://github.com/bounswe/bounswe2026group12/issues/23).
-* Create meeting template and add first meeting report [#15] (https://github.com/bounswe/bounswe2026group12/issues/15).
+* Create Non-Collapsible Meeting Section in Sidebar [#23](https://github.com/bounswe/bounswe2026group12/issues/23).
+* Create meeting template and add first meeting report [#15](https://github.com/bounswe/bounswe2026group12/issues/15).
 
 ### Ufuk Altunbulak
 * Created my personal Wiki page [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
