@@ -3,13 +3,6 @@
 ---
 
 <details open>
-  <summary><b>👥 Team</b></summary>
-
-  * [[Team Members]]
-  * [[Roles & Responsibilities]]
-</details>
-
-<details open>
   <summary><b>📄 Documentation</b></summary>
 
   * [[Project Brief]]
@@ -38,7 +31,7 @@
 **Who We Are**
 
 <details>
-  <summary>Click to see team members</summary>
+  <summary>Team Members</summary>
 
   * [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
   * [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
