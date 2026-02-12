@@ -120,7 +120,7 @@ Should users retain ownership and editing control of content?
 * Will there be a reporting system for users to flag app misuse or inappropriate content?
 * What information should be displayed in the user profile tab?
 
-## Ufuk Altunbulak's Question,
+## Ufuk Altunbulak's Question
 
 * What are roles cooks and learners just? maybe admin
 * What platforms must serve the project web mobile desktop
