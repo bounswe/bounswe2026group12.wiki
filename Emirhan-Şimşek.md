@@ -8,14 +8,14 @@ I'm excited to contribute to this project, learn new technologies, and collabora
 
 ---
 
-## 🛠 Skills
+## Skills
 * **Languages:** Java, C++, Python
 * **Technologies:** SQL, Solidity, Git
 * **Interests:** Backend Development, Game Dev, AI
 
 ---
 
-### 📬 Contact
+### Contact
 * **Email:** emirhan.simsek@std.bogazici.edu.tr
 * **GitHub:** [@username]https://github.com/Emirhan777
 * **LinkedIn:** [In/YourName]https://www.linkedin.com/in/emirhan-%C5%9Fim%C5%9Fek-717a93166/
