@@ -61,3 +61,16 @@ Who moderates inaccurate or inappropriate content?
 Can users report content?
 
 Should users retain ownership and editing control of content?
+## Uygar Apan's Questions 
+
+### User Interaction & Social Dynamics
+* Should there be a "Verified Authentic" badge for recipes that are peer-reviewed by other members?
+* Can there be collaborative editing option for recipes (ie. multiple contributors)?
+* How should the system handle a user’s profile and private recipes after a long period of inactivity or in the event of their passing?
+
+### Instructional Design
+* Should the recipe template require "success state" photos for specific steps (e.g., "The sauce should look this dark") to assist learners?
+* Should the app provide an integrated multi-timer for recipes that involve complex, overlapping steps?
+* Should ingredient quantities automatically scale if a user changes the number of servings, or would that interfere with the "handful/pinch" style of traditional cooking?
+* Is an Offline Mode required to allow users to access their saved recipes in areas with poor internet or to avoid screen-timeout while cooking?
+* Should search and discovery be influenced by a cultural calendar (e.g., suggesting specific recipes during Ramadan, Passover, or local harvest festivals) and have Seasonal & Event Tagging?
