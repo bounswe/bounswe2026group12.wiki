@@ -55,3 +55,7 @@ Is multilingual support required immediately?
 
 App pages
 Should we have a page where we show trending recipes, stories etc.?
+
+Who moderates inaccurate or inappropriate content?
+
+Can users report content?
