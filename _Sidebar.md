@@ -1,9 +1,7 @@
 ### 🏠 [[Home]]
 
-**Who We Are**
-
 <details>
-  <summary>Team Members</summary>
+  <summary> 👤 Team Members</summary>
 
   * [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
   * [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
