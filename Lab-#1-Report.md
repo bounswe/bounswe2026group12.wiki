@@ -22,4 +22,6 @@
 ---
 
 ## **Individual Contributions**
-
+### Ahmet Ayberk Durak
+* Created my personal wikipage.
+* Decided on elicitation questions with my team
