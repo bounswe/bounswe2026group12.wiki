@@ -15,6 +15,10 @@
   * [Ege Uslu](https://github.com/bounswe/bounswe2026group12/wiki/Ege-Uslu)
 </details>
 
+### 📅 Weekly Meetings
+* [[Meeting 01 - Introduction]]
+* [[All Meeting Notes]]
+
 ---
 
 <details open>
@@ -32,12 +36,6 @@
   * [[Elicitation Questions]]
 </details>
 
-<details open>
-  <summary><b>📅 Weekly Meetings</b></summary>
-
-  * [[Meeting 01 - Introduction]]
-  * [[All Meeting Notes]]
-</details>
 
 <details open>
   <summary><b>🛠️ Templates</b></summary>
