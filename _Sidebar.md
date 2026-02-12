@@ -32,7 +32,7 @@
   <summary><b>📄 Documentation</b></summary>
 
   * [[Project Brief]]
-  * [[Requirements Specification]]
+  * [[Requirements]]
   * [[Elicitation Questions]]
 </details>
 
