@@ -1,22 +1,21 @@
 ## About Me
 
-<img src="https://github.com/user-attachments/assets/546a031e-7629-41d8-bd09-f50a89da0567" width="200" />
-
 ## 👋 Introduction
-Hi, I'm **[Your Nickname/Name]**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
+Hi, I'm **Uygar Apan**. I'm currently a senior student of Computer Engineering at **Boğaziçi University**. 
 
-[A few sentences about your motivation: e.g., "I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful."]
+This term I am excited to work with a large team on our project. 
 
 ---
 
 ## 🛠 Skills
-* **Languages:** [e.g., Java, C++, Python]
-* **Technologies:** [e.g., SQL, Solidity, Git]
-* **Interests:** [e.g., Backend Development, Game Dev, AI]
+* **Languages:** Python, C#
+* **Technologies:** SQL, Unity
+* **Interests:** Backend Development, Game Dev, Design
 
 ---
 
 ### 📬 Contact
-* **Email:** [yourname@example.com]
-* **GitHub:** [@username](https://github.com/yourusername)
-* **LinkedIn:** [In/YourName](https://www.linkedin.com/in/yourprofile)
+* **Email:** uygarapan@gmail.com
+
+* **GitHub:** [@roboticrustacean](https://github.com/roboticrustacean)
+* **LinkedIn:** [In/UygarApan](https://www.linkedin.com/in/uygar-apan)
