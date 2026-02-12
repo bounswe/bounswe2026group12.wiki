@@ -107,7 +107,6 @@ Should users retain ownership and editing control of content?
 * Should there be an option to follow other users?
 *Should there be a rating system for recipes?
 
-
 ## Ahmet Akdağ's Questions
 
 * What should be displayed on the app's landing page? What should learners see versus what should cooks see?
@@ -120,6 +119,18 @@ Should users retain ownership and editing control of content?
 * What interaction buttons should be available for posts (e.g., like, dislike, comment, share, etc.)?
 * Will there be a reporting system for users to flag app misuse or inappropriate content?
 * What information should be displayed in the user profile tab?
+
+## Ufuk Altunbulak's Question,
+
+* What are roles cooks and learners just? maybe admin
+* What platforms must serve the project web mobile desktop
+* Will they upload content themselves, or will there be a "proxy" user (e.g., a grandchild or volunteer) recording and uploading for them?
+* What input formats must we support?
+* How should the system handle "grandma measurements" (e.g., "a handful," "season until it smells right")? Do we leave them as text, or attempt to convert them to standard metric/imperial units?
+* How is the "mealtime story" attached to the recipe? Is it a mandatory field? Is it text, audio, or video?
+* What rules govern substitutions?
+* How do matches occur?
+
 
 ## Mustafa Çağan İslam's Questions
 
