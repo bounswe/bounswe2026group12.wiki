@@ -22,6 +22,13 @@
 ---
 
 ## **Individual Contributions**
+
+### Ufuk Altunbulak
+* Created my personal wikipage [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
+* Prepare elicitation questions to ask the asistants [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
+
 ### Ahmet Ayberk Durak
 * Created my personal wikipage [#20](https://github.com/bounswe/bounswe2026group12/issues/20).
 * Decided on elicitation questions with my team [#33](https://github.com/bounswe/bounswe2026group12/issues/33).
+
+
