@@ -1,22 +1,27 @@
 ## About Me
 
-<img src="https://github.com/user-attachments/assets/546a031e-7629-41d8-bd09-f50a89da0567" width="200" />
+![IMG_5321](https://github.com/user-attachments/assets/5caa02eb-debb-46f4-940b-9eec1098f441)
+
+
 
 ## 👋 Introduction
-Hi, I'm **[Your Nickname/Name]**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
+Hi, I'm **Mustafa Cagan Islam**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
 
-[A few sentences about your motivation: e.g., "I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful."]
+I build software and enjoy turning ideas into real products.
+I’m currently improving my skills through hands-on projects like this.
+Excited to contribute, learn, and ship something solid with the team.
+
 
 ---
 
 ## 🛠 Skills
-* **Languages:** [e.g., Java, C++, Python]
-* **Technologies:** [e.g., SQL, Solidity, Git]
-* **Interests:** [e.g., Backend Development, Game Dev, AI]
+* **Languages:** Java, C, C++, Python, HTML
+* **Technologies:** SQL, Git
+* **Interests:** Social Media Development, App development, Entrepreneurship, AI.
 
 ---
 
 ### 📬 Contact
-* **Email:** [yourname@example.com]
-* **GitHub:** [@username](https://github.com/yourusername)
-* **LinkedIn:** [In/YourName](https://www.linkedin.com/in/yourprofile)
+* **Email:** caganislam@gmail.com
+* **GitHub:** https://github.com/CaganIslam
+* **LinkedIn:** www.linkedin.com/in/mustafacaganislam
