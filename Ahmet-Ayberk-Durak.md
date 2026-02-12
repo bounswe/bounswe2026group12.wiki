@@ -16,5 +16,5 @@ Hi, I'm **Ahmet Ayberk Durak**. I'm currently studying Computer Engineering at *
 
 ### 📬 Contact
 * **Email:** [ahmetayberdurak@gmail.com]
-* **GitHub:** [@username](https://github.com/durakahmetayberk)
-* **LinkedIn:** [In/YourName](https://www.linkedin.com/in/durakahmetayberk)
+* **GitHub:** [@durakahmetayberk](https://github.com/durakahmetayberk)
+* **LinkedIn:** [In/durakahmetayberk](https://www.linkedin.com/in/durakahmetayberk)
