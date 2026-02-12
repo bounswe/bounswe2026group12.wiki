@@ -2,6 +2,52 @@
 
 ## Final Collection of Questions
 
+# ❓ Consolidated Elicitation Questions
+
+### 👤 User Roles & Privacy
+* What are the specific requirements to become a "Cook"? Should there be an evaluation or approval process?
+* Who legally owns the recipe once uploaded? Do users retain full control?
+* How should the system handle a user’s profile and recipes after long inactivity or in the event of their passing?
+* Should recipes be public by default, or can they be private/shared only with family?
+* What accessibility barriers might prevent an elderly cook from using the platform independently?
+
+### 🍲 Recipe Data & Structure
+* What is the minimum definition of a recipe? (e.g., Is a simple drink a recipe? Are stories required?)
+* Should recipes enforce structured fields (e.g., specific unit selection), or allow free-form description?
+* How exactly should the system handle and convert informal measurements like "a pinch," "a handful," or "a tea glass"?
+* Do users prefer typing instructions, speaking (audio), or recording video?
+* Should there be "success state" photos required for specific steps?
+* How will the system translate specialized cooking terms that have no direct equivalent in other languages?
+
+### 🔍 Search & Discovery
+* Do users primarily search by dish name, region/culture, or by **ingredients they currently have at home**?
+* Should the platform include a "Trending" or "Popular" page?
+* Should discovery be influenced by a cultural calendar (e.g., suggestions for Ramadan, Passover, or harvest festivals)?
+* Should stories be tied to specific geographic locations (villages, cities)?
+
+### ⚙️ Logic & Cooking Tools
+* How should the platform handle recipe scaling? (Does doubling the servings linearly double the ingredients, or does that break the "handful" logic?)
+* What criteria determine if a modern ingredient is an acceptable substitute for a rare traditional one?
+* Is an **Offline Mode** required for kitchens with poor internet?
+* Is an integrated multi-timer needed for recipes with overlapping steps?
+
+### 💬 Social & Community
+* How will the platform reconcile three different versions of the "same" family recipe? (Collaborative editing vs. distinct entries?)
+* Should there be a "Verified Authentic" badge for peer-reviewed recipes?
+* Will there be a direct chat or Q&A mechanism between Learners and Cooks?
+* What social interactions are required (Like, Rate, Comment, Share, Follow)?
+* Should we support audio-based stories and comments to assist users with lower literacy or vision?
+
+### 🛡️ Moderation & Safety
+* Who moderates content?
+* Is there a reporting system for inappropriate content?
+* How should the platform handle recipes that contain ingredients or preservation methods now considered unsafe?
+
+### 🚀 Scope & MVP
+* What features are strictly required for the MVP (Minimum Viable Product) versus the final release?
+* Is multilingual support required for the launch?
+* What specific metrics will be used to measure if "cultural preservation" is actually occurring?
+
 ## Emirhan Şimşek's Questions
 
 Some Questions are Targeted for elder cooks and some are targeted for learners
