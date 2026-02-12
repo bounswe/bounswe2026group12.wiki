@@ -80,14 +80,13 @@ Some Questions are Targeted for elder cooks and some are targeted for learners
 
 ## Ahmet Ayberk Durak's Questions
 
-App pages
-Should we have a page where we show trending recipes, stories etc.?
+* Should we have a page where we show trending recipes, stories etc.?
 
-Who moderates inaccurate or inappropriate content?
+* Who moderates inaccurate or inappropriate content?
 
-Can users report content?
+* Can users report content?
 
-Will recipes be scored by users?
+* Will recipes be scored by users?
 
 
 Should users retain ownership and editing control of content?
