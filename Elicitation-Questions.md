@@ -87,6 +87,9 @@ Who moderates inaccurate or inappropriate content?
 
 Can users report content?
 
+Will recipes be scored by users?
+
+
 Should users retain ownership and editing control of content?
 ## Uygar Apan's Questions 
 
