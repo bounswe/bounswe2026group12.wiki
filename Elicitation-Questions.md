@@ -2,8 +2,6 @@
 
 ## Emirhan Şimşek's Questions
 
-1) Stakeholder-Focused Questions
-
 For Elder Cooks
 
 * How do you normally explain a recipe — verbally, by demonstration, or written?
@@ -18,31 +16,19 @@ For Learners
 * Do you care about calories, allergens, or substitutions?
 * Would you like to ask questions to the cook?
 
-2) Recipe Definition Questions 
+
 
 * What is the minimum definition of a recipe in our system? 
 * Shall we allow users to ask questions to the recipe owner or make comments?
 * How do we handle informal measurements like “a pinch” or “a handful”?
-
-Story & Cultural Context
-
 * Are stories optional or required?
 * Should stories be tied to location (region, village, city)?
 * Should users be able to comment on stories?
 * Should we store audio stories? (Might be better for elder people)
-
-3) Search & Discovery
-
 * Should users search by available ingredients?
 * Should search consider regional cuisine?
-
-4) Content Control & Moderation
-
 * Are there categories or groups (regional, family-based)?
 * Should recipes require structured fields (not free-form posts)?
-
-5) Meta-Requirement Questions
-
 * What features are strictly required for MVP vs. Final?
 * Are video annotations required at MVP?
 * Is multilingual support required immediately?
