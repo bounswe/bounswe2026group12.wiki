@@ -18,6 +18,13 @@
 ---
 
 <details open>
+  <summary><b>🛠️ Labs</b></summary>
+
+  * [Lab #1 Number](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%231-Report)
+  * [[Lab Template]]
+</details>
+
+<details open>
   <summary><b>📄 Documentation</b></summary>
 
   * [[Project Brief]]
