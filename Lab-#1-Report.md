@@ -42,6 +42,6 @@
 * Decided on elicitation questions and brainstorming [#32](https://github.com/bounswe/bounswe2026group12/issues/32).
 
 ### Emirhan Şimşek
-* Created my personal Wiki page [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
-* Prepared elicitation questions to ask the assistants [Issue #31](https://github.com/bounswe/bounswe2026group12/issues/25)
+* Created my personal Wiki page [Issue #17](https://github.com/bounswe/bounswe2026group12/issues/17)
+* Prepared elicitation questions to ask the assistants [Issue #31](https://github.com/bounswe/bounswe2026group12/issues/31)
 
