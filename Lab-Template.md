@@ -4,7 +4,7 @@
 
 # **Individual Wiki Pages**
 
-* [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
+ * [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
   * [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
   * [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
   * [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
