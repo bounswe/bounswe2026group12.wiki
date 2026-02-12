@@ -2,8 +2,6 @@
 
 ## Final Collection of Questions
 
-# ❓ Consolidated Elicitation Questions
-
 ### 👤 User Roles & Privacy
 * What are the specific requirements to become a "Cook"? Should there be an evaluation or approval process?
 * Who legally owns the recipe once uploaded? Do users retain full control?
