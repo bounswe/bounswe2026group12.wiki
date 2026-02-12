@@ -30,6 +30,7 @@
 * Create meeting template and add first meeting report [#15](https://github.com/bounswe/bounswe2026group12/issues/15).
 
 ### Ufuk Altunbulak
+* Met and introduced ourselves and choose the @mustafaocakxyz as a communicator [Issue #9](https://github.com/bounswe/bounswe2026group12/issues/9)
 * Created my personal Wiki page [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
 * Prepare elicitation questions to ask the asistants [Issue #25](https://github.com/bounswe/bounswe2026group12/issues/25)
 
