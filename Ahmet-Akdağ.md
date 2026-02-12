@@ -2,21 +2,21 @@
 
 <img src="https://github.com/user-attachments/assets/a5eacd46-0ed9-4f2b-9d11-72292deab511" width="200" />
 
-## 👋 Introduction
+##  Introduction
 Hi, I'm Ahmet Akdağ. I'm currently studying Computer Engineering at **Boğaziçi University**. 
 "I'm excited about eating and coding, this project fulfills both."
 
 
 ---
 
-## 🛠 Skills
+##  Skills
 * **Languages:** [C++, Python, Go, C, Java, C#, .NET]
 * **Technologies:** [PostgreSQL, Solidity, Git, docker]
 * **Interests:** [Finance Technologies, AI, HFT Systems, Cryptocurrencies]
 
 ---
 
-### 📬 Contact
+###  Contact
 * **Email:** [hmeta22@gmail.com]
 * **GitHub:** [@laternis](https://github.com/laternis)
 * **LinkedIn:** [Ahmet Akdag](https://www.linkedin.com/in/ahmet-akdağ-318129234/)
