@@ -2,7 +2,7 @@
 
 **Team Communicator:** [Name Surname]
 
-# **Individual Wiki Pages**
+## **Individual Wiki Pages**
 
  * [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
   * [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
@@ -19,6 +19,8 @@
 ### **Weekly Meeting Date:** [Day], [Hour]
 ### **Link to Requirements Wiki Page:** [Insert Link]
 
-# **Individual Contributions**
+---
+
+## **Individual Contributions**
 
 
