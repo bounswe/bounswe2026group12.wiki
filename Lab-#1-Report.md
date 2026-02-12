@@ -28,6 +28,7 @@
 * Decided on elicitation questions with my team [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
 * Create Non-Collapsible Meeting Section in Sidebar [#23](https://github.com/bounswe/bounswe2026group12/issues/23).
 * Create meeting template and add first meeting report [#15](https://github.com/bounswe/bounswe2026group12/issues/15).
+* Create project requirements draft [#37](https://github.com/bounswe/bounswe2026group12/issues/37).
 
 ### Ufuk Altunbulak
 * Met and introduced ourselves and choose the @mustafaocakxyz as a communicator [Issue #9](https://github.com/bounswe/bounswe2026group12/issues/9)
