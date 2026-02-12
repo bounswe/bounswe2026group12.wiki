@@ -1,6 +1,6 @@
-# **Lab [Number] Report**
+# **Lab 1 Report**
 
-**Team Communicator:** [Name Surname]
+**Team Communicator:** Mustafa Ocak
 
 ## **Individual Wiki Pages**
 
@@ -16,7 +16,7 @@
   * [Ege Uslu](https://github.com/bounswe/bounswe2026group12/wiki/Ege-Uslu)
 </details>
 
-### **Weekly Meeting Date:** [Day], [Hour]
+### **Weekly Meeting Date:** Wednesday, 20.30
 ### **Link to Requirements Wiki Page:** [Insert Link]
 
 ---
