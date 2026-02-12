@@ -3,7 +3,7 @@
 <img src="https://avatars.githubusercontent.com/u/117484076?v=4" width="200" />
 
 ## 👋 Introduction
-Hi, I'm **[Ahmet Ayberk Durak]**. I'm currently studying Computer Engineering at **Boğaziçi University**. And currently working on KB01 as quantitative developer. 
+Hi, I'm **Ahmet Ayberk Durak**. I'm currently studying Computer Engineering at **Boğaziçi University**. And currently working on KB01 as quantitative developer. 
 
 ---
 
