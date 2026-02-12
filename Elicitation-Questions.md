@@ -31,6 +31,36 @@ Some Questions are Targeted for elder cooks and some are targeted for learners
 
 ## Mustafa Ocak's Questions
 
+### Core Users & Access Model
+* What are the exact roles? (e.g., Cook, Learner, Moderator, Admin)
+* Can a user be both cook and learner?
+* Do cooks need approval before publishing recipes/videos?
+* Is authentication Email/password only or OAuth (Google, Apple)?
+* Should the platform support guest browsing?
+
+### Recipe Data Model (Critical)
+* What is the minimum required structured format?
+* Are we accepting free text or do we offer a structured format like templates?
+* Do we maintain a master ingredient database?
+
+### Video System & Annotation
+* Where are videos stored? (Cloud? CDN?)
+* What is the maximum video length?
+* Are annotations manual by the cook or AI-generated?
+* Do we need timeline indexing?
+
+### Search & Discovery
+* Must the system support search filters?
+
+### Multilingual Support
+* Which languages will be supported at launch?
+
+### Moderation & Data Integrity
+* Who approves recipes?
+
+### MVP Scoping (Very Important)
+* What is strictly required in version 1?
+
 
 ## Ahmet Ayberk Durak's Questions
 
