@@ -17,7 +17,7 @@
 </details>
 
 ### **Weekly Meeting Date:** Wednesday, 20.30
-### **Link to Requirements Wiki Page:** [https://github.com/bounswe/bounswe2026group12/wiki/Requirements]
+### **Link to Requirements Wiki Page:** [Requirements](https://github.com/bounswe/bounswe2026group12/wiki/Requirements)
 
 ---
 
