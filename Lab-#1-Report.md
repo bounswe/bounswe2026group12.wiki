@@ -38,7 +38,7 @@
 * Decided on elicitation questions with my team [#33](https://github.com/bounswe/bounswe2026group12/issues/33).
 
 ### Mustafa Çağan İslam
-* Created my personal wikipage [#21](https://github.com/bounswe/bounswe2026group12/issues/21).
-* Decided on elicitation questions with my team [#32](https://github.com/bounswe/bounswe2026group12/issues/32).
+* Created my personal about page [#21](https://github.com/bounswe/bounswe2026group12/issues/21).
+* Decided on elicitation questions and brainstorming [#32](https://github.com/bounswe/bounswe2026group12/issues/32).
 
 
