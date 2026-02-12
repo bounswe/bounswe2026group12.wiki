@@ -1,4 +1,6 @@
 ## About Me
+<img src="https://github.com/user-attachments/assets/a61528b9-5947-418d-96df-886017dcc96d" width="200" />
+
 
 ## 👋 Introduction
 Hi, I'm **Uygar Apan**. I'm currently a senior student of Computer Engineering at **Boğaziçi University**. 
