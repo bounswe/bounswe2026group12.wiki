@@ -21,4 +21,4 @@ I am particularly interested in building solutions that combine technical robust
 ###  Contact
 * **Email:** erencan.ozkayax@gmail.com
 * **GitHub:** [@ErenCanOzkaya](https://github.com/ErenCanOzkaya)
-* **LinkedIn:** [In/erencanozkaya](https://www.linkedin.com/in/erencanozkaya)
+* **LinkedIn:** [In/erencanozkaya](https://www.linkedin.com/in/eren-can-özkaya-144bbb1b7)
