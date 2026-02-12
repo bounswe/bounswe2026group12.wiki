@@ -59,3 +59,5 @@ Should we have a page where we show trending recipes, stories etc.?
 Who moderates inaccurate or inappropriate content?
 
 Can users report content?
+
+Should users retain ownership and editing control of content?
