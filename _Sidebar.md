@@ -28,6 +28,7 @@
   <summary><b>🛠️ Templates</b></summary>
 
   * [[About Me Template]]
+  * [[Lab Template]]
 </details>
 
 ---
