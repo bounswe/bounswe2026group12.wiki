@@ -20,7 +20,7 @@
 <details open>
   <summary><b>🛠️ Labs</b></summary>
 
-  * [Lab #1 Number](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%231-Report)
+  * [Lab #1 Report](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%231-Report)
   * [[Lab Template]]
 </details>
 
