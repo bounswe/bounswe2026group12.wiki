@@ -74,13 +74,13 @@ Should users retain ownership and editing control of content?
 
 ## Mustafa Çağan İslam's Questions
 
-*How should the system handle "handfuls" or "pinches" when converting oral instructions into structured data?
-*What criteria determine if a modern ingredient is an acceptable substitute for a traditional, rare one?
-*How will the platform reconcile three different versions of the "same" family recipe from different relatives?
-*How will the system translate specialized cooking terms that have no direct equivalent in other languages?
-*How should the platform scale recipes when an ingredient's ratio doesn't increase linearly?
-*What accessibility barriers might prevent an elderly cook from documenting their recipes independently?
-*Who legally owns the digital rights to a family recipe once it is uploaded to the platform?
-*How will the platform handle recipes that contain ingredients or methods now considered unsafe?
-*What specific metrics will indicate that cultural preservation is actually occurring within the platform?
-*How will we verify the authenticity of a cook claiming to represent a specific heritage?
+* How should the system handle "handfuls" or "pinches" when converting oral instructions into structured data?
+* What criteria determine if a modern ingredient is an acceptable substitute for a traditional, rare one?
+* How will the platform reconcile three different versions of the "same" family recipe from different relatives?
+* How will the system translate specialized cooking terms that have no direct equivalent in other languages?
+* How should the platform scale recipes when an ingredient's ratio doesn't increase linearly?
+* What accessibility barriers might prevent an elderly cook from documenting their recipes independently?
+* Who legally owns the digital rights to a family recipe once it is uploaded to the platform?
+* How will the platform handle recipes that contain ingredients or methods now considered unsafe?
+* What specific metrics will indicate that cultural preservation is actually occurring within the platform?
+* How will we verify the authenticity of a cook claiming to represent a specific heritage?
