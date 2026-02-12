@@ -49,3 +49,9 @@ Is multilingual support required immediately?
 
 
 ## Mustafa Ocak's Questions
+
+
+## Ahmet Ayberk Durak's Questions
+
+App pages
+Should we have a page where we show trending recipes, stories etc.?
