@@ -50,3 +50,8 @@
 ### Uygar Apan 
 * Created About Me page [Issue #22](https://github.com/bounswe/bounswe2026group12/issues/22)
 * Prepared elicitation questions to ask the assistants [Issue #34](https://github.com/bounswe/bounswe2026group12/issues/34)
+
+### Ahmet Akdağ
+* [Meetings Template should be under .github/](https://github.com/bounswe/bounswe2026group12/issues/16)
+* [Create My Personal Page - Ahmet Akdag](https://github.com/bounswe/bounswe2026group12/issues/24)
+* [Creation of Elicitation Questions - Ahmet Akdag](https://github.com/bounswe/bounswe2026group12/issues/36)
