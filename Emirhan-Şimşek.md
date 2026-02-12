@@ -1,5 +1,5 @@
 ## About Me
-![WhatsApp Image 2024-12-16 at 13 41 05]("https://github.com/user-attachments/assets/ad167be3-47cf-4c3f-9086-c28091a795e1" "width="200")
+<img src="https://github.com/user-attachments/assets/ad167be3-47cf-4c3f-9086-c28091a795e1" width="200" />
 
 ## 👋 Introduction
 Hi, I'm **Emirhan Şimşek**. I'm currently pursuing a double major in Computer Engineering and Industrial Engineering at **Boğaziçi University**. 
