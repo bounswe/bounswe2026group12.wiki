@@ -16,7 +16,9 @@
   * [Ege Uslu](https://github.com/bounswe/bounswe2026group12/wiki/Ege-Uslu)
 </details>
 
-### Weekly Meeting Date: [Day], [Hour]
-### **Link to Requirements Wiki Page: [Insert Link]
+### **Weekly Meeting Date:** [Day], [Hour]
+### **Link to Requirements Wiki Page:** [Insert Link]
+
+# **Individual Contributions**
 
 
