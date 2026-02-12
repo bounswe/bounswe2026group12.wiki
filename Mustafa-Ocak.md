@@ -1,22 +1,21 @@
 ## About Me
 
-<img src="https://github.com/user-attachments/assets/546a031e-7629-41d8-bd09-f50a89da0567" width="200" />
+<img src="https://yt3.googleusercontent.com/uT5RQf_JPf6a_ZVswnHgLNEjyR_b55RNwpOws1FY2dSEOGaiPFRUsqHsblboT5N6Arv8yaGQir0=s160-c-k-c0x00ffffff-no-rj" width="200" />
 
 ## 👋 Introduction
-Hi, I'm **[Your Nickname/Name]**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
+Hi, I'm **Mustafa Ocak**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
 
-[A few sentences about your motivation: e.g., "I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful."]
+"I'm excited to contribute to make money."
 
 ---
 
 ## 🛠 Skills
-* **Languages:** [e.g., Java, C++, Python]
-* **Technologies:** [e.g., SQL, Solidity, Git]
-* **Interests:** [e.g., Backend Development, Game Dev, AI]
+* **Languages:** Success
+* **Technologies:** Cursor, ChatGPT
+* **Interests:** Money, Coffee.
 
 ---
 
 ### 📬 Contact
-* **Email:** [yourname@example.com]
-* **GitHub:** [@username](https://github.com/yourusername)
-* **LinkedIn:** [In/YourName](https://www.linkedin.com/in/yourprofile)
+* **Email:** mustafaocakxyz@gmail.com
+* **GitHub:** @mustafaocakxyz(https://github.com/mustafaocakxyz)
