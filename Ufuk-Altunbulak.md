@@ -1,22 +1,25 @@
 ## About Me
 
-<img src="https://github.com/user-attachments/assets/546a031e-7629-41d8-bd09-f50a89da0567" width="200" />
+<img src="https://www.linkedin.com/in/ufukaltunbulak/" width="200" />
 
 ## 👋 Introduction
-Hi, I'm **[Your Nickname/Name]**. I'm currently studying Computer Engineering at **Boğaziçi University**. 
+Hi, I'm **Ufuk Altunbulak**. I'm a junior student currently studying Computer Engineering at **Boğaziçi University**. 
 
-[A few sentences about your motivation: e.g., "I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful."]
+I’m a junior Computer Engineering student at Boğaziçi University and a Management Information Systems graduate. With a strong background in algorithms and competitive programming, I’m skilled in C/C++, Java, Python, MySQL, Scheme, and Prolog, and experienced in cross-platform app development using Dart/Flutter. Currently, I’m developing a Sudoku-style mobile game for release on the App Store and Play Store.
 
+A two-time bronze medalist and three-time finalist in the TÜBİTAK National Informatics Olympiad, I’ve honed my problem-solving and analytical thinking under pressure. Through my volunteer work with the İLKYAR Foundation, I gained valuable teamwork and communication experience by helping establish libraries and teaching STEM subjects in rural schools.
+
+I’m actively seeking internship, part-time, or full-time opportunities in Machine Learning, Artificial Intelligence, Large Language Models, and Data Science. Fluent in English and Turkish, with beginner-level German, I’m eager to contribute to impactful projects and grow as a developer.
 ---
 
 ## 🛠 Skills
-* **Languages:** [e.g., Java, C++, Python]
-* **Technologies:** [e.g., SQL, Solidity, Git]
-* **Interests:** [e.g., Backend Development, Game Dev, AI]
+* **Languages:** Python, Java, C++, mySQL, Dart, Flutter
+* **Technologies:** VScode, GitHub, JetBrains tools
+* **Interests:** AI, ML, DS, DS&A, Backend Development
 
 ---
 
 ### 📬 Contact
-* **Email:** [yourname@example.com]
-* **GitHub:** [@username](https://github.com/yourusername)
-* **LinkedIn:** [In/YourName](https://www.linkedin.com/in/yourprofile)
+* **Email:** ufuk.altunbulak@std.bogazici.com.tr
+* **GitHub:** [@ufukaltunbulak](https://github.com/ufukaltunbulak)
+* **LinkedIn:** [In/ufukaltunbulak](https://www.linkedin.com/in/ufukaltunbulak/)
