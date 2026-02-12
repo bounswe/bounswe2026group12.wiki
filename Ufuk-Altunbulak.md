@@ -1,6 +1,6 @@
 ## About Me
 
-<img src="https://www.linkedin.com/in/ufukaltunbulak/" width="200" />
+<img src="https://media.licdn.com/dms/image/v2/D4E35AQFqTAEhfFVzHA/profile-framedphoto-shrink_800_800/B4EZnXSW7KHgAg-/0/1760253538263?e=1771498800&v=beta&t=TcfFUW40B-PEM44ZtRHI6WJk_7CARAkJt-kBJPLzLrQ" width="200" />
 
 ## 👋 Introduction
 Hi, I'm **Ufuk Altunbulak**. I'm a junior student currently studying Computer Engineering at **Boğaziçi University**. 
