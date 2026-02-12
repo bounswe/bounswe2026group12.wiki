@@ -5,8 +5,6 @@
 ## 👋 Introduction
 Hi, I'm **[Your Nickname/Name]**. I'm currently studying Computer Engineering at **Boğaziçi University**. And currently working on KB01 as quantitative developer. 
 
-[A few sentences about your motivation: e.g., "I'm excited to contribute to this project, learn new technologies, and collaborate with this team to build something impactful."]
-
 ---
 
 ## 🛠 Skills
