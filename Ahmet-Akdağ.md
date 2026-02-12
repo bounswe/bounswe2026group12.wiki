@@ -17,6 +17,6 @@ Hi, I'm Ahmet Akdağ. I'm currently studying Computer Engineering at **Boğaziç
 ---
 
 ### 📬 Contact
-* **Email:** [yourname@example.com]
-* **GitHub:** [@username](https://github.com/laternis)
+* **Email:** [hmeta22@gmail.com]
+* **GitHub:** [@laternis](https://github.com/laternis)
 * **LinkedIn:** [In/YourName](https://www.linkedin.com/in/ahmet-akdağ-318129234/)
