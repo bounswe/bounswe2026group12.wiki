@@ -50,18 +50,17 @@
 
 Some Questions are Targeted for elder cooks and some are targeted for learners
 
-* How do you normally explain a recipe — verbally, by demonstration, or written?
-* Do you measure ingredients precisely or approximately? 
+* How do you normally explain a recipe and its story? — verbally, by demonstration, or written?
+* Do you measure ingredients precisely or approximately? How do we handle informal measurements like “a pinch” or “a handful”?
 * Shall we have built-in unit selection system for specific ingredient types? Or are the users free to describe their measurements however they like?
 * Would you feel comfortable typing recipes, or would you prefer speaking/recording video?
-* Would you want your recipe to be public, private, or shared only with family
+* Would you want your recipe to be public, private, or shared only with family?
 * When you search for recipes, do you search by dish name or by ingredients you already have?
 * Would you prefer a step-by-step cooking mode?
 * Do you care about calories, allergens, or substitutions?
-* Would you like to ask questions to the cook?
+* Would you like to ask questions directly to the cook?
 * What is the minimum definition of a recipe in our system? 
 * Shall we allow users to ask questions to the recipe owner or make comments?
-* How do we handle informal measurements like “a pinch” or “a handful”?
 * Should stories be tied to location (region, village, city)?
 * Should users be able to comment on stories?
 * Should we store audio stories? (Might be better for elder people)
@@ -71,7 +70,6 @@ Some Questions are Targeted for elder cooks and some are targeted for learners
 * Should recipes require structured fields (not free-form posts)?
 * What features are strictly required for MVP vs. Final?
 * Are stories optional or required?
-* Are video annotations required?
 * Is multilingual support required?
 
 
