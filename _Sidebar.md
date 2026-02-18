@@ -17,6 +17,7 @@
 
 ### 📅 Weekly Meetings
 * [[Meeting 01 - Introduction]]
+* [[Meeting 02 - 18th February]]
 * [[All Meeting Notes]]
 
 ---
