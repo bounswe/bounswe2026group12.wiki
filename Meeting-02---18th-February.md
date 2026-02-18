@@ -32,7 +32,7 @@ Discussed elicitation questions, project scope, potential user scenarios and rel
 
 ### Action Items & Assignees
 * [ ] **Task:** Create 10 Unique User Scenarios Titles and Assign | **Assignee:** Dağlar
-* [ ] **Task:** Create and Customize Home Page | **Assignee:** Emirhan
+* [ ] **Task:** Create and Customize Wiki Home Page | **Assignee:** Emirhan
 * [ ] **Task:** Compile and Share Elicitation Meeting Notes | **Assignee:** Çağan
 * [ ] **Task:** Create Skeleton Mockup Design From Canva | **Assignee:** Çağan
 * [ ] **Task:** Create 1+ Unique User Scenario | **Assignee:** Everyone
