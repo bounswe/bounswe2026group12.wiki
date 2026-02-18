@@ -1,4 +1,4 @@
-# Meeting #1 Report | 11.02.2026
+# Meeting #1 Report - 11.02.2026
 
 **Date:** 12th February 2026
 
