@@ -16,8 +16,8 @@
 </details>
 
 ### 📅 Weekly Meetings
-* [[Meeting #1 Report | 11.02.2026]]
-* [[Meeting #2 Report | 18.02.2026]]
+* [[Meeting #1 - Report | Meeting #1 - Report]]
+* [[Meeting #2 - Report | Meeting #2 - Report]]
 * [[All Meeting Notes]]
 
 ---
