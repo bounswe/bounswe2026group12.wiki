@@ -6,21 +6,26 @@
 * [ ] Mustafa Ocak
 * [ ] Ahmet Akdağ
 * [ ] Uygar Apan
-* [ ] Ege Uslu
 * [ ] Mustafa Çağan İslam
 * [ ] Ufuk Altunbulak
 * [ ] Eren Can Özkaya
+* [ ] Dağlar Tekşen
 
 ---
 
 ### Agenda
-1.  **Topic 1:** Team members' introduction to each other
-2.  **Topic 2:** Preparations before the first lab
+1.  **Topic 1:** Elicitation Questions Meeting Review and Discussion
+2.  **Topic 2:** Preparations before the 2nd lab
+3.  **Topic 3:** User scenarios and requirements specification preperation
 
 ---
 
 ### Notes
-Discussed who can be assigned to which task.
+Discussed and went over the Elicitation Questions Meeting conducted with the TA.
+
+Discussed what should be the preparations for the 2nd lab.
+
+Discussed elicitation questions, project scope, potential user scenarios and related requirements.
 
 ---
 
