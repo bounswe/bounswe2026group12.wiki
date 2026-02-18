@@ -16,7 +16,7 @@
 </details>
 
 ### 📅 Weekly Meetings
-* [Meeting #1 Report ‐ 11.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%231-Report-%E2%80%90-11.02.2026)
+* [Meeting #1 Report | 11.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%231-Report-%E2%80%90-11.02.2026)
 * [[Meeting #2 - Report | Meeting #2 - Report]]
 * [[All Meeting Notes]]
 
