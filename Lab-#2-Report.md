@@ -4,7 +4,7 @@
 
 - **Scenario 1: [Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
 - **Scenario 2: [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2)**  
-- **Scenario 3:** [Insert Link]  
+- **Scenario 3: [Scenario 3](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-3)**  
 - **Scenario 4:** [[Scenario 4]]
 
 ---
@@ -21,6 +21,10 @@
 * Created inital form of the Scenario 4 (was initially 10) [#55](https://github.com/bounswe/bounswe2026group12/issues/55).
 * Finalized Scenario 4, prepared the requirements with my team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
 * Created mockups for Scenario 4 in Canva and uploaded to wiki [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
+
+### Dağlar Eren Tekşen
+* Designed 5 mock-up images from Canva [#69](https://github.com/bounswe/bounswe2026group12/issues/69).
+* Wrote the third scenario [#61](https://github.com/bounswe/bounswe2026group12/issues/61).
 
 ### Emirhan Şimşek
 * Added the template shared with us as [Scenario Template](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-Template) wiki page so that team members can visit the template more easily. This was the issue 64. [#64](https://github.com/bounswe/bounswe2026group12/issues/64)
