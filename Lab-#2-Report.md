@@ -40,6 +40,6 @@
 * Create the mockup images for [Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) in Canva and uploaded to wiki 
 
 ### Ahmet Akdağ
-* Co-create the inital form of the Scenario 2 (was initially 5).
+* Co-create the inital form of the Scenario 2 ([was initially 5](https://github.com/bounswe/bounswe2026group12/wiki/Initial-User-Scenarios)).
 * Finalized it with my partner Scenario 2, prepared the requirements with my team.
 * Helped to mockups for Scenario 2 in Canva and uploaded to wiki. 
