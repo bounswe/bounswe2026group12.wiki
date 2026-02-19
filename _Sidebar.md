@@ -40,6 +40,15 @@
   * [[Initial User Scenarios]]
 </details>
 
+<details open>
+  <summary><b>Scenarios and Mockups</b></summary>
+
+  * [[Scenario 1]]
+  * [[Scenario 2]]
+  * [[Scenario 3]]
+  * [[Scenario 4]]
+</details>
+
 
 <details open>
   <summary><b>🛠️ Templates</b></summary>
