@@ -30,7 +30,7 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 
 # Criteria
 1. Communication & Interaction Requirements
-* **1.1** System shall allow users to post questions or comments directly on a recipe page.
+* **1.1** System shall allow users to post questions directly on a recipe page.
 * **1.2** Recipe creators shall have the option to enable or disable the Q&A section on their individual recipes.
 
 2. Notification Requirements
