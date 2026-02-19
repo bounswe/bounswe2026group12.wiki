@@ -24,9 +24,9 @@ to be determined
 ### 3.1 Authentication & Profiles
 | ID | Requirement |
 |----|-------------|
-| 3.1.1 | System shall require authentication before allowing access to search and filter functionality. |
+| 3.1.1 | System shall require authentication before allowing access to post and message functionality. |
 | 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features (e.g., search, story creation). |
-| 3.1.3 | System shall allow authenticated users to create story posts. |
+| 3.1.3 | System shall allow authenticated users to create posts. |
 
 ### 3.2 Recipe Management
 | ID | Requirement |
