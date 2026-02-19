@@ -80,6 +80,108 @@ User is an elderly lady wanting to share her dessert recipe.
 **Flow:**  
 They enter the platform → click on “I want to share a recipe” button → register & log in → upload their video → edit the description freely → post their recipe.
 
+**Goal:** Publish a recipe by uploading a video demonstration and adding a free-text description. The flow supports the platform’s focus on capturing family recipes and cooking techniques from elder home cooks.
+
+---
+
+**Detailed Flow**
+
+**Flow diagram**
+
+```mermaid
+flowchart TD
+    Start([User enters platform]) --> Landing[Landing Page]
+    Landing --> CTA{"I want to share a recipe" clicked?}
+    CTA -->|No| Landing
+    CTA -->|Yes| AuthCheck{Already logged in?}
+    AuthCheck -->|Yes| UploadFlow[Redirect to Upload Flow]
+    AuthCheck -->|No| AuthChoice{Register or Login?}
+    AuthChoice -->|Register| Register[Registration Form]
+    AuthChoice -->|Login| Login[Login Form]
+    Register --> RegisterValidate{Valid?}
+    Login --> LoginValidate{Valid?}
+    RegisterValidate -->|No| Register
+    RegisterValidate -->|Yes| UploadFlow
+    LoginValidate -->|No| Login
+    LoginValidate -->|Yes| UploadFlow
+    UploadFlow --> VideoUpload[Upload Video]
+    VideoUpload --> VideoValidate{Format, size, duration OK?}
+    VideoValidate -->|No| VideoError[Show error: unsupported format or too large]
+    VideoError --> VideoUpload
+    VideoValidate -->|Yes| DescriptionEdit[Edit free-text description]
+    DescriptionEdit --> DescValidate{Description provided?}
+    DescValidate -->|No| DescError[Prompt: add description]
+    DescError --> DescriptionEdit
+    DescValidate -->|Yes| Publish[Submit / Publish]
+    Publish --> PublishAttempt{Upload succeeds?}
+    PublishAttempt -->|No| PublishError[Show failure: retry or save draft]
+    PublishError --> VideoUpload
+    PublishAttempt -->|Yes| Success[Recipe published - Confirmation]
+    Success --> PostSuccess{Post-success options}
+    PostSuccess -->|View| ViewRecipe[View published recipe]
+    PostSuccess -->|Edit| DescriptionEdit
+    PostSuccess -->|Add story| AddStory[Add mealtime story]
+    PostSuccess -->|Done| End([End])
+    ViewRecipe --> End
+    AddStory --> End
+```
+
+**Step-by-step summary**
+
+1. **Entry:** User reaches the Landing Page (browser or app).
+2. **Initiate share:** User clicks "I want to share a recipe" (available to guests and logged-in users).
+3. **Authentication:** If not logged in, user Registers or Logs in; on success, redirect to upload flow.
+4. **Video upload:** User uploads recipe video; system validates format, size, duration. Invalid → error and retry; valid → proceed.
+5. **Description edit:** User edits free-text description; system may require minimum content before publish.
+6. **Publish:** User submits; on success → confirmation; on failure → retry or save draft.
+7. **Success:** User sees confirmation; recipe is published (or pending per platform rules).
+8. **Post-success:** User can view recipe, edit (e.g. description), or add a mealtime story.
+
+---
+
+### Requirements
+
+**Functional (FR-8.x)**
+
+| ID | Requirement |
+|----|-------------|
+| FR-8.1 | The system shall provide an "I want to share a recipe" button or equivalent on the landing/home page, visible to guests and logged-in users. |
+| FR-8.2 | The system shall support user registration (e.g., email, display name, password) and login. |
+| FR-8.3 | The system shall redirect successfully authenticated users who entered via "I want to share a recipe" to the recipe upload flow. |
+| FR-8.4 | The system shall accept video upload for recipes and enforce configurable constraints (formats, max file size, max duration). |
+| FR-8.5 | The system shall validate uploaded video and inform the user when validation fails, allowing retry with a new file. |
+| FR-8.6 | The system shall allow the user to edit a free-text recipe description before publishing. |
+| FR-8.7 | The system shall enforce a minimum or required level of description content before allowing publish. |
+| FR-8.8 | The system shall allow the user to submit/publish the recipe (video + description) and persist it. |
+| FR-8.9 | The system shall confirm successful publication and display recipe status (e.g., published, pending review). |
+| FR-8.10 | The system shall support post-success actions: view published recipe, edit recipe, and optionally add a mealtime story. |
+| FR-8.11 | The system shall handle publish failures by informing the user and offering retry or save-as-draft when supported. |
+
+**Non-Functional (NFR-8.x)**
+
+| ID | Requirement |
+|----|-------------|
+| NFR-8.1 | The flow shall be accessible to elderly users: large touch targets, clear labels, minimal steps. |
+| NFR-8.2 | Video upload shall show progress and handle failures with clear, actionable messages. |
+| NFR-8.3 | Authentication pages shall be simple and avoid unnecessary fields for first-time elder users. |
+| NFR-8.4 | Video format, size, and duration limits shall be documented and visible before or during upload. |
+| NFR-8.5 | The system shall support saving draft state when publish fails or user leaves. |
+
+---
+
+### Traceability
+
+| Scenario Step | Requirement IDs |
+|---------------|-----------------|
+| Enter platform | FR-8.1 |
+| Click "I want to share a recipe" | FR-8.1 |
+| Register & log in | FR-8.2, FR-8.3, NFR-8.3 |
+| Upload video | FR-8.4, FR-8.5, NFR-8.2, NFR-8.4 |
+| Edit description freely | FR-8.6, FR-8.7 |
+| Post recipe | FR-8.8, FR-8.9, FR-8.11, NFR-8.5 |
+| Post-success (view, edit, add story) | FR-8.10 |
+| Overall elderly content creator | NFR-8.1 |
+
 ---
 
 ## Scenario 9 | Content Creator (Edit the Recipe After Sharing)
