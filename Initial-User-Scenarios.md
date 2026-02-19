@@ -4,33 +4,33 @@
 
 ## Scenario 1 | Guest (Surf and Restricted Usage)
 
-Background: User is a food enthusiast browsing the web for regional food history. They want to watch a traditional cooking video and read cultural context without creating an account, but they also want to interact by commenting.
+**Background:** User is a food enthusiast browsing the web for regional food history. They want to watch a traditional cooking video and read cultural context without creating an account, but they also want to interact by commenting.
 
-Actor: Guest (Unauthenticated User)
+**Actor:** Guest (Unauthenticated User)
 
-Goal: Browse and consume public heritage content (videos/recipes/stories) and be guided to sign up when attempting restricted actions (e.g., commenting).
+**Goal:** Browse and consume public heritage content (videos/recipes/stories) and be guided to sign up when attempting restricted actions (e.g., commenting).
 
 Pre-conditions:
-	•	User is not logged in.
-	•	The platform has publicly accessible content (at least one video/recipe/story marked as Public).
-	•	Access control rules exist for guest vs authenticated users.
+ * User is not logged in.
+ * The platform has publicly accessible content (at least one video/recipe/story marked as Public).
+ * Access control rules exist for guest vs authenticated users.
 
 Scenario Flow:
 	1.	User lands on the Landing/Home Page from a search engine or shared link.
 	2.	Application displays public content sections such as featured recipes, regional food stories, and videos.
 	3.	User clicks on a public Video Card titled (e.g.) “Aegean Herb Stew – History & Technique.”
 	4.	Application opens the Content Detail Page, showing:
-	•	video player
-	•	recipe summary (if linked)
-	•	region/culture tags
-	•	related story excerpt (if linked)
-	•	read-only comment preview
+* video player
+* recipe summary (if linked)
+* region/culture tags
+* related story excerpt (if linked)
+* read-only comment preview
 	5.	User watches the public video and scrolls to the Comments area.
 	6.	User clicks “Write a comment” (or the comment input field).
 	7.	Application detects the user is a guest and shows an Authentication Gate modal/page:
-	•	“Sign up or log in to comment”
-	•	buttons: Sign up, Log in
-	•	optional: Continue browsing
+* “Sign up or log in to comment”
+* buttons: Sign up, Log in
+* optional: Continue browsing
 	8.	User selects Sign up (or Log in) and completes authentication.
 	9.	Application redirects the user back to the same Content Detail Page (preserving context).
 	10.	Comment box becomes enabled; user submits a comment and sees it posted.
@@ -38,26 +38,26 @@ Scenario Flow:
 Related Requirements:
 	1.	Guest Access & Public Content
 
-	•	1.1 System shall allow guests to access the platform without authentication.
-	•	1.2 System shall allow guests to browse and view public videos/recipes/stories.
-	•	1.3 System shall display heritage metadata (e.g., region, cultural tags, story links) on public content pages.
+* 1.1 System shall allow guests to access the platform without authentication.
+* 1.2 System shall allow guests to browse and view public videos/recipes/stories.
+* 1.3 System shall display heritage metadata (e.g., region, cultural tags, story links) on public content pages.
 
 	2.	Restricted Actions & Authentication Gate
 
-	•	2.1 System shall prevent guests from performing restricted actions (e.g., commenting, saving, messaging).
-	•	2.2 When a guest attempts a restricted action, the system shall display an authentication prompt (Sign up / Log in).
-	•	2.3 After successful authentication, the system shall redirect the user back to the originally requested content page.
+* 2.1 System shall prevent guests from performing restricted actions (e.g., commenting, saving, messaging).
+* 2.2 When a guest attempts a restricted action, the system shall display an authentication prompt (Sign up / Log in).
+* 2.3 After successful authentication, the system shall redirect the user back to the originally requested content page.
 
 	3.	Comments Visibility & Interaction
 
-	•	3.1 System shall display comments on public content to guests in read-only mode.
-	•	3.2 System shall enable comment creation only for authenticated users.
-	•	3.3 System shall provide basic abuse protection for comment-related endpoints (e.g., rate limiting/bot protection).
+* 3.1 System shall display comments on public content to guests in read-only mode.
+* 3.2 System shall enable comment creation only for authenticated users.
+* 3.3 System shall provide basic abuse protection for comment-related endpoints (e.g., rate limiting/bot protection).
 
 	4.	Search & Discovery (Guest Mode)
 
-	•	4.1 System shall allow guests to search and filter public recipes/videos/stories.
-	•	4.2 System shall restrict certain search results and/or detail fields based on visibility rules (Public vs Members-only).
+* 4.1 System shall allow guests to search and filter public recipes/videos/stories.
+* 4.2 System shall restrict certain search results and/or detail fields based on visibility rules (Public vs Members-only).
 
 ---
 
