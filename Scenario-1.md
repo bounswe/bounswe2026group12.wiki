@@ -30,9 +30,9 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 
 # Criteria
 * **1.3.1** User shall be able to post questions or comments directly on a recipe page.
-* **1.4.1** System shall notify the content creator when a new question is posted on their recipe.
+* **1.4.1** System shall notify the recipe creator when a new question is posted on their recipe.
 * **1.4.2** System shall notify the user via push/in-app notifications when their question receives a reply.
-* **2.1.5** Content creators shall have the option to enable or disable the Q&A section on their individual recipes.
+* **2.1.5** Recipe creators shall have the option to enable or disable the Q&A section on their individual recipes.
 * **3.2.1** User shall be able to upvote or mark a reply as "Helpful".
 
 # Mock-up
