@@ -22,10 +22,9 @@
 * Finalized Scenario 4, prepared the requirements with my team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
 * Created mockups for Scenario 4 in Canva and uploaded to wiki [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
 
-### Eren Can Özkaya
-* Created the requirements version 1.0 based on the team meeting and scenarios.
-* Helped creating mockups for Scenario 4. [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
-* Reviewed the Scenario 1 and closed the issue.
+### Name Surname 2
+* Contiribution 3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
+* Contribution 4 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
 
 ### Ufuk Altunbulak
 * Co-create the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) for the scenario #1 with @roboticustacean (Uygar Apan) [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
@@ -45,5 +44,5 @@
 
 ### Ahmet Akdağ
 * Co-create the inital form of the Scenario 2 ([was initially 5](https://github.com/bounswe/bounswe2026group12/wiki/Initial-User-Scenarios)) [#50](https://github.com/bounswe/bounswe2026group12/issues/50).
-* Finalized it with my partner Scenario 2, prepared the requirements with my team.
+* Finalized it with my partner Scenario 2, prepared the requirements with my team. [#60](https://github.com/bounswe/bounswe2026group12/issues/60)
 * Helped to mockups for [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2) in Canva and uploaded to wiki. 
