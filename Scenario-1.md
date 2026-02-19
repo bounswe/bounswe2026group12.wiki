@@ -40,7 +40,8 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 3. Engagement Requirements
 * **3.1** System shall allow users to upvote or mark a creator's reply as "Helpful".
 
+
 # Mock-up
-* **:** A wireframe showing the recipe details at the top, and a dedicated "Ask a Question" input box at the bottom.
-* **:** A screen showing the user's notification feed, highlighting the alert that the cook has replied.
-* **:** A view of the user's question and the cook's indented reply beneath it, featuring a small "Helpful" thumbs-up icon.
+<img width="540" height="960" alt="1" src="https://github.com/user-attachments/assets/fa288c7d-b580-45f2-895a-ba6e8e7f6eb0" />
+<img width="540" height="960" alt="empty_chat" src="https://github.com/user-attachments/assets/a19597ab-dc6f-41e3-981d-409834d717f6" />
+<img width="540" height="960" alt="question_chat" src="https://github.com/user-attachments/assets/43dfe786-11aa-4d89-9507-bac3c208f616" />
