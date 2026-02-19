@@ -1,3 +1,26 @@
+# Meeting with the Customer Report | 18.02.2026
+
+**Date:** 18th February 2026
+
+### Participants
+* [ ] Mustafa Ocak
+* [ ] Ahmet Akdağ
+* [ ] Uygar Apan
+* [ ] Ege Uslu
+* [ ] Mustafa Çağan İslam
+* [ ] Ufuk Altunbulak
+* [ ] Eren Can Özkaya
+
+---
+
+### Agenda
+1. **Topic 1:** Team members' introduction to each other
+2. **Topic 2:** Preparations before the first lab
+
+---
+
+### Notes
+
 ## TA Notes (Design Clarifications)
 
 ### Free Text → Structured Recipe Data
