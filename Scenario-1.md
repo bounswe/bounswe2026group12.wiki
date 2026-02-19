@@ -1,1 +1,41 @@
-This is scenario 4 wiki page.
+# Scenario 4 | Student Learner (Connecting with the Cook Logic)
+
+# User Profile
+**Ali Yılmaz**
+* **Age:** 21
+* **Occupation:** Computer Engineering Student
+* **Location:** Istanbul (Dormitory)
+* **Tech Literacy:** High; prefers mobile interactions and quick feedback loops.
+* **Character Traits:** Curious, budget-conscious, and logical. He treats cooking like an engineering problem—he wants to understand the underlying "system" or chemistry (the logic) rather than just memorizing steps.
+
+# Goals
+Ali wants to move beyond simply following a recipe blindly. His goal is to understand the **reasoning** behind specific traditional techniques (e.g., why temperature control matters for yogurt fermentation or why eggplants are salted). He seeks direct answers from the recipe creator to understand the culinary logic and improve his skills.
+
+# Pre-Conditions
+* User (Ali) is registered and currently logged into the system.
+* The content creator (Cook) allows questions on their recipes.
+* The specific recipe (e.g., "Traditional Karnıyarık") is publicly available on the platform.
+
+# Main Flow
+1. User navigates to the platform and opens a recipe page for "Traditional Karnıyarık."
+2. User reads through the instructions and pauses at a specific step: "Soaking eggplants in salt water for 20 minutes."
+3. User is curious about the culinary logic of this step (is it for flavor, texture, or chemistry?) and decides to ask the author.
+4. User scrolls to the recipe's Q&A/Discussion section and clicks the **"Ask a Question"** text box.
+5. User types their question: *"Hello! Quick question about step 3: Does the salt water break down the cell walls to stop oil absorption, or is it just to remove bitterness?"*
+6. User clicks submit.
+7. System posts the question to the recipe page and sends a notification to the recipe's author (the Cook).
+8. (Later) The Cook replies directly to Ali's comment with a detailed explanation.
+9. System sends a push notification to Ali: *"Chef Hatice replied to your question on Traditional Karnıyarık."*
+10. User clicks the notification, reads the explanation, and clicks the **"Helpful"** icon on the cook's reply.
+
+# Criteria
+* **1.3.1** User shall be able to post questions or comments directly on a recipe page.
+* **1.4.1** System shall notify the content creator when a new question is posted on their recipe.
+* **1.4.2** System shall notify the user via push/in-app notifications when their question receives a reply.
+* **2.1.5** Content creators shall have the option to enable or disable the Q&A section on their individual recipes.
+* **3.2.1** User shall be able to upvote or mark a reply as "Helpful".
+
+# Mock-up
+* **:** A wireframe showing the recipe details at the top, and a dedicated "Ask a Question" input box at the bottom.
+* **:** A screen showing the user's notification feed, highlighting the alert that the cook has replied.
+* **:** A view of the user's question and the cook's indented reply beneath it, featuring a small "Helpful" thumbs-up icon.
