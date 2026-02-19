@@ -2,7 +2,7 @@
 
 ## Wiki Pages for Scenarios & Mock-ups
 
-- **Scenario 1: [Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
+- **[Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
 - **Scenario 2: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2 **  
 - **Scenario 3:** [Insert Link]  
 - **Scenario 4:** [[Scenario 4]]
@@ -23,7 +23,7 @@
 * Created mockups for Scenario 4 in Canva and uploaded to wiki [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
 
 ### Eren Can Özkaya
-* Created the requirements version 1.0 based on the team meeting and scenarios.[requirement page.](https://github.com/bounswe/bounswe2026group12/wiki/Requirements)
+* Created the [requirements](https://github.com/bounswe/bounswe2026group12/wiki/Requirements) version 1.0 based on the team meeting and scenarios.
 * Helped creating mockups for Scenario 4. [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
 * Reviewed the Scenario 1 and closed the issue. [#59](https://github.com/bounswe/bounswe2026group12/issues/59)
 * Discussed the requirements of the page with the all subgroups of the group and reviewed the [requirement page.](https://github.com/bounswe/bounswe2026group12/wiki/Requirements) [The issue #68](https://github.com/bounswe/bounswe2026group12/issues/68)
