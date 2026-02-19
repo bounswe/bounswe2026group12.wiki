@@ -2,7 +2,7 @@
 
 ## Wiki Pages for Scenarios & Mock-ups
 
-- **[Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1):** 
+- **[Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
 - **Scenario 2:** [Insert Link]  
 - **Scenario 3:** [Insert Link]  
 - **...**
