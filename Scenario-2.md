@@ -36,4 +36,7 @@ User is already registered to the system.
    - **4.2** When no results are found, system shall allow the user to adjust the filter and search again.
 
 ## Mock-up
-*---------*
+<img width="1025" height="576" alt="1" src="https://github.com/user-attachments/assets/1216cea1-c72a-4ae4-91e3-063871c84ca4" />
+<img width="1025" height="576" alt="2" src="https://github.com/user-attachments/assets/93293a6b-d413-4d95-ac09-6ede563f942e" />
+<img width="1025" height="576" alt="3" src="https://github.com/user-attachments/assets/e9830beb-d1cd-4a6b-a290-b9e0fe8f93eb" />
+<img width="1025" height="576" alt="4" src="https://github.com/user-attachments/assets/59519fd3-1724-4d6a-aad1-a705aab34560" />
