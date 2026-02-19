@@ -10,13 +10,15 @@ User is already registered to the system.
 ## Main Flow
 
 1. User is on the Home Page.
-2. User clicks the “Share a Story” button.
-3. Application shows the draft state of the Story Creation screen.
-4. User fills in the Title and Body text fields.
-5. User clicks the “Link a Recipe” button.
-6. Application shows a recipe preview area listing: Recipe titles and Recipe images
-7. User selects the desired recipe and links it to the story.
-8. User clicks the “Publish Story” button.
+2. User clicks the “Share” button.
+3. Application opens share page.
+4. Users clicks "Story" button in share page.
+5. Application shows the draft state of the Story Creation screen.
+6. User fills in the Title and Body text fields.
+7. User clicks the “Link a Recipe” button.
+8. Application shows a recipe preview area listing: Recipe titles and Recipe images
+9. User selects the desired recipe and links it to the story.
+10. User clicks the “Publish Story” button.
 
 ## Criteria
 
