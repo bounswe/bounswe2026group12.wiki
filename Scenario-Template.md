@@ -21,5 +21,3 @@ Provide a list of references to the requirements addressed through the scenario.
 
 # Mock-up
 List of images illustrating the crucial components of the system and the interaction of the user. 
-
-Last modified: Wednesday, 18 February 2026, 9:54 PM
