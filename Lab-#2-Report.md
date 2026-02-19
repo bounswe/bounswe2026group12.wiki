@@ -34,7 +34,7 @@
 
 ### Ahmet Ayberk Durak
 * Create Scenario 4 with the team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
-* Create requirements with the team [#..](..).
+* Finalize the requirements with the team [#68](https://github.com/bounswe/bounswe2026group12/issues/68).
 * Review Scenario 2 [#60](https://github.com/bounswe/bounswe2026group12/issues/60)
 
 
