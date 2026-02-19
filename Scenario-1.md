@@ -1,4 +1,4 @@
-# Scenario 4 | Student Learner (Connecting with the Cook Logic)
+# Scenario 1 | Student Learner (Connecting with the Cook Logic)
 
 # User Profile
 **Ali Yılmaz**
