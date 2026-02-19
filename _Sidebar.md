@@ -47,6 +47,7 @@
   * [[About Me Template]]
   * [[Lab Template]]
   * [[Scenario Template]]
+  * [[Issue Template]]
 </details>
 
 ---
