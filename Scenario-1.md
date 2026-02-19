@@ -13,7 +13,7 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 
 # Pre-Conditions
 * User (Ali) is registered and currently logged into the system.
-* The content creator (Cook) allows questions on their recipes.
+* The recipe creator (Cook) allows questions on their recipes.
 * The specific recipe (e.g., "Traditional Karnıyarık") is publicly available on the platform.
 
 # Main Flow
