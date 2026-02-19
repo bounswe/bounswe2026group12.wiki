@@ -1,5 +1,3 @@
-Here is Scenario 2 rewritten perfectly into your requested documentation format:
-
 # User Profile
 
 The user is a college student living in a dormitory who misses home-cooked meals. As an authenticated "Student Learner" on the platform, they have basic cooking equipment (like a kitchen scale) but lack access to specialized, traditional regional ingredients and measuring tools.
@@ -48,5 +46,3 @@ The user's motivation is to find a traditional regional lentil soup recipe and s
 * **Image 5: Final State:** The updated recipe and dynamically generated shopping list reflecting the user's chosen substitutes.
 
 ---
-
-**Would you like me to format the next scenario (e.g., Scenario 3 or 4) using this exact same template?**
