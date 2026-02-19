@@ -11,7 +11,7 @@ User is already registered to the system.
 
 1. User is on the Home Page.
 2. User clicks the “Share” button.
-3. Application opens share page.
+3. Application opens share page offering "Story" and "Recipe" options.
 4. Users clicks "Story" button in share page.
 5. Application shows the draft state of the Story Creation screen.
 6. User fills in the Title and Body text fields.
