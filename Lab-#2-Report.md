@@ -39,6 +39,10 @@
 * Finalize the requirements with the team [#68](https://github.com/bounswe/bounswe2026group12/issues/68).
 * Review Scenario 2 [#60](https://github.com/bounswe/bounswe2026group12/issues/60)
 
+### Mustafa Çağan İslam
+* Created the initial form of the Scenario 2 with my Partner ([was initially 5](https://github.com/bounswe/bounswe2026group12/wiki/Initial-User-Scenarios)) [#50](https://github.com/bounswe/bounswe2026group12/issues/50).
+* Co-Finished Scenario 2, prepared and finalized the requirements with my team. [#60](https://github.com/bounswe/bounswe2026group12/issues/60)
+* Created the mockups with my partner [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2) in Canva and uploaded to wiki page.
 
 ### Uygar Apan 
 * Co-create the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) for the scenario #1 with Ufuk [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
