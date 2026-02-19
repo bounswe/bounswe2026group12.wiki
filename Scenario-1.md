@@ -29,11 +29,16 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 10. User clicks the notification, reads the explanation, and clicks the **"Helpful"** icon on the cook's reply.
 
 # Criteria
-* **1.3.1** User shall be able to post questions or comments directly on a recipe page.
-* **1.4.1** System shall notify the recipe creator when a new question is posted on their recipe.
-* **1.4.2** System shall notify the user via push/in-app notifications when their question receives a reply.
-* **2.1.5** Recipe creators shall have the option to enable or disable the Q&A section on their individual recipes.
-* **3.2.1** User shall be able to upvote or mark a reply as "Helpful".
+1. Communication & Interaction Requirements
+* **1.1** System shall allow users to post questions or comments directly on a recipe page.
+* **1.2** Content creators shall have the option to enable or disable the Q&A section on their individual recipes.
+
+2. Notification Requirements
+* **2.1** System shall notify the content creator when a new question is posted on their recipe.
+* **2.2** System shall notify the user via push/in-app notifications when their question receives a reply.
+
+3. Engagement Requirements
+* **3.1** System shall allow users to upvote or mark a creator's reply as "Helpful".
 
 # Mock-up
 * **:** A wireframe showing the recipe details at the top, and a dedicated "Ask a Question" input box at the bottom.
