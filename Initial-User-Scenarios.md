@@ -92,10 +92,57 @@ They click on the three dots on their shared post → click edit → change the 
 
 ---
 
-## Scenario 10 | Content Creator (Post a Story and Link a Recipe to It)
+## Scenario 10 | Create a Story and Link an Existing Recipe
 
 **Background:**  
 User is a food enthusiast who researches background stories of different foods and wants to share a story while linking an already uploaded related recipe.
 
-**Flow:**  
-They enter the platform → click on “I want to share a story” button → register & log in → write their story → reference an already uploaded recipe via link → share their story.
+**Actor:** 
+Authenticated User
+
+**Goal:** 
+Create a Story Post and Link an Existing Recipe
+
+**Pre-conditions:**
+- User is signed up for the platform.
+- User is logged in.
+
+**Scenario Flow:**
+
+1. User is on the **Home Page**.
+2. User clicks the **“Share a Story”** button.
+3. Application shows the **draft state** of the Story Creation screen.
+4. User fills in the **Title** and **Body** text fields.
+5. User clicks the **“Link a Recipe”** button.
+6. Application shows a **recipe preview area** listing:
+   - Recipe titles
+   - Recipe images
+7. User selects the desired recipe and links it to the story.
+8. User clicks the **“Publish Story”** button.
+
+**Related Requirements:**
+
+1. Authentication & Access Control
+- **1.1** System shall allow authenticated users to create story posts.  
+- **1.2** Unauthenticated users shall be redirected to the login/register page before accessing story creation.
+
+2. Story Content Requirements
+- **2.1** Stories shall include title and body texts. 
+- **2.2** Stories may include linked recipes.
+
+3. Recipe Linking Requirements
+
+- **3.1** System shall allow users to search existing recipes when creating a story.
+- **3.2** System shall allow users to select a recipe.
+- **3.3** System shall store the selected recipe ID.
+
+4. Publishing Requirements
+
+- **4.1** System shall validate that required fields are filled before allowing publishing of a story.
+- **4.2** On successful publishing attempt, the story shall become publicly visible.
+
+5. Navigation & Display Requirements
+
+- **5.1** Story detail page shall display the linked recipe preview.
+- **5.2** Clicking the linked recipe shall navigate to the recipe detail page.
+
