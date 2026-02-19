@@ -17,4 +17,10 @@
 
 ## Individual Contributions
 
-[See directives provided on Moodle about individual contributions]
+### Name Surname
+* Contiribution 1 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
+* Contribution 2 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
+
+### Name Surname 2
+* Contiribution 3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
+* Contribution 4 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
