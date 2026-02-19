@@ -30,6 +30,7 @@
 * Co-create the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) for the scenario #1 with @roboticustacean (Uygar Apan) [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
 * Prepare the requirements for the criteria of the scenario in the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1). [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
 * Make suggestions and review the mockup @roboticustacean (Uygar Apan) in the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1). [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
+* Discussed the requirements of the page with the all subgroups of the group and reviewed the [requirement page](https://github.com/bounswe/bounswe2026group12/wiki/Requirements) [the issue #68](https://github.com/bounswe/bounswe2026group12/issues/68)
 
 ### Ahmet Ayberk Durak
 * Create Scenario 4 with the team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
