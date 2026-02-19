@@ -34,6 +34,8 @@
 ### Ahmet Ayberk Durak
 * Create Scenario 4 with the team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
 * Create requirements with the team [#..](..).
+* Review Scenario 2 [#60](https://github.com/bounswe/bounswe2026group12/issues/60)
+
 
 ### Uygar Apan 
 * Co-create the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) for the scenario #1 with Ufuk [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
