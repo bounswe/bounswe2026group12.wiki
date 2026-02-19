@@ -5,7 +5,7 @@
 - **[Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
 - **Scenario 2:** [Insert Link]  
 - **Scenario 3:** [Insert Link]  
-- **...**
+- **Scenario 4:** [[Scenario 4]]
 
 ---
 
@@ -17,9 +17,10 @@
 
 ## Individual Contributions
 
-### Name Surname
-* Contiribution 1 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
-* Contribution 2 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
+### Mustafa Ocak
+* Created inital form of the Scenario 4 (was initially 10) [#55](https://github.com/bounswe/bounswe2026group12/issues/55).
+* Finalized Scenario 4, prepared the requirements with my team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
+* Created mockups for Scenario 4 in Canva and uploaded to wiki [#66](https://github.com/bounswe/bounswe2026group12/issues/62).
 
 ### Name Surname 2
 * Contiribution 3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
