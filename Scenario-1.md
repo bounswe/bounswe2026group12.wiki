@@ -31,10 +31,10 @@ Ali wants to move beyond simply following a recipe blindly. His goal is to under
 # Criteria
 1. Communication & Interaction Requirements
 * **1.1** System shall allow users to post questions or comments directly on a recipe page.
-* **1.2** Content creators shall have the option to enable or disable the Q&A section on their individual recipes.
+* **1.2** Recipe creators shall have the option to enable or disable the Q&A section on their individual recipes.
 
 2. Notification Requirements
-* **2.1** System shall notify the content creator when a new question is posted on their recipe.
+* **2.1** System shall notify the recipe creator when a new question is posted on their recipe.
 * **2.2** System shall notify the user via push/in-app notifications when their question receives a reply.
 
 3. Engagement Requirements
