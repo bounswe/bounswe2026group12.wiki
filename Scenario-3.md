@@ -40,9 +40,22 @@ The user's motivation is to find a traditional regional lentil soup recipe and s
 # Mock-up
 
 * **Image 1: Search & Discovery:** Home Page with the search bar active, showing auto-complete for "Traditional Lentil Soup".
+<img width="1366" height="768" alt="8" src="https://github.com/user-attachments/assets/9a90d859-49c2-427b-9255-cdb55659148b" />
+
 * **Image 2: Traditional Recipe View:** Recipe Detail Page displaying original informal measurements and the prominent "Convert Units" toggle.
+<img width="1366" height="768" alt="9" src="https://github.com/user-attachments/assets/3fd9fbe9-557c-4c27-ace2-288c4c67a85f" />
+
 * **Image 3: Converted Metric View:** The same Recipe Detail Page updated to show exact grams/milliliters after the toggle is engaged.
+<img width="1366" height="768" alt="10" src="https://github.com/user-attachments/assets/adf16f20-c21b-41f9-9c3a-a9236061ad71" />
+
+
 * **Image 4: Substitution Modal:** A pop-up or dropdown UI triggered by the "Find Substitutions" button, displaying the Ingredient Ontology's recommendations (e.g., Flavor Match: Butter + Oil).
+
+<img width="1366" height="768" alt="11" src="https://github.com/user-attachments/assets/85d41d25-c634-4bf7-8b55-5e0f110d8569" />
+
 * **Image 5: Final State:** The updated recipe and dynamically generated shopping list reflecting the user's chosen substitutes.
+
+<img width="1366" height="768" alt="12" src="https://github.com/user-attachments/assets/a4dda952-d98c-4f6c-a317-938c076745dc" />
+
 
 ---
