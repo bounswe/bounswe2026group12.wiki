@@ -35,6 +35,7 @@
   * [[Project Brief]]
   * [[Requirements]]
   * [[Elicitation Questions]]
+  * [[Initial User Scenarios]]
 </details>
 
 
