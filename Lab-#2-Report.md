@@ -24,3 +24,7 @@
 ### Name Surname 2
 * Contiribution 3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
 * Contribution 4 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
+
+### Ahmet Ayberk Durak
+* Create Scenario 4 with the team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
+* Create requirements with the team [#..](..).
