@@ -2,9 +2,9 @@
 
 ## Wiki Pages for Scenarios & Mock-ups
 
-- **Scenario 1:** [[Scenario 1]] 
-- **Scenario 2:** [[Scenario 2]] 
-- **Scenario 3:** [[Scenario 3]]  
+- **[Scenario 1](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1)** 
+- **Scenario 2:** [Insert Link]  
+- **Scenario 3:** [Insert Link]  
 - **Scenario 4:** [[Scenario 4]]
 
 ---
@@ -29,7 +29,7 @@
 ### Ufuk Altunbulak
 * Co-create the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1) for the scenario #1 with @roboticustacean (Uygar Apan) [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
 * Prepare the requirements for the criteria of the scenario in the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1). [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
-* Make suggestions and review the mockup @roboticustacean (Uygar Apan) in the page [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1). [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
+* Make suggestions and review the mockup @roboticustacean (Uygar Apan) in the [page](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1). [The issue #59](https://github.com/bounswe/bounswe2026group12/issues/59)
 
 ### Ahmet Ayberk Durak
 * Create Scenario 4 with the team [#62](https://github.com/bounswe/bounswe2026group12/issues/62).
