@@ -47,4 +47,12 @@ User is already registered to the system.
 - **5.2** Clicking the linked recipe shall navigate to the recipe detail page.
 
 ## Mock-up
-List of images illustrating the crucial components of the system and the interaction of the user. 
+<img width="417" height="796" alt="Screenshot 2026-02-19 at 13 59 57" src="https://github.com/user-attachments/assets/eeaa8d38-d8dd-482e-96b3-719152030455" />
+<img width="408" height="784" alt="Screenshot 2026-02-19 at 14 00 03" src="https://github.com/user-attachments/assets/7f2e16da-ab75-408d-beff-aca69e36ad55" />
+
+<img width="436" height="779" alt="Screenshot 2026-02-19 at 14 00 10" src="https://github.com/user-attachments/assets/e4799b87-908b-4b9f-ae6d-c268e3dfcbd0" />
+<img width="396" height="776" alt="Screenshot 2026-02-19 at 14 00 17" src="https://github.com/user-attachments/assets/ef7c673f-d795-4f89-891d-457b78d89f7e" />
+
+
+<img width="401" height="783" alt="Screenshot 2026-02-19 at 14 00 23" src="https://github.com/user-attachments/assets/83075c2a-f0b0-4431-9ba2-b4a1c4732f02" />
+<img width="400" height="791" alt="Screenshot 2026-02-19 at 14 00 30" src="https://github.com/user-attachments/assets/0d1ed316-3103-437a-bd3d-07e5cd5b4cc9" />
