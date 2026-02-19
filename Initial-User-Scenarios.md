@@ -30,17 +30,130 @@ User is a college student who loves trying new recipes and is social enough to l
 **Flow:**  
 They enter the platform → register & log in → watch a recipe → try it themselves → leave a comment on the recipe post.
 
----
 
+---
 ## Scenario 4 | Student Learner (Connecting with the Cook Logic)
 
 **Background:**  
-User is a college student who likes to learn about cooking techniques.
+User is a college student who likes to learn about cooking techniques and wants to better understand the logic behind specific steps in a recipe.
 
 **Flow:**  
 They enter the platform → register & log in → watch a recipe → have questions about the cooking techniques → contact the cook.
 
+**Goal:**  
+Ask the cook questions about specific cooking techniques after watching a recipe, in order to better understand the cooking logic and improve personal skills.
+
 ---
+
+**Detailed Flow**
+
+**Flow diagram**
+
+
+```mermaid
+flowchart TD
+    Start([User enters platform]) --> Home[Home Page]
+    Home --> Browse[Browse / Search Recipes]
+    Browse --> Select[Select Recipe]
+    Select --> RecipeDetail[Recipe Detail Page]
+    RecipeDetail --> Watch[Watch Video & Read Instructions]
+    Watch --> Question{Has question about technique?}
+    Question -->|No| End([End])
+    Question -->|Yes| ContactClick[Click Contact the Cook]
+    ContactClick --> AuthCheck{Already logged in?}
+    AuthCheck -->|No| AuthChoice{Register or Login?}
+    AuthChoice -->|Register| Register[Registration Form]
+    AuthChoice -->|Login| Login[Login Form]
+    Register --> RegisterValidate{Valid?}
+    Login --> LoginValidate{Valid?}
+    RegisterValidate -->|No| Register
+    LoginValidate -->|No| Login
+    RegisterValidate -->|Yes| MessageForm[Message Input Interface]
+    LoginValidate -->|Yes| MessageForm
+    AuthCheck -->|Yes| MessageForm
+    MessageForm --> WriteMessage[Write Question]
+    WriteMessage --> MessageValidate{Message empty?}
+    MessageValidate -->|Yes| MessageError[Show error: message required]
+    MessageError --> WriteMessage
+    MessageValidate -->|No| Send[Send Message]
+    Send --> SendSuccess{Message sent successfully?}
+    SendSuccess -->|No| SendError[Show error: retry]
+    SendError --> MessageForm
+    SendSuccess -->|Yes| Confirmation[Show confirmation notification]
+    Confirmation --> End
+
+```
+
+**Step-by-step summary**
+
+1. **Entry:** User reaches the Home Page (via browser or mobile app).
+2. **Browse/Search:** User browses or searches for publicly available recipes.
+3. **Select Recipe:** User selects a recipe and is redirected to the Recipe Detail Page.
+4. **Consume Content:** User watches the recipe video and reads ingredients and cooking steps.
+5. **Question Trigger:** While reviewing the content, the user develops a question about a specific cooking technique.
+6. **Initiate Contact:** User clicks the “Contact the Cook” button on the Recipe Detail Page.
+7. **Authentication Check:**  
+   - If the user is not logged in, the system redirects them to Register or Login.  
+   - After successful authentication, the user is redirected back to the message interface.
+8. **Compose Message:** User writes their question in the message input field.
+9. **Validation:** System validates that the message field is not empty.
+10. **Send Message:** Upon valid input, the system sends the message to the recipe owner and stores it with contextual metadata (sender, receiver, recipe ID, timestamp).
+11. **Confirmation:** System displays a confirmation notification indicating successful message delivery.
+12. **Completion:** User remains on the Recipe Detail Page or continues browsing the platform.
+
+
+---
+
+### Requirements
+
+**Functional (FR-4.x)**
+
+| ID | Requirement |
+|----|-------------|
+| FR-4.1 | The system shall allow users to browse and search publicly available recipes. |
+| FR-4.2 | The system shall display recipe details including title, description, ingredients, preparation steps, and video (if available). |
+| FR-4.3 | The system shall provide a “Contact the Cook” option on the recipe detail page. |
+| FR-4.4 | The system shall require authentication before allowing a user to send a message to a cook. |
+| FR-4.5 | The system shall support user registration and login functionality. |
+| FR-4.6 | The system shall provide a message input interface for contacting the cook. |
+| FR-4.7 | The system shall validate that the message field is not empty before submission. |
+| FR-4.8 | The system shall store each message with sender ID, receiver ID, recipe ID, and timestamp. |
+| FR-4.9 | The system shall notify the cook about a newly received message. |
+| FR-4.10 | The system shall display a confirmation message after successful message submission. |
+| FR-4.11 | The system shall handle message delivery failures and allow the user to retry submission. |
+
+---
+
+**Non-Functional (NFR-4.x)**
+
+| ID | Requirement |
+|----|-------------|
+| NFR-4.1 | The messaging interface shall be simple and intuitive for student users. |
+| NFR-4.2 | Message submission shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
+| NFR-4.3 | User messages shall be stored securely and protected from unauthorized access. |
+| NFR-4.4 | The system shall maintain data consistency between recipe context and associated message threads. |
+| NFR-4.5 | The system shall provide clear and actionable error messages for authentication and submission failures. |
+
+---
+
+### Traceability
+
+| Scenario Step | Requirement IDs |
+|---------------|-----------------|
+| Enter platform & browse recipes | FR-4.1 |
+| View recipe details | FR-4.2 |
+| Click “Contact the Cook” | FR-4.3 |
+| Authentication (Register / Login) | FR-4.4, FR-4.5 |
+| Compose message | FR-4.6, FR-4.7 |
+| Send message & store data | FR-4.8, FR-4.9, FR-4.10 |
+| Handle submission failure | FR-4.11, NFR-4.5 |
+| Overall messaging usability | NFR-4.1 |
+| System performance during submission | NFR-4.2 |
+| Message security & integrity | NFR-4.3, NFR-4.4 |
+
+
+---
+
 
 ## Scenario 5 | Student Researcher (Search by Region, Filtering Logic)
 
