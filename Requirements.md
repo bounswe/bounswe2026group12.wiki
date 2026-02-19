@@ -55,7 +55,9 @@ to be determined
 | 3.4.2 | System shall notify the recipe creator when a new question is posted on their recipe. |
 | 3.4.3 | System shall notify the user via push/in-app notifications when their question receives a reply. |
 | 3.4.4 | User shall be able to upvote or mark a reply as "Helpful". |
-| 3.4.5 | User shall be able to contact the owner of a recipe via a dedicated button in a recipe's page. |
+| 3.4.5 | User shall be able to contact the owner of a recipe (a Cook) via a dedicated button in a recipe's page. |
+| 3.4.6 | User shall be able to decide whether they can be contacted from their recipes by other users, letting others message them or not. | |
+
 
 ### 3.5 Stories
 | ID | Requirement |
