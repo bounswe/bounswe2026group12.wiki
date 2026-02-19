@@ -14,11 +14,57 @@ They land on the platform → watch a public video → prompted to sign up to co
 
 ## Scenario 2 | Student Learner (Substitution Logic)
 
-**Background:**  
-User is a college student who misses home-cooked meals and wants to make lentil soup but they are missing standard ingredients.
+**Background:** User is a college student living in a dormitory who misses home-cooked meals. They want to make a specific regional lentil soup, but they lack the exact traditional ingredients and only have a basic kitchen scale.
 
-**Flow:**  
-They enter the platform → register & log in → search for the soup → see the ingredients and their substitutions.
+**Actor:** Authenticated User (Student Learner)
+
+**Goal:** Find a recipe and adapt it to available ingredients and measurement systems.
+
+**Pre-conditions:**
+
+* User is signed up and logged in.
+* The platform has an existing database of traditional recipes with mapped ingredient ontologies.
+
+**Scenario Flow:**
+
+1. User is on the **Home Page** and searches for "Traditional Lentil Soup."
+2. User selects a recipe shared by a "Neighborhood Cook."
+3. Application displays the **Recipe Detail Page**, showing ingredients in traditional units (e.g., "3 coffee cups of lentils," "1 knob of butter").
+4. User clicks the **"Convert Units"** toggle.
+5. Application uses the **Unit Conversion** engine to transform traditional measurements into metric units (grams/ml).
+6. User notices they are missing "Clarified Butter (Ghee)" and "Köy Biberi" (Village Pepper).
+7. User clicks the **"Find Substitutions"** button next to the missing ingredients.
+8. Application queries the **Ingredient Ontology** and suggests:
+* *Butter + Oil* as a flavor-profile match for Ghee.
+* *Bell Pepper* as a structural match for Village Pepper.
+
+
+9. User selects the suggested substitutes, and the application updates the **Shopping List** view accordingly.
+
+**Related Requirements:**
+
+1. **Ingredient Ontology & Substitution**
+* **1.1** System shall maintain a hierarchy of ingredients based on flavor, texture, and chemical properties.
+* **1.2** System shall suggest alternative ingredients when a user marks an item as "unavailable."
+* **1.3** Substitutions shall be categorized by "Flavor Match" or "Texture Match."
+
+
+2. **Unit Conversion Logic**
+* **2.1** System shall support conversion between traditional/informal units (cups, pinches, spoons) and standard metric/imperial units.
+* **2.2** Conversions must be ingredient-specific (e.g., a "cup" of flour has a different weight than a "cup" of lentils).
+
+
+3. **Recipe Display & Interaction**
+* **3.1** System shall allow users to toggle between original and converted units.
+* **3.2** System shall allow users to "check off" available ingredients to see what remains to be substituted.
+
+
+4. **Search & Discovery**
+* **4.1** System shall allow users to filter search results based on the availability of ingredients in their "Digital Pantry."
+
+
+
+---
 
 ---
 
