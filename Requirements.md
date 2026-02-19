@@ -24,6 +24,7 @@ to be determined
 ### 3.1 Authentication & Profiles
 | ID | Requirement |
 |----|-------------|
+| 3.0.1 | System shall allow guests to browse the platform without requiring authentication.
 | 3.1.1 | System shall require authentication before allowing access to post and message functionality. |
 | 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features (e.g., search, story creation). |
 | 3.1.3 | System shall allow authenticated users to create posts. |
