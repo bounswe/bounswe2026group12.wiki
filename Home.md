@@ -7,16 +7,16 @@ Our goal is to design and implement a digital platform that preserves culinary h
 
 ## Team Members
 
-*[[Ahmet Akdağ]]
-*[[Ufuk Altunbulak]]
-*[[Uygar Apan]]
-*[[Ahmet Ayberk Durak]]
-*[[Mustafa Çağan İslam]]
-*[[Mustafa Ocak]] (Communicator)
-*[[Eren Can Özkaya]]
-*[[Emirhan Şimşek]]
-*[[Dağlar Eren Tekşen]]
-*[[Ege Uslu]]
+* [[Ahmet Akdağ]]
+* [[Ufuk Altunbulak]]
+* [[Uygar Apan]]
+* [[Ahmet Ayberk Durak]]
+* [[Mustafa Çağan İslam]]
+* [[Mustafa Ocak]] (Communicator)
+* [[Eren Can Özkaya]]
+* [[Emirhan Şimşek]]
+* [[Dağlar Eren Tekşen]]
+* [[Ege Uslu]]
 
 ## 🍲 What is the Project?
 
