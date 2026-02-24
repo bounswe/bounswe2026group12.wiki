@@ -28,8 +28,9 @@
 
 ### Emirhan Şimşek
 * Added the template shared with us as [Scenario Template](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-Template) wiki page so that team members can visit the template more easily. This was the issue 64. [#64](https://github.com/bounswe/bounswe2026group12/issues/64)
-* Discussed about the Scenario 3 with the other team mate and co-created the wiki page for Scenario 3[#61](https://github.com/bounswe/bounswe2026group12/issues/61).
+* Discussed about the Scenario 3 with the other team mate and co-created the wiki page for Scenario 3. [#61](https://github.com/bounswe/bounswe2026group12/issues/61).
 * Made suggestions and edited the mockup for the scenario 3. Also personally added some words on the criteria part. [#61](https://github.com/bounswe/bounswe2026group12/issues/61).
+* Wrote and added the requirements we obtained from our scenario.
 
 ### Eren Can Özkaya
 * Created the [requirements](https://github.com/bounswe/bounswe2026group12/wiki/Requirements) version 1.0 based on the team meeting and scenarios.
