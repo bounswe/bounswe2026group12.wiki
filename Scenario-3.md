@@ -1,5 +1,8 @@
 # User Profile
 
+<img width="1024" height="1024" alt="ChatGPT Image Feb 24, 2026, 10_09_14 AM" src="https://github.com/user-attachments/assets/35322971-e225-4c29-ab58-ade619e9d72a" />
+
+
 The user is a college student living in a dormitory who misses home-cooked meals. As an authenticated "Student Learner" on the platform, they have basic cooking equipment (like a kitchen scale) but lack access to specialized, traditional regional ingredients and measuring tools.
 
 # Goals
