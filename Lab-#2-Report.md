@@ -11,7 +11,7 @@
 
 ## Link to Requirements Wiki Page
 
-[[Requirements Page]](https://github.com/bounswe/bounswe2026group12/wiki/Requirements)
+[Requirements Page](https://github.com/bounswe/bounswe2026group12/wiki/Requirements)
 
 ---
 
