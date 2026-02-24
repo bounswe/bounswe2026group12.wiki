@@ -1,5 +1,3 @@
-# Meeting with Customer Report | 18.02.2026
-
 **Date:** 18th February 2026
 
 ### Participants
