@@ -28,8 +28,16 @@ Discussed use case diagram creation for user scenarios.
 
 Discussed how to complete requirements specification
 
+Project Kickoff Meeting date will be determined in the future.
+
 ---
 
 ### Action Items & Assignees
 * [ ] **Task:** Create use case diagram for the user scenario created in Lab #2 | **Assignee:** Everyone
+* [ ] **Task:** Adjust a day and time slot for Project Kickoff Meeting | **Assignee:** Mustafa Ocak
 * [ ] **Task:** Review requirements specification & add or remove possible parts | **Assignee:** Uygar, Emirhan, Eren Can
+* [ ] **Task:** Help with the creation of the Kanban Board | **Assignee:** Eren Can
+* [ ] **Task:** Research & Development of the Gantt Chart | **Assignee:** Ufuk Altunbulak, Emirhan
+* [ ] **Task:** Create templates for "personal weekly contributions" | **Assignee:** Ufuk Altunbulak
+
+
