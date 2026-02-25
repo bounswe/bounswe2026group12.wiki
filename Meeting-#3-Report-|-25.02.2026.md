@@ -9,7 +9,7 @@
 * [ ] Mustafa Çağan İslam
 * [ ] Ahmet Ayberk Durak
 * [ ] Ufuk Altunbulak
-
+* [ ] Ahmet Akdag
 ---
 
 ### Agenda
