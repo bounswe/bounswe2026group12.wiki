@@ -17,5 +17,5 @@ I'm excited to contribute to this project, learn new technologies, and collabora
 
 ### Contact
 * **Email:** emirhan.simsek@std.bogazici.edu.tr
-* **GitHub:** [@username]https://github.com/Emirhan777
-* **LinkedIn:** [In/YourName]https://www.linkedin.com/in/emirhan-%C5%9Fim%C5%9Fek-717a93166/
+* **GitHub:** https://github.com/Emirhan777
+* **LinkedIn:** https://www.linkedin.com/in/emirhan-%C5%9Fim%C5%9Fek-717a93166/
