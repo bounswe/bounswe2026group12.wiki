@@ -15,7 +15,7 @@
 ---
 
 ## 2. User Personas
-to be determined
+These requirements were obtained from the elicitation questions asked to customers and scenarios 1 to 4 that were crucial in describing what the user interface should be able to do. These scenarios (user personas) were mostly cooking enthusiasts. Some are university students and eager to learn also the cultural background of the food. 
 
 ---
 
@@ -102,14 +102,9 @@ to be determined
 | 4.2.1 | Search results shall load within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 
 ### 4.3 Data Integrity
-to be determined
+| 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
+| 4.3.2 | System shall maintain referential integrity between recipes and linked stories. |
 
 ---
 
-## 5. Technical Constraints
-to be determined
 
----
-
-## 6. Future Scope (Post-MVP)
-to be determined
