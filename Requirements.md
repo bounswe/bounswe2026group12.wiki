@@ -10,6 +10,7 @@
 
 ## 1. Introduction
 **Purpose:** To build a platform that preserves culinary heritage by connecting elder cooks with learners through structured recipes, video stories, and cultural context.
+
 **Scope:** The platform will provide web-based access for users to browse, upload, and interact with culturally significant recipes and stories.
 
 ---
