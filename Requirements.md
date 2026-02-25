@@ -94,7 +94,10 @@ These requirements were obtained from the elicitation questions asked to custome
 ## 4. Non-Functional Requirements
 
 ### 4.1 Accessibility
-to be determined
+| ID | Requirement |
+|----|-------------|
+| 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
+| 4.2.1 | System shall support keyboard navigation for major interactions. |
 
 ### 4.2 Performance
 | ID | Requirement |
@@ -102,6 +105,8 @@ to be determined
 | 4.2.1 | Search results shall load within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 
 ### 4.3 Data Integrity
+| ID | Requirement |
+|----|-------------|
 | 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
 | 4.3.2 | System shall maintain referential integrity between recipes and linked stories. |
 
