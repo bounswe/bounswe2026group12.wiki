@@ -16,7 +16,7 @@
 * Worked alongside with my team for creation of use case diagram 1 [#76](https://github.com/bounswe/bounswe2026group12/issues/76).
 
 ### Eren Can Özkaya
-* Created the use case diagram for scenario 1 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
+* Created the use case diagram for scenario 1 [#76](https://github.com/bounswe/bounswe2026group12/issues/76).
 
 ### Mustafa Çağan İslam
 * Drafted a use case diagram for Scenario 2 with my subgroup partner [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
