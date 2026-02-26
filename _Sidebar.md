@@ -45,15 +45,14 @@
 <details open>
   <summary><b>Scenarios and Mockups</b></summary>
 
-  * [[Use Case Diagram (Initial) - 12]]
   * [[Scenario 1]]
   * [[Scenario 2]]
   * [[Scenario 3]]
   * [[Scenario 4]]
-  * [[Use Case Diagram 1]]
-  * [[Use Case Diagram 2]]
-  * [[Use Case Diagram 3]]
-  * [[Use Case Diagram 4]]
+  * [[Use Case Diagram (Initial) - 1]]
+  * [[Use Case Diagram (Initial) - 2]]
+  * [[Use Case Diagram (Initial) - 3]]
+  * [[Use Case Diagram (Initial) - 4]]
 
 </details>
 
