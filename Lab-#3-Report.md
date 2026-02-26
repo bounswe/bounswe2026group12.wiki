@@ -1,9 +1,9 @@
 # Lab #3 Report
 ## Wiki Pages for Use Case Diagrams
-**Diagram 1:** [[Use Case Diagram 1]]
-**Diagram 2:** [[Use Case Diagram 2]]
-**Diagram 3:** [[Use Case Diagram 3]]
-**Diagram 4:** [[Use Case Diagram 4]]
+**Diagram 1:** [[Use Case Diagram (Initial) - 1]]
+**Diagram 2:** [[Use Case Diagram (Initial) - 2]]
+**Diagram 3:** [[Use Case Diagram (Initial) - 3]]
+**Diagram 4:** [[Use Case Diagram (Initial) - 4]]
 
 ## Individual Contributions
 ### Mustafa Ocak
