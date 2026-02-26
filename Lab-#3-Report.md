@@ -8,6 +8,9 @@
 ## Individual Contributions
 ### Uygar Apan
 * Drafted a use case diagram for Scenario 2 with @ufukaltunbulak [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
+### Mustafa Çağan İslam
+* Drafted a use case diagram for Scenario 3 with my subgroup partner [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
+* Created a wiki page for Scenario 3 with my subgroup partner [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 ### Mustafa Ocak
 * Created the lab report for lab #3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
 * Worked alongside with my team for creation of use case diagram 1 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
