@@ -28,7 +28,9 @@
 * Showed how to use Plant UML to some of my group mates. [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 * Also did a diagram using the Lucid Apps website. This was easier to edit by hand and made it easier to discuss on the diagram. [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 
-
+### Dağlar Eren Tekşen
+* Created the use case diagram for scenario 4 [#73](https://github.com/bounswe/bounswe2026group12/issues/73).
+* Started to form a unified use case diagram. [#75](https://github.com/bounswe/bounswe2026group12/issues/75).
 
 ### Ahmet Ayberk Durak
 * Created use case diagram 1 with my team. [#76](https://github.com/bounswe/bounswe2026group12/issues/76).
