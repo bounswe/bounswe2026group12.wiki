@@ -12,7 +12,10 @@
 * Worked alongside with my partner for the wiki page of the Scenario 3.
 
 ### Ufuk Altunbulak
-* Read and discussed the [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2) with Uygar Apan and made a draft of the UML diagram on a whiteboard drawing application on a tablet, then written a code to produce the UML diagram by using PlantUML extension on VSCode and added the generated PNG image on the wiki [page](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Diagram-%28Initial%29---2) [The issue #71](https://github.com/bounswe/bounswe2026group12/issues/71)
+* Read and discussed the [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2) with Uygar Apan 
+* Made a draft of the UML diagram on a whiteboard drawing application on a tablet
+* Wrote a code to produce the UML diagram by using PlantUML extension on VSCode
+* Added the generated PNG image on the wiki [page](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Diagram-%28Initial%29---2) [The issue #71](https://github.com/bounswe/bounswe2026group12/issues/71)
 
 ### Uygar Apan
 * Drafted a use case diagram for Scenario 2 with @ufukaltunbulak [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
