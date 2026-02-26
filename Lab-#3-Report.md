@@ -16,7 +16,7 @@
 
 ### Uygar Apan
 * Drafted a use case diagram for Scenario 2 with @ufukaltunbulak [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
-* Contributed to the wiki page for Scenario 2 [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Diagram-%28Initial%29---2)
+* Contributed to the wiki page for [Scenario 2](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Diagram-%28Initial%29---2)
 * Reviewed Scenario 1 UML diagram
 
 ### Mustafa Çağan İslam
