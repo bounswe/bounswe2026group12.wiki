@@ -13,6 +13,9 @@
 
 ### Uygar Apan
 * Drafted a use case diagram for Scenario 2 with @ufukaltunbulak [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
+* Created the wiki page for Scenario 2 
+* Reviewed Scenario 1cUML diagram
+
 ### Mustafa Çağan İslam
 * Drafted a use case diagram for Scenario 3 with my subgroup partner [laternis](https://github.com/laternis) [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 * Created a wiki page for Scenario 3 with my subgroup partner [laternis](https://github.com/laternis) [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
