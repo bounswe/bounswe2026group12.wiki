@@ -13,7 +13,7 @@
 * Created a wiki page for Scenario 3 with my subgroup partner [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 ### Mustafa Ocak
 * Created the lab report for lab #3 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
-* Worked alongside with my team for creation of use case diagram 1 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
+* Worked alongside with my team for creation of use case diagram 1 [#76](https://github.com/bounswe/bounswe2026group12/issues/76).
 
 ### Eren Can Özkaya
 * Created the use case diagram for scenario 1 [#18](https://github.com/bounswe/bounswe2026group12/issues/18).
