@@ -45,6 +45,7 @@
 <details open>
   <summary><b>Scenarios and Mockups</b></summary>
 
+  * [[Use Case Diagram (Initial) - 12]]
   * [[Scenario 1]]
   * [[Scenario 2]]
   * [[Scenario 3]]
