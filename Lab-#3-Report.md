@@ -17,3 +17,6 @@
 
 ### Mustafa Çağan İslam
 * Drafted a use case diagram for Scenario 2 with my subgroup partner [#71](https://github.com/bounswe/bounswe2026group12/issues/71)
+
+### Ahmet Ayberk Durak
+* Worked alongside with my team for creation of use case diagram 1 [#29](https://github.com/bounswe/bounswe2026group12/issues/29).
