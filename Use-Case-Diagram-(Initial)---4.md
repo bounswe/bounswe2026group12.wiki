@@ -16,6 +16,18 @@ Assumptions
 
 * Story becomes publicly visible after successful validation and publishing.
 
+Ambiguities
+
+* It is unclear whether recipe search is keyword-based, filter-based, or only preview-based. The scenario mentions a preview list, while the criteria mention search capability.
+
+* It is not explicitly stated whether linking a recipe is mandatory or optional. Based on criteria (2.2), it is assumed to be optional.
+
+* The draft-saving behavior (auto-save, manual save, or no save) is not specified.
+
+* Error handling details (e.g., what exact message appears if validation fails) are not defined.
+
+* Internal components such as database storage, validation logic, and routing/navigation logic are system internals and therefore not modeled as separate actors.
+
 Issues to be considered for merging with other use case diagrams
 
 * The relationship between Story and Recipe (linking vs referencing vs embedding) should be designed considering all diagrams.
