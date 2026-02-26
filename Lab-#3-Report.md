@@ -18,8 +18,6 @@
 ### Eren Can Özkaya
 * Created the use case diagram for scenario 1 [#76](https://github.com/bounswe/bounswe2026group12/issues/76).
 
-
-
 ### Ahmet Akdağ
 * Drafted a use case diagram with my partner [Cagan](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-%C3%87a%C4%9Fan-%C4%B0slam) in  [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 
