@@ -27,6 +27,7 @@
 * Drafted initial use case diagram for scenario 3 on paper. Used this initial design to create a diagram using Plant UML.  Discussed how to improve the diagram we had. [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 * Showed how to use Plant UML to some of my group mates. [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
 * Also did a diagram using the Lucid Apps website. This was easier to edit by hand and made it easier to discuss on the diagram. [#72](https://github.com/bounswe/bounswe2026group12/issues/72)
+* Started discussing how to unify the use case diagrams for all scenarios. [#75](https://github.com/bounswe/bounswe2026group12/issues/75).
 
 ### Dağlar Eren Tekşen
 * Created the use case diagram for scenario 4 [#73](https://github.com/bounswe/bounswe2026group12/issues/73).
