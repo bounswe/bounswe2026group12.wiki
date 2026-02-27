@@ -51,10 +51,15 @@ https://github.com/topics/recipe-app
 https://github.com/kamranahmedse/recipe-app
 
 ## 🎦 Scenarios
-🍳 Cooking Hobbyist Scenario
 
-A university student wants to cook a traditional dish but only has limited ingredients in their fridge.
-They enter available ingredients into the platform.
+  * [[Scenario 1]]
+  * [[Scenario 2]]
+  * [[Scenario 3]]
+  * [[Scenario 4]]
+  * [[Use Case Diagram (Initial) - 1]]
+  * [[Use Case Diagram (Initial) - 2]]
+  * [[Use Case Diagram (Initial) - 3]]
+  * [[Use Case Diagram (Initial) - 4]]
 
 ## 📋 Templates
 
