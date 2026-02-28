@@ -41,7 +41,7 @@
   * [[Requirements]]
   * [[Elicitation Questions]]
   * [[Initial User Scenarios]]
-  * [[Use Case Diagram]]
+  * [[Use Case Diagram (Final)]]
 </details>
 
 <details open>
