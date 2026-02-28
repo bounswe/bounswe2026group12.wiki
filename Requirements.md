@@ -27,8 +27,9 @@ These requirements were obtained from the elicitation questions asked to custome
 | 3.0.1 | System shall allow guests to browse the platform without requiring authentication.
 | 3.0.2 | System shall allow users to register and log in to the platform.
 | 3.1.1 | System shall require authentication before allowing access to post and message functionality. |
-| 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features (e.g., search, story creation). |
+| 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features (e.g., message, story creation). |
 | 3.1.3 | System shall allow authenticated users to create posts. |
+| 3.1.4 | System shall allow guest users to browse stories, recipes and use search functionality. |
 
 ### 3.2 Recipe Management
 | ID | Requirement |
