@@ -30,7 +30,7 @@ The Cross-Generational Recipe & Food Heritage Platform is a collaborative web pl
 
 [[Elicitation Questions]]
 
-[[Use Case Diagram]
+[[Use Case Diagram]]
 
 ## 📝 Meeting Notes
 
