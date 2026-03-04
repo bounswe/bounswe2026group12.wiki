@@ -60,7 +60,7 @@
 
 
 <details open>
-  <summary><b>Class Diagram</b></summary>
+  <summary><b>Class Diagrams</b></summary>
 
   * [[Class Diagram - Subgroup 1]]
   * [[Class Diagram - Subgroup 2]]
