@@ -60,6 +60,16 @@
 
 
 <details open>
+  <summary><b>Class Diagram</b></summary>
+
+  * [[Class Diagram - Subgroup 1]]
+  * [[Class Diagram - Subgroup 2]]
+  * [[Class Diagram - Subgroup 3]]
+  * [[Class Diagram - Subgroup 4]]
+
+</details>
+
+<details open>
   <summary><b>🛠️ Templates</b></summary>
 
   * [[About Me Template]]
