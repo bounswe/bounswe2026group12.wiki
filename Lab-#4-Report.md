@@ -60,6 +60,7 @@
 * Reviewed my friend's scenario (scenario 10) sequence diagram: [#89](https://github.com/bounswe/bounswe2026group12/issues/89)
 * Reviewed my friend's scenario (scenario 6) sequence diagram: [#91](https://github.com/bounswe/bounswe2026group12/issues/91)
 * Worked alongside with my team on unifying the use case diagrams task: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
+* Opened the issue for developing Class Diagram based on the gaps from scenario 8's sequence diagram. [#98](https://github.com/bounswe/bounswe2026group12/issues/98)
 
 ### Emirhan Şimşek
 * Created my scenario's (scenario 10) sequence diagram: https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10
