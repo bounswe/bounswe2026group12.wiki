@@ -1,6 +1,8 @@
 # Lab #4 Report
 ## Wiki Pages for Class Diagrams
 * Class Diagram: [[Class Diagram]]
+## Wiki Page for Design and Implementation
+* [Meeting for the Design and Implementation | 05.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Design-and-Implementation-%7C-05.03.2026)
 
 ## Wiki Pages for Sequence Diagrams
 * Diagram 1:[[Sequence Diagram - 1]]
