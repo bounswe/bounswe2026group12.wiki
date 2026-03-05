@@ -60,6 +60,7 @@
 ### Dağlar Eren Tekşen
 
 ### Ahmet Ayberk Durak
+* Completed the class diagram with my partners for prelab [MustafaOcak](https://github.com/mustafaocakxyz) [ErenCanOzkaya](https://github.com/ErenCanOzkaya) [#82](https://github.com/bounswe/bounswe2026group12/issues/82)
 * Opened the issue for my assigned sequence diagram [#91](https://github.com/bounswe/bounswe2026group12/issues/91)
 * Created my scenario's (scenario 6) sequence diagram: https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram--6
 * Unified the use case diagrams with my team: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
