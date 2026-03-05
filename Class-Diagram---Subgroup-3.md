@@ -60,98 +60,98 @@ Maintains a list of ingredients that the user needs to buy when preparing a reci
 
 
 
-'''@mermaid
+```mermaid
 classDiagram
-    %% Core Domain
-    class User {
-        +UUID id
-        +String username
-        +String email
-        +String profileBio
-        +search(query) List~Content~
-        +viewDetail(contentId)
-        +viewProfile()
-        +shareStory(story)
-        +shareRecipe(recipe)
-    }
 
-    class Content {
-        <<abstract>>
-        +UUID id
-        +String title
-        +String description
-        +Date creationDate
-        +getOwnerUsername() String
-    }
+%% Core Domain
+class User {
+    +UUID id
+    +String username
+    +String email
+    +String profileBio
+    +search(query) List~Content~
+    +viewDetail(contentId)
+    +viewProfile()
+    +shareStory(story)
+    +shareRecipe(recipe)
+}
 
-    class Recipe {
-        +int servings
-        +String instructions
-        +getIngredients() List~IngredientItem~
-        +getSteps() List~String~
-        +getPreview() String
-    }
+class Content {
+    <<abstract>>
+    +UUID id
+    +String title
+    +String description
+    +Date creationDate
+    +getOwnerUsername() String
+}
 
-    class Story {
-        +String body
-        +String videoUrl
-        +Date publishDate
-        +Boolean isPublished
-        +getTranscript() String
-        +fillContent(title, body)
-        +linkRecipe(recipe)
-        +publish()
-    }
+class Recipe {
+    +int servings
+    +String instructions
+    +getIngredients() List~IngredientItem~
+    +getSteps() List~String~
+    +getPreview() String
+}
 
-    class IngredientItem {
-        +String name
-        +double quantity
-        +String unit
-        +boolean available
-        +markAvailable()
-        +markMissing()
-    }
+class Story {
+    +String body
+    +String videoUrl
+    +Date publishDate
+    +Boolean isPublished
+    +getTranscript() String
+    +fillContent(title, body)
+    +linkRecipe(recipe)
+    +publish()
+}
 
-    %% Controllers & Services
-    class PlatformController {
-        +getHomeFeed() Feed
-        +search(keyword) List~Content~
-        +searchStories(keyword) List~Story~
-        +searchRecipes(keyword) List~Recipe~
-        +listAndPreviewRecipes(user) List~Recipe~
-        +selectRecipe(recipeId) Recipe
-    }
+class IngredientItem {
+    +String name
+    +double quantity
+    +String unit
+    +boolean available
+    +markAvailable()
+    +markMissing()
+}
 
-    class UnitConverter {
-        +convert(value, fromUnit, toUnit) double
-        +toggleSystem(system)
-    }
+%% Controllers & Services
+class PlatformController {
+    +getHomeFeed() Feed
+    +search(keyword) List~Content~
+    +searchStories(keyword) List~Story~
+    +searchRecipes(keyword) List~Recipe~
+    +listAndPreviewRecipes(user) List~Recipe~
+    +selectRecipe(recipeId) Recipe
+}
 
-    class SubstitutionService {
-        +findSubstitutes(ingredientName) List~String~
-        +selectSubstitute(oldName, newName)
-    }
+class UnitConverter {
+    +convert(value, fromUnit, toUnit) double
+    +toggleSystem(system)
+}
 
-    class ShoppingList {
-        +List~String~ items
-        +addItem(itemName)
-        +removeItem(itemName)
-    }
+class SubstitutionService {
+    +findSubstitutes(ingredientName) List~String~
+    +selectSubstitute(oldName, newName)
+}
 
-    %% Inheritance Relationships
-    Content <|-- Recipe
-    Content <|-- Story
+class ShoppingList {
+    +List~String~ items
+    +addItem(itemName)
+    +removeItem(itemName)
+}
 
-    %% Associations & Aggregations
-    User "1" --> "*" Content : creates / views
-    Recipe "1" *-- "*" IngredientItem : contains
-    Story "*" --> "*" Recipe : links to
+%% Inheritance
+Content <|-- Recipe
+Content <|-- Story
 
-    %% Dependencies (Controllers/Services)
-    PlatformController ..> User : manages
-    PlatformController ..> Content : manages
-    Recipe ..> UnitConverter : uses
-    Recipe ..> SubstitutionService : uses
-    SubstitutionService ..> ShoppingList : updates
+%% Associations
+User "1" --> "*" Content : creates/views
+Recipe "1" *-- "*" IngredientItem : contains
+Story "*" --> "*" Recipe : links
 
-'''
+%% Dependencies
+PlatformController ..> User : manages
+PlatformController ..> Content : manages
+Recipe ..> UnitConverter : uses
+Recipe ..> SubstitutionService : uses
+SubstitutionService ..> ShoppingList : updates
+```
