@@ -62,7 +62,6 @@
 
 <details open>
   <summary><b>Class Diagrams</b></summary>
-
   * [[Class Diagram]]
   * [[Class Diagram - Subgroup 1]]
   * [[Class Diagram - Subgroup 2]]
