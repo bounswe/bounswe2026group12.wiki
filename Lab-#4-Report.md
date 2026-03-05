@@ -30,6 +30,7 @@
 -Finished the class diagram with my partner @laternis 83
 
 ### Mustafa Ocak
+* Created my scenario's (scenario 10) sequence diagram [page](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10)
 
 ### Eren Can Özkaya
 
