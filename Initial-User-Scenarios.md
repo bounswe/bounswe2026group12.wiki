@@ -119,11 +119,101 @@ Related Requirements:
 
 ## Scenario 3 | Student Learner (Commenting Logic)
 
-**Background:**  
-User is a college student who loves trying new recipes and is social enough to leave comments.
+## Scenario 11 | Preserve a Family Recipe with a Voice Story
 
-**Flow:**  
-They enter the platform → register & log in → watch a recipe → try it themselves → leave a comment on the recipe post.
+**Background:**  
+An elderly mother has a traditional family dessert recipe with a story behind it. The recipe has been passed down through generations. During a Ramadan Bayram many years ago in the village, there was an abundance of pumpkin, semolina, milk, and melon, which inspired the creation of a unique dessert called *melon semolina pudding*.  
+
+Her son wants to preserve this recipe and story so that it is not lost in the future. Since the mother does not like writing, she records the story as a voice message, and her son later adds written details and publishes it on the platform.
+
+**Actor:**  
+Authenticated User (Son)
+
+**Goal:**  
+Record a story from a family member and publish it together with a recipe so the family tradition can be preserved.
+
+**Pre-conditions:**
+- User is signed up for the platform.
+- User is logged in.
+- User has access to a device capable of recording audio.
+
+**Scenario Flow:**
+
+1. User is on the **Home Page**.
+2. User clicks the **“Share a Story”** button.
+3. Application opens the **Story Creation screen** in draft mode.
+4. User clicks the **“Record Story”** option.
+5. The mother narrates the history of the dessert through a **voice recording**.
+6. Application saves the **audio recording** as part of the story draft.
+7. User adds a **title** and short **written description** explaining the recipe.
+8. User clicks the **“Add Recipe”** option.
+9. Application displays the **Recipe Creation screen**.
+10. User enters the **ingredients and preparation steps** based on the mother's instructions.
+11. User links the newly created recipe to the story.
+12. User clicks the **“Publish Story”** button.
+13. Application publishes the story together with the linked recipe so that other users can discover it.
+
+---
+
+## Related Requirements
+
+### 1. Authentication & Access Control
+- **1.1** System shall allow authenticated users to create stories and recipes.
+- **1.2** Unauthenticated users shall be redirected to the login/register page before accessing content creation features.
+
+### 2. Story Creation Requirements
+- **2.1** System shall allow users to create stories that include text descriptions.
+- **2.2** System shall allow stories to contain voice recordings.
+- **2.3** System shall store uploaded audio recordings as part of the story content.
+
+### 3. Recipe Creation Requirements
+- **3.1** System shall allow users to create recipes by entering ingredients and preparation steps.
+- **3.2** System shall allow users to link a recipe to a story.
+
+### 4. Publishing Requirements
+- **4.1** System shall validate that required fields are filled before allowing publishing.
+- **4.2** On successful publishing attempt, the story and its linked recipe shall become publicly visible.
+
+### 5. Navigation & Display Requirements
+- **5.1** Story detail page shall display the story text and audio recording.
+- **5.2** Story detail page shall display a preview of the linked recipe.
+- **5.3** Clicking the linked recipe shall navigate to the recipe detail page.
+
+
+```mermaid
+flowchart TD
+
+A[User opens Home Page] --> B[Click "Share a Story"]
+B --> C[Story Creation Screen Opens]
+
+C --> D[User clicks "Record Story"]
+D --> E[Mother records voice story]
+
+E --> F[System saves audio recording]
+
+F --> G[User adds Title and Description]
+
+G --> H[User clicks "Add Recipe"]
+
+H --> I[Recipe Creation Screen Opens]
+
+I --> J[User enters Ingredients]
+
+J --> K[User enters Preparation Steps]
+
+K --> L[User links Recipe to Story]
+
+L --> M[User clicks "Publish Story"]
+
+M --> N[System validates required fields]
+
+N --> O{Fields complete?}
+
+O -->|No| C
+O -->|Yes| P[Story and Recipe Published]
+
+P --> Q[Story Page shows audio story and recipe preview]
+```
 
 
 ---
