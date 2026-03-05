@@ -32,6 +32,7 @@
   * [Lab #1 Report](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%231-Report)
   * [[Lab #2 Report]]
   * [[Lab #3 Report]]
+  * [[Lab #4 Report]]
   * [[Lab Template]]
 </details>
 
