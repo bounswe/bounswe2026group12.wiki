@@ -19,7 +19,7 @@
 * [Meeting #1 Report | 11.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%231-Report-%7C-11.02.2026)
 * [Meeting #2 Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%232-Report-%7C-18.02.2026)
 * [Meeting #3 Report | 25.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%233-Report-%7C-25.02.2026)
-* [Meeting #4 Report | 05.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%233-Report-%7C-05.03.2026)
+* [Meeting #4 Report | 05.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%234-Report-%7C-05.03.2026)
 * [Meeting with Customer Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-with-Customer)
 * [Use Case Meeting Report | 28.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Meeting-Report-%7C-28.02.2026)
 * [[All Meeting Notes]]
