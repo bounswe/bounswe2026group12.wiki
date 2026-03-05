@@ -11,7 +11,7 @@
 * Diagram 6:[[Sequence Diagram - 6]]
 * Diagram 7:[[Sequence Diagram - 7]]
 * Diagram 8:[[Sequence Diagram - 8]]
-* Diagram 9: [[Sequence Diagram - 9]]
+* Diagram 9: [Sequence Diagram - 9](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram-%E2%80%90-9)
 * Diagram 10:[[Sequence Diagram - 10]]
 
 ## Individual Contributions
