@@ -59,6 +59,10 @@
 * Worked alongside with my team on unifying the use case diagrams task: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
 
 ### Emirhan Şimşek
+* Created my scenario's (scenario 10) sequence diagram: https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10
+* Opened the main issues for my team to add their sub issues below it [#86](https://github.com/bounswe/bounswe2026group12/issues/86) and [#81](https://github.com/bounswe/bounswe2026group12/issues/81)
+* Reviewed my friend's scenario (scenario 2) sequence diagram: [#95](https://github.com/bounswe/bounswe2026group12/issues/95)
+* Reviewed and discussed further with my team on the unified use case diagram: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
 
 ### Dağlar Eren Tekşen
 
