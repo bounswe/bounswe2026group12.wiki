@@ -58,7 +58,7 @@ Maintains a list of ingredients that the user needs to buy when preparing a reci
 - **ShoppingList** is updated when users select ingredient substitutions or mark ingredients as missing.
 - Fields and methods are kept at an **elementary level**, since this stage focuses on identifying core system classes rather than detailed implementation.
 
-
+'''@mermaid
 classDiagram
     %% Core Domain
     class User {
@@ -151,3 +151,5 @@ classDiagram
     Recipe ..> UnitConverter : uses
     Recipe ..> SubstitutionService : uses
     SubstitutionService ..> ShoppingList : updates
+
+'''
