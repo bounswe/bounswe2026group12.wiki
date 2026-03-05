@@ -35,6 +35,7 @@
 
 ### Mustafa Ocak
 * Created my scenario's (scenario 10) sequence diagram: [page]https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10
+* Reviewed my friend's scenario (scenario 8) sequence diagram: [#88](https://github.com/bounswe/bounswe2026group12/issues/88)
 
 
 ### Eren Can Özkaya
