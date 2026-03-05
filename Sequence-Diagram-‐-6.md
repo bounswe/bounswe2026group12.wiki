@@ -1,4 +1,4 @@
-Sequence diagram for Scenario 6
+Sequence diagram for Scenario 6 from [initial scenarios](https://github.com/bounswe/bounswe2026group12/wiki/Initial-User-Scenarios)
 
 ```mermaid
 sequenceDiagram
