@@ -20,6 +20,8 @@
 * Finished the issue for my assigned sequence diagram which is Scenario5 [#93](https://github.com/bounswe/bounswe2026group12/issues/93)
 * Completed the class diagram with my partner for prelab [CaganIslam](https://github.com/CaganIslam) [#83](https://github.com/bounswe/bounswe2026group12/issues/83)
 * Helped for merging the classes design.
+* Reviewed the issue [#92](https://github.com/bounswe/bounswe2026group12/issues/92)
+
 
 ### Ufuk Altunbulak
 * Created the [page](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram-%E2%80%90-9) for the sequence diagram for the Scenario 9. [The issue #94](https://github.com/bounswe/bounswe2026group12/issues/94)
