@@ -10,7 +10,6 @@ classDiagram
         -int userId
         -String username
         -String email
-        -String password
         -UserRole role
         +register() void
         +login() void
