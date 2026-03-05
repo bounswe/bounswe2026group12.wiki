@@ -27,9 +27,9 @@
 
 ### Mustafa Çağan İslam
 
-*Opened the issue for my assigned sequence diagram [#92](https://github.com/bounswe/bounswe2026group12/issues/72)
+* Opened the issue for my assigned sequence diagram [#92](https://github.com/bounswe/bounswe2026group12/issues/72)
 
-*Finished the class diagram with my partner for prelab [laternis](https://github.com/laternis) [#83](https://github.com/bounswe/bounswe2026group12/issues/83)
+* Finished the class diagram with my partner for prelab [laternis](https://github.com/laternis) [#83](https://github.com/bounswe/bounswe2026group12/issues/83)
 
 ### Mustafa Ocak
 
