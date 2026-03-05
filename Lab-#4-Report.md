@@ -65,6 +65,9 @@
 * Reviewed and discussed further with my team on the unified use case diagram: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
 
 ### Dağlar Eren Tekşen
+* Created my scenario's (scenario 2) sequence diagram: https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---2
+* Opened the sub issue for myself to do my sequence diagram
+* Reviewed and discussed further with my team on the unified use case diagram
 
 ### Ahmet Ayberk Durak
 * Completed the class diagram with my partners for prelab [MustafaOcak](https://github.com/mustafaocakxyz) [ErenCanOzkaya](https://github.com/ErenCanOzkaya) [#82](https://github.com/bounswe/bounswe2026group12/issues/82)
