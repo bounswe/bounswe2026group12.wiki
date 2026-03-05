@@ -14,10 +14,6 @@
 * Diagram 9: [Sequence Diagram - 9](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram-%E2%80%90-9)
 * Diagram 10:[[Sequence Diagram - 10]]
 
-## Notes from Our Discussion
-![WhatsApp Image 2026-03-05 at 14 24 58](https://github.com/user-attachments/assets/cb2b0c4f-3b67-4a09-9cb1-a93aca63815b)
-
-
 ## Individual Contributions
 
 ### Ahmet Akdağ
