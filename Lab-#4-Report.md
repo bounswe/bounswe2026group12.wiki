@@ -38,6 +38,7 @@
 ### Mustafa Ocak
 * Created my scenario's (scenario 10) sequence diagram: https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10
 * Reviewed my friend's scenario (scenario 8) sequence diagram: [#88](https://github.com/bounswe/bounswe2026group12/issues/88)
+* Reviewed my friend's scenario (scenario 6) sequence diagram: [#91](https://github.com/bounswe/bounswe2026group12/issues/91)
 * Worked alongside with my team on unifying the use case diagrams task: [#75](https://github.com/bounswe/bounswe2026group12/issues/75)
 * Created lab #4 report: [#95](https://github.com/bounswe/bounswe2026group12/issues/95)
 
