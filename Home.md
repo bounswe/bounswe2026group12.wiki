@@ -1,11 +1,15 @@
+
+
+
 # 🍽️  Cross-Generational Recipe & Food Heritage Platform 🍽️ 
 
 ## 👥 Who Are We?
 
 We are a group of students from the Software Engineering course at Boğaziçi University.
 Our goal is to design and implement a digital platform that preserves culinary heritage and connects generations through recipies.
-<img src="https://github.com/user-attachments/assets/0fdf6f71-cb92-4ad0-829d-e734a55d7865" width="400">
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0fdf6f71-cb92-4ad0-829d-e734a55d7865" width="400">
+</p>
 
 ## Team Members
 
