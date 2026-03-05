@@ -1,4 +1,6 @@
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" />
+
 
 
 # 🍽️  Cross-Generational Recipe & Food Heritage Platform 🍽️ 
