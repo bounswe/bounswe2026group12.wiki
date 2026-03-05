@@ -16,54 +16,54 @@ Actors:
 
 ### Diagram
 
-```
+```mermaid
 sequenceDiagram
-    actor User
-    participant App
-    participant Database
+    actor User as User
+    participant App as App
+    participant Database as Database
 
     Note over User,Database: Pre-condition: User is NOT logged in (Guest)
 
-    User->>App: 1. Open Home Page
-    App->>Database: 2. Fetch public content (videos, recipes, stories)
-    Database-->>App: 3. Return public content list
-    App-->>User: 4. Display Home Page with featured content
+    User->>App: Open Home Page
+    App->>Database: Fetch public content (videos, recipes, stories)
+    Database-->>App: Return public content list
+    App-->>User: Display Home Page with featured content
 
-    User->>App: 5. Click on Video Card "Aegean Herb Stew – History & Technique"
-    App->>Database: 6. Fetch video details, metadata, and comments
-    Database-->>App: 7. Return video data, region/culture tags, and comments
-    App-->>User: 8. Display Content Detail Page (video player, recipe summary, tags, read-only comments)
+    User->>App: Click on Video Card "Aegean Herb Stew"
+    App->>Database: Fetch video details, metadata, and comments
+    Database-->>App: Return video data, region/culture tags, and comments
+    App-->>User: Display Content Detail Page (video player, recipe summary, tags, read-only comments)
 
     Note over User,App: User watches the video and scrolls to Comments area
 
-    User->>App: 9. Click "Write a comment"
-    App->>App: 10. Check authentication status
+    User->>App: Click "Write a comment"
+    App->>App: Check authentication status
 
     alt User is Guest (not authenticated)
-        App-->>User: 11. Show Authentication Gate modal ("Sign up or Log in to comment")
+        App-->>User: Show Authentication Gate modal ("Sign up or Log in to comment")
 
         alt Sign Up
-            User->>App: 12. Click "Sign Up" and submit registration form
-            App->>Database: 13. Create new user account
-            Database-->>App: 14. Account created, session token returned
+            User->>App: Click "Sign Up" and submit registration form
+            App->>Database: Create new user account
+            Database-->>App: Account created, session token returned
         else Log In
-            User->>App: 12. Click "Log In" and submit credentials
-            App->>Database: 13. Validate credentials
-            Database-->>App: 14. Authentication success, session token returned
+            User->>App: Click "Log In" and submit credentials
+            App->>Database: Validate credentials
+            Database-->>App: Authentication success, session token returned
         end
 
-        App-->>User: 15. Redirect back to Content Detail Page (context preserved)
+        App-->>User: Redirect back to Content Detail Page (context preserved)
 
-        User->>App: 16. Type and submit comment
-        App->>Database: 17. Store comment
-        Database-->>App: 18. Comment saved
-        App-->>User: 19. Display newly posted comment
+        User->>App: Type and submit comment
+        App->>Database: Store comment
+        Database-->>App: Comment saved
+        App-->>User: Display newly posted comment
 
     else User is already authenticated
-        User->>App: 11. Type and submit comment
-        App->>Database: 12. Store comment
-        Database-->>App: 13. Comment saved
-        App-->>User: 14. Display newly posted comment
+        User->>App: Type and submit comment
+        App->>Database: Store comment
+        Database-->>App: Comment saved
+        App-->>User: Display newly posted comment
     end
 ```
 
