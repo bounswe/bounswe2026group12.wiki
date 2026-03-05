@@ -29,7 +29,10 @@
 * Choose the Scenario #9 for the creation the scenario diagram.
 
 ### Uygar Apan
-
+* Opened the issue Create sequence diagram for use case scenario 4 [#90](https://github.com/bounswe/bounswe2026group12/issues/90)
+* Created related sequence diagram and created its [wiki page](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---4) 
+* Discussed class diagrams for the project with the group.
+* Reviewed (but not closed) the issue of Ufuk's case. 
 
 ### Mustafa Çağan İslam
 
