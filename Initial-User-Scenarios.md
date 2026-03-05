@@ -120,74 +120,82 @@ Related Requirements:
 ## Scenario 3 | Student Learner (Commenting Logic)
 
 **Background:**  
-An elderly mother has a traditional family dessert recipe with a story behind it. The recipe has been passed down through generations. During a Ramadan Bayram many years ago in the village, there was an abundance of pumpkin, semolina, milk, and melon, which inspired the creation of a unique dessert called *melon semolina pudding*.  
+A young man wants to preserve a traditional dessert recipe that belongs to his elderly mother. The recipe has been passed down through generations in their family. During a Ramadan Bayram many years ago in their village, there was an abundance of pumpkin, semolina, milk, and melon. Using these ingredients, the family created a unique dessert called *melon semolina pudding*.  
 
-Her son wants to preserve this recipe and story so that it is not lost in the future. Since the mother does not like writing, she records the story as a voice message, and her son later adds written details and publishes it on the platform.
+The young man worries that this tradition might be lost in the future. His mother prefers speaking rather than writing, so she records the story behind the recipe using a voice recording. The young man then adds written details and publishes the story and recipe on the platform so it can be preserved and shared.
+
+---
 
 **Actor:**  
-Authenticated User (Son)
+Young Man (Authenticated User)
+
+---
 
 **Goal:**  
-Record a story from a family member and publish it together with a recipe so the family tradition can be preserved.
+Record his mother’s story and publish it together with the family recipe so that the tradition can be preserved.
+
+---
 
 **Pre-conditions:**
-- User is signed up for the platform.
-- User is logged in.
-- User has access to a device capable of recording audio.
+- The young man is signed up for the platform.
+- The young man is logged in.
+- The device supports audio recording.
+
+---
 
 **Scenario Flow:**
 
-1. User is on the **Home Page**.
-2. User clicks the **“Share a Story”** button.
-3. Application opens the **Story Creation screen** in draft mode.
-4. User clicks the **“Record Story”** option.
-5. The mother narrates the history of the dessert through a **voice recording**.
-6. Application saves the **audio recording** as part of the story draft.
-7. User adds a **title** and short **written description** explaining the recipe.
-8. User clicks the **“Add Recipe”** option.
-9. Application displays the **Recipe Creation screen**.
-10. User enters the **ingredients and preparation steps** based on the mother's instructions.
-11. User links the newly created recipe to the story.
-12. User clicks the **“Publish Story”** button.
-13. Application publishes the story together with the linked recipe so that other users can discover it.
+1. The young man is on the **Home Page**.
+2. He clicks the **Share Story** button.
+3. The application opens the **Story Creation screen** in draft mode.
+4. The young man clicks the **Record Story** option.
+5. His mother narrates the history of the dessert using a **voice recording**.
+6. The application saves the **audio recording** as part of the story draft.
+7. The young man adds a **title** and short **written description** explaining the recipe.
+8. He clicks the **Add Recipe** option.
+9. The application opens the **Recipe Creation screen**.
+10. The young man enters the **ingredients and preparation steps** based on his mother’s instructions.
+11. He links the recipe to the story.
+12. The young man clicks the **Publish Story** button.
+13. The application publishes the story together with the linked recipe so other users can discover it.
 
 ---
 
 ## Related Requirements
 
 ### 1. Authentication & Access Control
-- **1.1** System shall allow authenticated users to create stories and recipes.
-- **1.2** Unauthenticated users shall be redirected to the login/register page before accessing content creation features.
+- **1.1** The system shall allow authenticated users to create stories and recipes.
+- **1.2** Unauthenticated users shall be redirected to the login or register page before accessing content creation features.
 
-### 2. Story Creation Requirements
-- **2.1** System shall allow users to create stories that include text descriptions.
-- **2.2** System shall allow stories to contain voice recordings.
-- **2.3** System shall store uploaded audio recordings as part of the story content.
+### 2. Story Content Requirements
+- **2.1** The system shall allow users to create stories that include text descriptions.
+- **2.2** The system shall allow stories to include voice recordings.
+- **2.3** The system shall store uploaded audio recordings as part of the story content.
 
 ### 3. Recipe Creation Requirements
-- **3.1** System shall allow users to create recipes by entering ingredients and preparation steps.
-- **3.2** System shall allow users to link a recipe to a story.
+- **3.1** The system shall allow users to create recipes by entering ingredients and preparation steps.
+- **3.2** The system shall allow users to link a recipe to a story.
 
 ### 4. Publishing Requirements
-- **4.1** System shall validate that required fields are filled before allowing publishing.
-- **4.2** On successful publishing attempt, the story and its linked recipe shall become publicly visible.
+- **4.1** The system shall validate that required fields are completed before allowing publishing.
+- **4.2** After successful publishing, the story and its linked recipe shall become publicly visible.
 
 ### 5. Navigation & Display Requirements
-- **5.1** Story detail page shall display the story text and audio recording.
-- **5.2** Story detail page shall display a preview of the linked recipe.
+- **5.1** The story detail page shall display the story text and the audio recording.
+- **5.2** The story detail page shall display a preview of the linked recipe.
 - **5.3** Clicking the linked recipe shall navigate to the recipe detail page.
 
 
 ```mermaid
 flowchart TD
 
-A[User opens Home Page] --> B[Click Share Story]
-B --> C[Record voice story]
-C --> D[Add title and description]
-D --> E[Create or add recipe]
-E --> F[Link recipe to story]
-F --> G[Publish story]
-G --> H[Story and recipe become visible]
+A[Young man opens Home Page] --> B[Clicks Share Story]
+B --> C[Records mother's voice story]
+C --> D[Adds title and short description]
+D --> E[Creates recipe from mother's instructions]
+E --> F[Links recipe to the story]
+F --> G[Publishes story]
+G --> H[Story and recipe become visible on the platform]
 ```
 
 
