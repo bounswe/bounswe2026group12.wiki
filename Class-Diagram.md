@@ -7,199 +7,182 @@ Derived from four use case scenarios and the core domain features: video demonst
 
 | Class | Responsibility | Scenario |
 |---|---|---|
-| `User` | Base actor; authentication and profile | Core |
-| `StudentLearner` | Can ask questions, mark replies helpful, get matched cooks | S1 |
-| `Cook` | Can reply to questions, share recipes, get matched learners | S1 |
+| `User` | Base actor; authentication, profile, Q&A, and matching | Core |
 | `Recipe` | Core content with region, language, ingredients, and videos | Core |
 | `Ingredient` | Part of a recipe; supports availability check and substitution | S3 |
 | `IngredientSubstitution` | Ingredient ontology; maps originals to substitutes | S3 |
 | `Video` | Video demonstration linked to a recipe | Core |
 | `VideoAnnotation` | Marks a specific technique at a timestamp in a video | Core |
 | `Story` | User-written mealtime story; optionally linked to a recipe | S4 |
-| `Question` | Asked on a recipe by a student | S1 |
-| `Reply` | Cook's answer to a question; can be marked helpful | S1 |
-| `Notification` | Triggered by questions and replies | S1 |
+| `Message` | Question or reply on a recipe; can be marked helpful | S1 |
+| `Notification` | Triggered by messages | S1 |
 | `ShoppingList` | Tracks selected substitute ingredients per user | S3 |
 | `ShoppingListItem` | Individual item in a shopping list | S3 |
 | `SearchService` | Search by keyword, region, language, or available ingredients | S2 |
 | `Region` | Geographic/cultural region used as filter criterion | S2 |
 | `SearchResult` | Individual search result entry referencing Recipe or Story | S2 |
 | `UnitConverter` | Converts ingredient units between measurement systems | S3 |
-| `MatchingService` | Connects cooks with learners based on region and interest | S1 |
+| `MatchingService` | Connects users based on region and interest | S1 |
 
 ## Diagram
 
 ```mermaid
 classDiagram
     class User {
-        +int id
-        +String username
-        +String email
-        -String passwordHash
-        +String role
-        +String region
-        +String preferredLanguage
-        +DateTime createdAt
-        +login()
-        +logout()
-        +updateProfile()
-        +getNotifications()
-    }
-
-    class StudentLearner {
-        +askQuestion(recipeId, content)
-        +markReplyAsHelpful(replyId)
-        +getMatchedCooks()
-    }
-
-    class Cook {
-        +String bio
-        +replyToQuestion(questionId, content)
-        +shareRecipe(recipe)
-        +getMatchedLearners()
+        id: int
+        username: String
+        email: String
+        passwordHash: String
+        role: String
+        bio: String
+        region: String
+        preferredLanguage: String
+        createdAt: DateTime
+        login()
+        logout()
+        updateProfile()
+        getNotifications()
+        askQuestion(recipeId, content)
+        replyToMessage(messageId, content)
+        markMessageAsHelpful(messageId)
+        shareRecipe(recipe)
+        getMatchedUsers()
     }
 
     class Recipe {
-        +int id
-        +String title
-        +String description
-        +String region
-        +String language
-        +int authorId
-        +boolean isPublished
-        +DateTime createdAt
-        +publish()
-        +update()
-        +delete()
-        +getIngredients()
-        +getVideos()
+        id: int
+        title: String
+        description: String
+        region: String
+        language: String
+        authorId: int
+        isPublished: boolean
+        createdAt: DateTime
+        publish()
+        update()
+        delete()
+        getIngredients()
+        getVideos()
     }
 
     class Ingredient {
-        +int id
-        +String name
-        +float quantity
-        +String unit
-        +int recipeId
-        +boolean isAvailable
-        +checkAvailability()
-        +findSubstitutes()
+        id: int
+        name: String
+        quantity: float
+        unit: String
+        recipeId: int
+        isAvailable: boolean
+        checkAvailability()
+        findSubstitutes()
     }
 
     class IngredientSubstitution {
-        +int id
-        +int originalIngredientId
-        +int substituteIngredientId
-        +String notes
-        +float similarityScore
-        +getSuggestions(ingredientId)
+        id: int
+        originalIngredientId: int
+        substituteIngredientId: int
+        notes: String
+        similarityScore: float
+        getSuggestions(ingredientId)
     }
 
     class Video {
-        +int id
-        +int recipeId
-        +String url
-        +int duration
-        +String language
-        +DateTime createdAt
-        +upload()
-        +getAnnotations()
+        id: int
+        recipeId: int
+        url: String
+        duration: int
+        language: String
+        createdAt: DateTime
+        upload()
+        getAnnotations()
     }
 
     class VideoAnnotation {
-        +int id
-        +int videoId
-        +int timestamp
-        +String technique
-        +String description
-        +addAnnotation()
+        id: int
+        videoId: int
+        timestamp: int
+        technique: String
+        description: String
+        addAnnotation()
     }
 
     class Story {
-        +int id
-        +String title
-        +String body
-        +int authorId
-        +int linkedRecipeId
-        +String language
-        +boolean isPublished
-        +DateTime createdAt
-        +publish()
-        +update()
-        +linkRecipe(recipeId)
+        id: int
+        title: String
+        body: String
+        authorId: int
+        linkedRecipeId: int
+        language: String
+        isPublished: boolean
+        createdAt: DateTime
+        publish()
+        update()
+        linkRecipe(recipeId)
     }
 
-    class Question {
-        +int id
-        +String content
-        +int authorId
-        +int recipeId
-        +DateTime createdAt
-        +ask()
-        +getReplies()
-    }
-
-    class Reply {
-        +int id
-        +String content
-        +int authorId
-        +int questionId
-        +boolean isMarkedHelpful
-        +DateTime createdAt
-        +markAsHelpful()
+    class Message {
+        id: int
+        content: String
+        authorId: int
+        recipeId: int
+        parentMessageId: int
+        isMarkedHelpful: boolean
+        createdAt: DateTime
+        send()
+        markAsHelpful()
+        getReplies()
     }
 
     class Notification {
-        +int id
-        +String type
-        +int recipientId
-        +String message
-        +boolean isRead
-        +DateTime createdAt
-        +send()
-        +markAsRead()
+        id: int
+        type: String
+        recipientId: int
+        message: String
+        isRead: boolean
+        createdAt: DateTime
+        send()
+        markAsRead()
     }
 
     class ShoppingList {
-        +int id
-        +int userId
-        +DateTime updatedAt
-        +addItem(ingredient)
-        +removeItem(itemId)
-        +clear()
+        id: int
+        userId: int
+        updatedAt: DateTime
+        addItem(ingredient)
+        removeItem(itemId)
+        clear()
     }
 
     class ShoppingListItem {
-        +int id
-        +int listId
-        +String ingredientName
-        +float quantity
-        +String unit
-        +boolean isChecked
-        +toggle()
+        id: int
+        listId: int
+        ingredientName: String
+        quantity: float
+        unit: String
+        isChecked: boolean
+        toggle()
     }
 
     class SearchService {
-        +search(query, region, language)
-        +searchByAvailableIngredients(ingredientList)
-        +executeSearchByRegion(query, region)
-        +filterByRegion(region)
-        +getRecipeResults()
-        +getStoryResults()
+        search(query, region, language)
+        searchByAvailableIngredients(ingredientList)
+        executeSearchByRegion(query, region)
+        filterByRegion(region)
+        getRecipeResults()
+        getStoryResults()
     }
 
     class Region {
-        -int regionId
-        -String name
-        +getRecipes() List~Recipe~
-        +getStories() List~Story~
+        regionId: int
+        name: String
+        getRecipes() List~Recipe~
+        getStories() List~Story~
     }
 
     class SearchResult {
-        -ResultType resultType
-        -String title
-        -String regionTag
-        +navigateToDetail() void
+        resultType: ResultType
+        title: String
+        regionTag: String
+        navigateToDetail() void
     }
 
     class ResultType {
@@ -209,33 +192,29 @@ classDiagram
     }
 
     class UnitConverter {
-        +String currentSystem
-        +convert(value, fromUnit, toUnit)
-        +toggleUnitSystem()
+        currentSystem: String
+        convert(value, fromUnit, toUnit)
+        toggleUnitSystem()
     }
 
     class MatchingService {
-        +getSuggestedCooks(learnerId)
-        +getSuggestedLearners(cookId)
-        +matchByRegion(userId)
+        getSuggestedUsers(userId)
+        matchByRegion(userId)
     }
 
-    User <|-- StudentLearner
-    User <|-- Cook
     User "1" --> "*" Recipe : creates
     User "1" --> "*" Story : creates
     User "1" --> "1" ShoppingList : owns
     User "1" --> "1" SearchService : uses
     Recipe "1" --> "*" Ingredient : contains
-    Recipe "1" --> "*" Question : has
+    Recipe "1" --> "*" Message : has
     Recipe "1" --> "*" Video : has
     Recipe "0..*" -- "1" Region : belongsTo
     Video "1" --> "*" VideoAnnotation : has
-    Question "1" --> "*" Reply : has
+    Message "1" --> "*" Message : replies to
     Story "*" --> "0..1" Recipe : links
     Story "0..*" -- "1" Region : belongsTo
-    Reply --> Notification : triggers
-    Question --> Notification : triggers
+    Message --> Notification : triggers
     ShoppingList "1" --> "*" ShoppingListItem : contains
     Ingredient --> IngredientSubstitution : has
     Ingredient --> UnitConverter : uses
@@ -244,8 +223,7 @@ classDiagram
     SearchResult "0..*" --> "0..1" Recipe : references
     SearchResult "0..*" --> "0..1" Story : references
     SearchResult ..> ResultType
-    MatchingService --> Cook : suggests
-    MatchingService --> StudentLearner : suggests
+    MatchingService --> User : suggests
 ```
 
 ---
@@ -254,22 +232,19 @@ classDiagram
 
 | Relationship | Type | Multiplicity | Scenario |
 |---|---|---|---|
-| User \<\|-- StudentLearner | Inheritance | | S1 |
-| User \<\|-- Cook | Inheritance | | S1 |
 | User --> Recipe | Association | 1 --- * | Core |
 | User --> Story | Association | 1 --- * | Core |
 | User --> ShoppingList | Association | 1 --- 1 | S3 |
 | User --> SearchService | Association | 1 --- 1 | S2 |
 | Recipe --> Ingredient | Association | 1 --- * | S3 |
-| Recipe --> Question | Association | 1 --- * | S1 |
+| Recipe --> Message | Association | 1 --- * | S1 |
 | Recipe --> Video | Association | 1 --- * | Core |
 | Recipe -- Region | Association | 0..* --- 1 | S2 |
 | Video --> VideoAnnotation | Association | 1 --- * | Core |
-| Question --> Reply | Association | 1 --- * | S1 |
+| Message --> Message | Association | 1 --- * | S1 |
 | Story --> Recipe | Association | * --- 0..1 | S4 |
 | Story -- Region | Association | 0..* --- 1 | S2 |
-| Reply --> Notification | Dependency | | S1 |
-| Question --> Notification | Dependency | | S1 |
+| Message --> Notification | Dependency | | S1 |
 | ShoppingList --> ShoppingListItem | Association | 1 --- * | S3 |
 | Ingredient --> IngredientSubstitution | Association | | S3 |
 | Ingredient --> UnitConverter | Dependency | | S3 |
@@ -278,8 +253,7 @@ classDiagram
 | SearchResult --> Recipe | Association | 0..* --- 0..1 | S2 |
 | SearchResult --> Story | Association | 0..* --- 0..1 | S2 |
 | SearchResult ..> ResultType | Dependency | | S2 |
-| MatchingService --> Cook | Dependency | | S1 |
-| MatchingService --> StudentLearner | Dependency | | S1 |
+| MatchingService --> User | Dependency | | S1 |
 
 ---
 
@@ -289,14 +263,14 @@ classDiagram
 
 | Requirement | Mapped To |
 |---|---|
-| Student asks question on recipe | `StudentLearner.askQuestion(recipeId, content)` -> `Question.ask()` |
-| Cook receives notification | `Question --> Notification : triggers` -> `Notification.send()` |
-| Cook replies to question | `Cook.replyToQuestion(questionId, content)` -> `Reply` |
-| Student receives notification of reply | `Reply --> Notification : triggers` -> `Notification.send()` |
-| Student marks reply as helpful | `StudentLearner.markReplyAsHelpful(replyId)` -> `Reply.markAsHelpful()` |
-| Cook-learner matching | `MatchingService.getSuggestedCooks()` / `.getSuggestedLearners()` |
+| User asks question on recipe | `User.askQuestion(recipeId, content)` -> `Message.send()` |
+| User receives notification | `Message --> Notification : triggers` -> `Notification.send()` |
+| User replies to message | `User.replyToMessage(messageId, content)` -> `Message.send()` |
+| User receives notification of reply | `Message --> Notification : triggers` -> `Notification.send()` |
+| User marks message as helpful | `User.markMessageAsHelpful(messageId)` -> `Message.markAsHelpful()` |
+| User matching | `MatchingService.getSuggestedUsers(userId)` |
 
-**Classes:** User, StudentLearner, Cook, Recipe, Question, Reply, Notification, MatchingService
+**Classes:** User, Recipe, Message, Notification, MatchingService
 
 ### Scenario 2: Searching a Recipe or Story by Region
 
