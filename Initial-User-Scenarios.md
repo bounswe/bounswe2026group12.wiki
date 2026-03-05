@@ -181,36 +181,36 @@ Record a story from a family member and publish it together with a recipe so the
 ```mermaid
 flowchart TD
 
-A[User opens Home Page] --> B[Click "Share a Story"]
+A[User opens Home Page] --> B[Click Share Story]
 B --> C[Story Creation Screen Opens]
 
-C --> D[User clicks "Record Story"]
+C --> D[User clicks Record Story]
 D --> E[Mother records voice story]
 
 E --> F[System saves audio recording]
 
-F --> G[User adds Title and Description]
+F --> G[User adds title and description]
 
-G --> H[User clicks "Add Recipe"]
+G --> H[User clicks Add Recipe]
 
 H --> I[Recipe Creation Screen Opens]
 
-I --> J[User enters Ingredients]
+I --> J[User enters ingredients]
 
-J --> K[User enters Preparation Steps]
+J --> K[User enters preparation steps]
 
-K --> L[User links Recipe to Story]
+K --> L[User links recipe to story]
 
-L --> M[User clicks "Publish Story"]
+L --> M[User clicks Publish Story]
 
 M --> N[System validates required fields]
 
-N --> O{Fields complete?}
+N --> O{Fields complete}
 
 O -->|No| C
-O -->|Yes| P[Story and Recipe Published]
+O -->|Yes| P[Story and recipe published]
 
-P --> Q[Story Page shows audio story and recipe preview]
+P --> Q[Story page shows audio story and recipe preview]
 ```
 
 
