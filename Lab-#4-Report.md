@@ -26,7 +26,8 @@
 
 
 ### Mustafa Çağan İslam
--Opened the issue for my assigned sequence diagram
+-Opened the issue for my assigned sequence diagram 92
+-Finished the class diagram with my partner @laternis 83
 
 ### Mustafa Ocak
 
