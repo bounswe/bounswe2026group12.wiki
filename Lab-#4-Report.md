@@ -34,6 +34,8 @@
 * Finished the class diagram with my partner for prelab [laternis](https://github.com/laternis) [#83](https://github.com/bounswe/bounswe2026group12/issues/83)
 
 ### Mustafa Ocak
+* Created my scenario's (scenario 10) sequence diagram: [page]https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10
+
 
 ### Eren Can Özkaya
 
