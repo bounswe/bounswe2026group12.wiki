@@ -119,8 +119,6 @@ Related Requirements:
 
 ## Scenario 3 | Student Learner (Commenting Logic)
 
-## Scenario 11 | Preserve a Family Recipe with a Voice Story
-
 **Background:**  
 An elderly mother has a traditional family dessert recipe with a story behind it. The recipe has been passed down through generations. During a Ramadan Bayram many years ago in the village, there was an abundance of pumpkin, semolina, milk, and melon, which inspired the creation of a unique dessert called *melon semolina pudding*.  
 
