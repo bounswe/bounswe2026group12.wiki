@@ -76,16 +76,16 @@
   <summary><b>Sequence Diagrams</b></summary>
 
   * [[Sequence Diagram]]
-  * [[Sequence Diagram - Group Member 1]]
-  * [[Sequence Diagram - Group Member 2]]
-  * [[Sequence Diagram - Group Member 3]]
-  * [[Sequence Diagram - Group Member 4]]
-  * [[Sequence Diagram - Group Member 5]]
-  * [[Sequence Diagram - Group Member 6]]
-  * [[Sequence Diagram - Group Member 7]] (Left the group)
-  * [[Sequence Diagram - Group Member 8]]
-  * [[Sequence Diagram - Group Member 9]]
-  * [[Sequence Diagram - Group Member 10]]
+  * [[Sequence Diagram - 1]]
+  * [[Sequence Diagram - 2]]
+  * [[Sequence Diagram - 3]]
+  * [[Sequence Diagram - 4]]
+  * [[Sequence Diagram - 5]]
+  * [[Sequence Diagram - 6]]
+  * [[Sequence Diagram - 7]] (Left the group)
+  * [[Sequence Diagram - 8]]
+  * [[Sequence Diagram - 9]]
+  * [[Sequence Diagram - 10]]
 
 </details>
 
