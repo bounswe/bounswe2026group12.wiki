@@ -26,6 +26,7 @@
 
 
 ### Mustafa Çağan İslam
+-Opened the issue for my assigned sequence diagram
 
 ### Mustafa Ocak
 
