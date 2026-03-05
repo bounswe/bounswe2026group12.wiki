@@ -5,83 +5,46 @@
 ```mermaid
 sequenceDiagram
     actor User
-    participant HomePage
-    participant AuthService
-    participant SharePage
-    participant StoryCreationScreen
-    participant RecipeSearchService
-    participant RecipeService
-    participant StoryService
+    participant App
     participant Database
 
     Note over User,Database: Pre-Condition: User is already registered
 
-    %% Main Flow: Starting from Home Page
-    User->>HomePage: 1. Navigate to Home Page
-    HomePage->>AuthService: Check authentication status
-    AuthService-->>HomePage: User authenticated
+    %% Main Flow
+    User->>App: 1. Navigate to Home Page
+    App->>App: Check authentication status
     
-    %% Step 2: Click Share Button
-    User->>HomePage: 2. Click "Share" button
-    HomePage->>SharePage: Navigate to Share Page
+    User->>App: 2. Click "Share" button
+    App-->>User: 3. Display Share Page<br/>("Story" and "Recipe" options)
     
-    %% Step 3-4: Select Story Option
-    SharePage-->>User: 3. Display "Story" and "Recipe" options
-    User->>SharePage: 4. Click "Story" button
+    User->>App: 4. Click "Story" button
+    App-->>User: 5. Display Story Creation Screen<br/>(draft state)
     
-    %% Step 5: Show Story Creation Screen
-    SharePage->>StoryCreationScreen: Open Story Creation Screen
-    StoryCreationScreen-->>User: 5. Display draft state (empty form)
+    User->>App: 6. Fill Title and Body text fields
     
-    %% Step 6: Fill Story Content
-    User->>StoryCreationScreen: 6. Fill Title and Body text fields
-    StoryCreationScreen->>StoryCreationScreen: Store draft content locally
+    User->>App: 7. Click "Link a Recipe" button
+    App->>Database: Query existing recipes
+    Database-->>App: Return recipe data<br/>(titles, images, IDs)
+    App-->>User: 8. Display recipe preview area
     
-    %% Step 7-9: Link Recipe
-    User->>StoryCreationScreen: 7. Click "Link a Recipe" button
-    StoryCreationScreen->>RecipeSearchService: Request recipe list
-    RecipeSearchService->>Database: Query existing recipes
-    Database-->>RecipeSearchService: Return recipe data (titles, images, IDs)
-    RecipeSearchService-->>StoryCreationScreen: Return recipe preview list
-    StoryCreationScreen-->>User: 8. Display recipe preview area<br/>(Recipe titles and images)
+    User->>App: 9. Select desired recipe
     
-    User->>StoryCreationScreen: 9. Select desired recipe
-    StoryCreationScreen->>StoryCreationScreen: Store selected recipe ID
-    
-    %% Step 10: Publish Story
-    User->>StoryCreationScreen: 10. Click "Publish Story" button
-    
-    %% Validation and Publishing
-    StoryCreationScreen->>StoryCreationScreen: Validate required fields<br/>(Title, Body)
+    User->>App: 10. Click "Publish Story" button
+    App->>App: Validate required fields<br/>(Title, Body)
     
     alt Validation Successful
-        StoryCreationScreen->>StoryService: Publish story<br/>(title, body, recipeId)
-        StoryService->>Database: Store story with recipe link
-        Database-->>StoryService: Story saved successfully
-        StoryService-->>StoryCreationScreen: Publication successful
-        StoryCreationScreen-->>User: Redirect to Story Detail Page
+        App->>Database: Store story with recipe link
+        Database-->>App: Story saved successfully
+        App-->>User: Redirect to Story Detail Page<br/>(with linked recipe preview)
         Note over User,Database: Story is now publicly visible
     else Validation Failed
-        StoryCreationScreen-->>User: Display validation error<br/>(Required fields missing)
+        App-->>User: Display validation error
     end
     
-    %% Display Story Detail (Post-Publishing)
-    StoryCreationScreen->>StoryService: Request story details
-    StoryService->>Database: Fetch story with recipe link
-    Database-->>StoryService: Return story data
-    StoryService->>RecipeService: Fetch linked recipe details
-    RecipeService->>Database: Query recipe by ID
-    Database-->>RecipeService: Return recipe data
-    RecipeService-->>StoryService: Return recipe details
-    StoryService-->>StoryCreationScreen: Return complete story data
-    StoryCreationScreen-->>User: Display Story Detail Page<br/>with linked recipe preview
-    
-    %% Navigate to Recipe Detail
-    User->>StoryCreationScreen: Click linked recipe preview
-    StoryCreationScreen->>RecipeService: Navigate to recipe detail
-    RecipeService->>Database: Fetch recipe details
-    Database-->>RecipeService: Return recipe data
-    RecipeService-->>User: Display Recipe Detail Page
+    User->>App: Click linked recipe preview
+    App->>Database: Fetch recipe details
+    Database-->>App: Return recipe data
+    App-->>User: Display Recipe Detail Page
 ```
 
 ## Alternative Flow: Unauthenticated User Access
@@ -89,32 +52,21 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor User
-    participant HomePage
-    participant AuthService
-    participant LoginPage
+    participant App
 
-    User->>HomePage: Navigate to Home Page
-    HomePage->>AuthService: Check authentication status
-    AuthService-->>HomePage: User not authenticated
+    User->>App: Navigate to Home Page
+    App->>App: Check authentication status
     
-    User->>HomePage: Click "Share" button
-    HomePage->>AuthService: Verify authentication
-    AuthService-->>HomePage: Authentication failed
-    HomePage->>LoginPage: Redirect to Login/Register Page
-    LoginPage-->>User: Display login/register form
+    User->>App: Click "Share" button
+    App->>App: Verify authentication
+    App-->>User: Redirect to Login/Register Page
 ```
 
 ## Notes
 
 ### Actors and Components:
 - **User**: Food enthusiast using the system
-- **HomePage**: Initial landing page
-- **AuthService**: Handles authentication checks
-- **SharePage**: Page offering Story/Recipe options
-- **StoryCreationScreen**: UI for creating stories
-- **RecipeSearchService**: Service for searching/listing recipes
-- **RecipeService**: Service for recipe operations
-- **StoryService**: Service for story operations
+- **App**: Application (includes all pages, services, and UI components)
 - **Database**: Data persistence layer
 
 ### Key Requirements Covered:
