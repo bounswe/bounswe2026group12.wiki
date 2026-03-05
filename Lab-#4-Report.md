@@ -20,7 +20,9 @@
 
 
 ### Ufuk Altunbulak
-
+* Created the [page](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram-%E2%80%90-9) for the sequence diagram for the Scenario 9
+* Discussed the merged classes design.
+* Choose the Scenario #9 for the creation the scenario diagram.
 
 ### Uygar Apan
 
