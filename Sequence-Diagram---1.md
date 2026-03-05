@@ -1,5 +1,5 @@
 
-
+```
 sequenceDiagram
     actor User
     participant App
@@ -39,3 +39,4 @@ sequenceDiagram
         Database-->>App: 13. Comment saved
         App-->>User: 14. Display new comment
     end
+```
