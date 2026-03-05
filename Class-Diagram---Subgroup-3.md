@@ -60,7 +60,7 @@ Maintains a list of ingredients that the user needs to buy when preparing a reci
 
 
 
-"""@mermaid
+'''@mermaid
 classDiagram
     %% Core Domain
     class User {
@@ -154,4 +154,4 @@ classDiagram
     Recipe ..> SubstitutionService : uses
     SubstitutionService ..> ShoppingList : updates
 
-"""
+'''
