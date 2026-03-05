@@ -1,4 +1,4 @@
-Here is the **Mermaid sequence diagram for Scenario 6 — Student Researcher (Search by Ingredients, Filtering Logic)**, following the same structure and style as the example you provided.
+Sequence diagram for Scenario 6
 
 ```mermaid
 sequenceDiagram
