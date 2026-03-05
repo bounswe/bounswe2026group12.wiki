@@ -73,6 +73,14 @@
 </details>
 
 <details open>
+  <summary><b>Sequence Diagrams</b></summary>
+
+  * [[Sequence Diagram]]
+
+
+</details>
+
+<details open>
   <summary><b>🛠️ Templates</b></summary>
 
   * [[About Me Template]]
