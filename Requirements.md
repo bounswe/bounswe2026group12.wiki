@@ -118,17 +118,27 @@ These requirements were obtained from the elicitation questions asked to custome
 |----|-------------|
 | 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
 | 4.1.2 | System shall support keyboard navigation for major interactions. |
+| 4.1.3 | The recipe edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. |
 
 ### 4.2 Performance
 | ID | Requirement |
 |----|-------------|
 | 4.2.1 | Search results shall load within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
+| 4.2.2 | Ingredient and unit dropdown lists shall populate within an acceptable response time (e.g., ≤ 1 second under normal load). |
+| 4.2.3 | Save/update operations for an edited recipe shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 
 ### 4.3 Data Integrity
 | ID | Requirement |
 |----|-------------|
 | 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
 | 4.3.2 | System shall maintain referential integrity between recipes and linked stories. |
+
+## 4.4 Security & Data Governance
+| ID | Requirement |
+|---|---|
+| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction of hiding the three-dot menu and Edit action for non-authors is a convenience measure, not the sole security control. |
+| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
+| 4.4.3 | The system shall preserve a draft of in-progress edits if a save attempt fails or the user navigates away mid-edit, and shall offer to restore it on return. |
 
 ---
 
