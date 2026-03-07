@@ -669,17 +669,17 @@ flowchart TD
 4. **Locate the recipe card:** User finds the published recipe they want to fix. Because they are the author, the three-dot (⋯) options menu is rendered on this card. It is **not** shown on any other user's recipe cards. *(→ 3.2.2, 3.2.3)*
 5. **Open options menu:** User clicks the three-dot (⋯) menu on their own recipe card.
 6. **Select Edit:** User clicks "Edit." This action is only present on cards the user authored, so no additional authorization gate or error screen is needed. *(→ 3.2.3)*
-7. **Edit page loads:** System opens the Recipe Edit Page pre-filled with all existing content (title, description, ingredients with amounts and units, preparation steps). *(→ 3.6.3, 3.2.4)*
+7. **Edit page loads:** System opens the Recipe Edit Page pre-filled with all existing content (title, description, ingredients with amounts and units, preparation steps). *(→ 3.2.4, 3.6.3)*
 8. **Add missing ingredient — select from dropdown:** User clicks "Add Ingredient." A dropdown appears populated from the predefined ingredient database. User searches for and selects the missing ingredient. *(→ 3.6.9, 3.7.1, 3.7.3)*
 9. **Ingredient not found — add to DB:** If the desired ingredient is not listed, the user types its name and confirms adding it to the database. *(→ 3.7.5)*
 10. **Select unit from dropdown:** A second dropdown lists predefined units valid for that ingredient. User selects the appropriate unit. *(→ 3.6.12, 3.7.2, 3.7.4)*
 11. **Unit not found — add to DB:** If the desired unit is not listed, the user types it and confirms adding it. *(→ 3.7.6)*
 12. **Enter amount:** User enters the numeric amount for the ingredient. System validates it is a positive number. *(→ 3.6.6, 3.7.7)*
 13. **Ingredient confirmed:** The new ingredient row (name + amount + unit) is appended to the recipe's ingredient list.
-14. **Edit preparation step:** User navigates to the Steps section. They either add a new step or edit an existing step's text inline to include the forgotten instruction. System validates step text is non-empty before saving the draft. *(→ 3.6.3, 3.2.5, 3.2.6)*
+14. **Edit preparation step:** User navigates to the Steps section. They either add a new step or edit an existing step's text inline to include the forgotten instruction. System validates step text is non-empty before saving the draft. *(→ 3.2.5, 3.2.6, 3.6.3)*
 15. **Final validation:** System validates all required recipe fields before allowing submission. *(→ 3.6.6)*
 16. **Save changes:** User clicks "Update / Save Changes." System persists the updated recipe. *(→ 3.2.7)*
-17. **Confirmation:** System shows a confirmation notification; the live post immediately reflects all changes. *(→ 3.6.7, 3.2.8)*
+17. **Confirmation:** System shows a confirmation notification; the live post immediately reflects all changes. *(→ 3.2.8, 3.6.7)*
 18. **Post-update:** User can view the updated recipe detail page, continue editing, or navigate away. *(→ 3.6.8)*
 
 ---
