@@ -690,8 +690,6 @@ flowchart TD
 | 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined ingredient database. |
 | 3.7.4 | If a user cannot find a desired ingredient in the dropdown, the system shall allow the user to submit it as a new ingredient to the database directly from the selection screen. |
 | 3.7.5 | If a user cannot find a desired unit in the dropdown, the system shall allow the user to submit it as a new unit to the database directly from the selection screen. |
-| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction of hiding the three-dot menu and Edit action for non-authors is a convenience measure, not the sole security control. |
-| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
 
 **Non-Functional Requirements**
 
@@ -702,15 +700,18 @@ flowchart TD
 | 4.2.2 | Ingredient and unit dropdown lists shall populate within an acceptable response time (e.g., ≤ 1 second under normal load). |
 | 4.2.3 | Save/update operations for an edited recipe shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 | 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
+| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction of hiding the three-dot menu and Edit action for non-authors is a convenience measure, not the sole security control. |
+| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
+| 4.4.3 | The system shall preserve a draft of in-progress edits if a save attempt fails or the user navigates away mid-edit, and shall offer to restore it on return. |
 
 **Traceability**
 
 | Scenario Step | Requirement IDs |
 | --- | --- |
-| Login / authenticate | 3.0.2, 3.1.1 |
+| Login / authenticate | 3.0.2, 3.1.1, 3.1.3 |
 | Navigate to own recipes; three-dot menu visible | 3.2.2, 3.2.3 |
 | Open Edit Page pre-filled | 3.2.4 |
-| Select ingredient from dropdown | 3.7.3, 3.2.7 |
+| Select ingredient from dropdown |3.7.1, 3.7.3, 3.2.7 |
 | Propose new ingredient if missing | 3.7.4, 4.4.2 |
 | Enter and validate amount | 3.2.8 |
 | Select unit from dropdown | 3.7.2, 3.2.9 |
@@ -722,7 +723,7 @@ flowchart TD
 | Accessibility throughout | 4.1.1, 4.1.3 |
 | Dropdown performance | 4.2.2 |
 | Unique recipe identity | 4.3.1 |
-  
+| Save failure / retry | 4.4.3 |
 
 ---
 
