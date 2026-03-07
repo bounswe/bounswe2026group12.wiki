@@ -37,11 +37,14 @@ These requirements were obtained from the elicitation questions asked to custome
 | 3.2.1 | Recipe creators shall have the option to enable or disable the Q&A section on their individual recipes. |
 | 3.2.2 | The system shall render the three-dot options menu **only** on recipe cards that belong to the currently logged-in user; the menu shall not appear on recipes authored by other users. |
 | 3.2.3 | The three-dot options menu on the author's own recipe cards shall include an "Edit" action; this action shall not be exposed on any recipe card the user did not author. |
-| 3.2.4 | The system shall open a Recipe Edit Page pre-populated with all existing recipe data (title, description, ingredients with amounts and units, preparation steps) when the Edit action is triggered. |
-| 3.2.5 | The system shall allow users to add new preparation steps and to edit the text of existing preparation steps on the Recipe Edit Page. |
-| 3.2.6 | The system shall validate that no preparation step has empty text before allowing submission of an edit. |
-| 3.2.7 | The system shall persist all changes made on the Recipe Edit Page and immediately update the public-facing recipe detail page upon successful save. |
-| 3.2.8 | The system shall display a confirmation notification to the user after a successful recipe update. |
+| 3.2.4 | The system shall open a Recipe Edit Page pre-populated with all existing recipe data (title, description, and ingredients with amounts and units) when the Edit action is triggered. |
+| 3.2.5 | The system shall persist all changes made on the Recipe Edit Page and immediately update the public-facing recipe detail page upon successful save. |
+| 3.2.6 | The system shall display a confirmation notification to the user after a successful recipe update. |
+| 3.2.7 | The system shall allow the author to add new ingredients to a recipe by selecting from the predefined Ingredient database via a dropdown. |
+| 3.2.8 | The system shall validate that the entered ingredient amount is a positive number before the ingredient row is accepted. |
+| 3.2.9 | The system shall allow the author to select a unit for each ingredient from the predefined Unit database via a dropdown. |
+| 3.2.10 | The system shall allow the author to update the recipe's free-text description field directly on the Recipe Edit Page. |
+| 3.2.11 | The system shall validate all required recipe fields (title, at least one ingredient, description) before allowing the update to be saved. |
 
 ### 3.3 Search & Discovery
 | ID | Requirement |
@@ -66,7 +69,6 @@ These requirements were obtained from the elicitation questions asked to custome
 | 3.4.5 | User shall be able to contact the owner of a recipe (a Cook) via a dedicated button in a recipe's page. |
 | 3.4.6 | User shall be able to decide whether they can be contacted from their recipes by other users, letting others message them or not. | |
 
-
 ### 3.5 Stories
 | ID | Requirement |
 |----|-------------|
@@ -82,7 +84,7 @@ These requirements were obtained from the elicitation questions asked to custome
 |----|-------------|
 | 3.6.1 | System shall allow authenticated users to upload recipes (e.g., with video and/or description). |
 | 3.6.2 | Recipes shall support video upload and playback (e.g., demonstration of cooking technique). |
-| 3.6.3 | Recipes shall support a free-text or structured description (ingredients, steps); system shall support parsing and normalization of free-text into structured data where applicable. |
+| 3.6.3 | Recipes shall support a free-text description field; system shall support parsing and normalization of free-text into structured data where applicable. |
 | 3.6.4 | System shall support ingredient substitution suggestions (e.g., alternatives or hierarchy) where applicable. |
 | 3.6.5 | System shall support unit conversion for recipe ingredients (e.g., diverse measurement systems). |
 | 3.6.6 | System shall validate required recipe fields (e.g., title, video or description, ingredients) before allowing publishing. |
@@ -102,12 +104,11 @@ These requirements were obtained from the elicitation questions asked to custome
 | ID | Requirement |
 |---|---|
 | 3.7.1 | The system shall maintain a predefined ingredient database used to populate ingredient selection dropdowns across all recipe creation and editing flows. |
-| 3.7.2 | The system shall maintain a predefined unit list per ingredient, used to populate unit selection dropdowns during ingredient entry. |
+| 3.7.2 | The system shall maintain a predefined Unit database as a **flat, independent list** (not scoped per ingredient), used to populate unit selection dropdowns during ingredient entry. |
 | 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined ingredient database. |
-| 3.7.4 | After an ingredient is selected, the system shall provide a unit selection dropdown showing only units predefined as valid for that ingredient. |
-| 3.7.5 | If a user cannot find a desired ingredient in the dropdown, the system shall allow the user to submit it as a new ingredient to the database directly from the selection screen. |
-| 3.7.6 | If a user cannot find a desired unit in the dropdown, the system shall allow the user to submit it as a new unit to the database directly from the selection screen. |
-| 3.7.7 | The system shall validate that the ingredient amount entered by the user is a positive number before saving the ingredient entry. |
+| 3.7.4 | If a user cannot find a desired ingredient in the dropdown, the system shall allow the user to submit it as a new ingredient to the database directly from the selection screen. |
+| 3.7.5 | If a user cannot find a desired unit in the dropdown, the system shall allow the user to submit it as a new unit to the database directly from the selection screen. |
+| 3.7.6 | The system shall validate that the ingredient amount entered by the user is a positive number before saving the ingredient entry. |
 
 ---
 
