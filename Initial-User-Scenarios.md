@@ -573,11 +573,188 @@ flowchart TD
 
 ## Scenario 9 | Content Creator (Edit the Recipe After Sharing)
 
-**Background:**  
-User is an elderly lady who shared her recipe but noticed a mistake in the automated structuring logic and wants to edit the post.
+**Background:**
+User is an elderly lady who previously shared her dessert recipe on the platform. Later, while cooking again, she remembers she forgot to include an important step — and realises she also omitted the ingredient that step requires. She wants to go back to her published post, add the missing ingredient (selecting it from the predefined ingredient database, choosing its unit from the predefined unit list, and entering its amount), and edit the preparation steps to include the forgotten instruction.
 
-**Flow:**  
-They click on the three dots on their shared post → click edit → change the structure as they like → update their post.
+**Actor:** Authenticated User (Content Creator / Elderly Home Cook)
+
+**Goal:**
+Edit a previously published recipe post to add a forgotten ingredient with its amount and unit chosen from structured dropdowns, and update the preparation steps with the missing instruction.
+
+**Pre-conditions:**
+
+- User is signed up for the platform. *(→ 3.0.2)*
+- User is logged in. *(→ 3.1.1)*
+- User has at least one previously published recipe post. *(→ 3.6.7)*
+- The platform maintains a predefined ingredient database. *(→ 3.6.9, 3.7.1)*
+- The platform maintains a predefined unit list per ingredient. *(→ 3.6.12, 3.7.2)*
+
+---
+
+### Detailed Flow
+
+#### Flow diagram
+
+```mermaid
+flowchart TD
+    Start([User opens platform]) --> Home[Home Page / Profile Page]
+    Home --> AuthCheck{Already logged in?}
+    AuthCheck -->|No| AuthChoice{Register or Login?}
+    AuthChoice -->|Register| Register[Registration Form]
+    AuthChoice -->|Login| Login[Login Form]
+    Register --> RegisterValidate{Valid?}
+    Login --> LoginValidate{Valid?}
+    RegisterValidate -->|No| Register
+    LoginValidate -->|No| Login
+    RegisterValidate -->|Yes| Home2[Home Page - Authenticated]
+    LoginValidate -->|Yes| Home2
+    AuthCheck -->|Yes| Home2
+
+    Home2 --> MyRecipes[Navigate to My Recipes / Profile]
+    MyRecipes --> SelectPost[Select Published Recipe Post]
+    SelectPost --> ThreeDots[Click Three-Dot ⋯ Menu on Post]
+    ThreeDots --> ClickEdit[Click Edit]
+    ClickEdit --> AuthorCheck{Is user the author?}
+    AuthorCheck -->|No| Forbidden[Show error: Not authorized]
+    Forbidden --> Home2
+    AuthorCheck -->|Yes| EditPage[Open Recipe Edit Page\npre-filled with existing data]
+
+    EditPage --> AddIngredientBtn[Click Add Ingredient]
+    AddIngredientBtn --> IngDropdown[Ingredient dropdown opens\nshowing predefined ingredient DB]
+    IngDropdown --> IngFound{Ingredient found?}
+    IngFound -->|Yes| SelectIng[Select ingredient]
+    IngFound -->|No| AddNewIng[Type new ingredient name\nand confirm Add to database]
+    AddNewIng --> SelectIng
+
+    SelectIng --> UnitDropdown[Unit dropdown opens\nshowing predefined units for ingredient]
+    UnitDropdown --> UnitFound{Unit found?}
+    UnitFound -->|Yes| SelectUnit[Select unit]
+    UnitFound -->|No| AddNewUnit[Type new unit name\nand confirm Add to database]
+    AddNewUnit --> SelectUnit
+
+    SelectUnit --> EnterAmount[Enter numeric amount]
+    EnterAmount --> AmountValid{Positive number?}
+    AmountValid -->|No| AmountError[Show inline error]
+    AmountError --> EnterAmount
+    AmountValid -->|Yes| IngAdded[Ingredient row added\nto recipe ingredient list]
+
+    IngAdded --> StepSection[Navigate to Steps section]
+    StepSection --> EditStepAction{Add new step\nor edit existing?}
+    EditStepAction -->|Add new| AddStep[Click Add Step\ntype step text]
+    EditStepAction -->|Edit existing| EditStep[Click on existing step\nedit text inline]
+    AddStep --> StepValid{Step text non-empty?}
+    EditStep --> StepValid
+    StepValid -->|No| StepError[Show inline error]
+    StepError --> AddStep
+    StepValid -->|Yes| StepSaved[Step saved in edit draft]
+
+    StepSaved --> FinalValidate{All required fields valid?}
+    FinalValidate -->|No| ValidationErrors[Show inline validation errors]
+    ValidationErrors --> EditPage
+    FinalValidate -->|Yes| Submit[Click Update / Save Changes]
+    Submit --> SaveAttempt{Save succeeds?}
+    SaveAttempt -->|No| SaveError[Show error: retry or save as draft]
+    SaveError --> EditPage
+    SaveAttempt -->|Yes| Updated[Recipe updated\nConfirmation shown]
+    Updated --> PostUpdate{Post-update options}
+    PostUpdate -->|View updated recipe| ViewRecipe[View Updated Recipe Detail Page]
+    PostUpdate -->|Continue editing| EditPage
+    PostUpdate -->|Done| End([End])
+    ViewRecipe --> End
+```
+
+#### Step-by-step summary
+
+1. **Entry:** User opens the platform and navigates to the Home Page or their Profile page.
+2. **Authentication:** If not logged in, user Registers or Logs in; on success, redirected to Home Page. *(→ 3.0.2, 3.1.1, 3.1.2)*
+3. **Navigate to post:** User goes to "My Recipes" or their profile to locate the published recipe to fix.
+4. **Open options menu:** User clicks the three-dot (⋯) menu on the recipe post card. *(→ **NEW: 3.2.2**)*
+5. **Select Edit:** User clicks "Edit" from the dropdown menu. *(→ **NEW: 3.2.3**)*
+6. **Authorization check:** System verifies the requesting user is the author. If not, an error is shown. *(→ 3.1.1, **NEW: 3.2.4**)*
+7. **Edit page loads:** System opens the Recipe Edit Page pre-filled with all existing content. *(→ 3.6.3, **NEW: 3.2.5**)*
+8. **Add missing ingredient — select from dropdown:** User clicks "Add Ingredient." A dropdown appears populated from the predefined ingredient database. User selects the missing ingredient. *(→ 3.6.9, **NEW: 3.7.1, 3.7.3**)*
+9. **Ingredient not found — add to DB:** If the desired ingredient is not listed, the user types its name and confirms adding it to the database. *(→ **NEW: 3.7.5**)*
+10. **Select unit from dropdown:** A second dropdown lists predefined units valid for that ingredient. User selects the unit. *(→ 3.6.12, **NEW: 3.7.2, 3.7.4**)*
+11. **Unit not found — add to DB:** If the desired unit is not listed, the user types it and confirms adding it. *(→ **NEW: 3.7.6**)*
+12. **Enter amount:** User enters the numeric amount. System validates it is a positive number. *(→ 3.6.6, **NEW: 3.7.7**)*
+13. **Ingredient confirmed:** The new ingredient row (name + amount + unit) is appended to the recipe's ingredient list.
+14. **Edit preparation step:** User navigates to the Steps section. They either add a new step or edit an existing step's text inline to include the forgotten instruction. System validates step text is non-empty. *(→ 3.6.3, **NEW: 3.2.6, 3.2.7**)*
+15. **Final validation:** System validates all required fields before allowing submission. *(→ 3.6.6)*
+16. **Save changes:** User clicks "Update / Save Changes." System persists the updated recipe. *(→ **NEW: 3.2.8**)*
+17. **Confirmation:** System shows a confirmation notification; the live post reflects all changes immediately. *(→ 3.6.7, **NEW: 3.2.9**)*
+18. **Post-update:** User can view the updated recipe detail page, continue editing, or navigate away. *(→ 3.6.8)*
+
+---
+
+### Requirements
+
+> Requirements marked **existing** map directly to an ID in the [Requirements wiki](https://github.com/bounswe/bounswe2026group12/wiki/Requirements).
+> Requirements marked **NEW** are additions proposed in **Part B** of this file.
+
+#### Functional Requirements
+
+| ID | Requirement | Source |
+|---|---|---|
+| 3.0.2 | System shall allow users to register and log in to the platform. | existing |
+| 3.1.1 | System shall require authentication before allowing access to post and message functionality. | existing |
+| 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features. | existing |
+| 3.1.3 | System shall allow authenticated users to create posts. | existing |
+| 3.2.2 | The system shall display a three-dot options menu on each recipe post card, visible only to the post's author. | **NEW** |
+| 3.2.3 | The options menu shall include an "Edit" action for the post author. | **NEW** |
+| 3.2.4 | The system shall verify server-side that only the author of a recipe post can access its edit flow; unauthorized attempts shall be rejected with an error. | **NEW** |
+| 3.2.5 | The system shall open a Recipe Edit Page pre-populated with all existing recipe data (title, description, ingredients with amounts and units, preparation steps). | **NEW** |
+| 3.2.6 | The system shall allow users to add new preparation steps and to edit the text of existing preparation steps on the Recipe Edit Page. | **NEW** |
+| 3.2.7 | The system shall validate that no preparation step has empty text before allowing submission of an edit. | **NEW** |
+| 3.2.8 | The system shall persist all changes made on the Recipe Edit Page and immediately update the public-facing recipe detail page upon successful save. | **NEW** |
+| 3.2.9 | The system shall display a confirmation notification to the user after a successful recipe update. | **NEW** |
+| 3.6.3 | Recipes shall support a free-text or structured description (ingredients, steps). | existing |
+| 3.6.6 | System shall validate required recipe fields before allowing publishing. | existing |
+| 3.6.7 | On successful publishing, the recipe shall become visible according to platform rules. | existing |
+| 3.6.8 | Recipe detail page shall display video, description, and ingredients. | existing |
+| 3.6.9 | System shall maintain a hierarchy/database of ingredients. | existing |
+| 3.6.12 | System shall support dynamic unit conversion between measurement systems. | existing |
+| 3.7.1 | The system shall maintain a predefined ingredient database used to populate ingredient selection dropdowns across all recipe creation and editing flows. | **NEW** |
+| 3.7.2 | The system shall maintain a predefined unit list per ingredient, used to populate unit selection dropdowns during ingredient entry. | **NEW** |
+| 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined ingredient database. | **NEW** |
+| 3.7.4 | After an ingredient is selected, the system shall provide a unit selection dropdown showing only units predefined as valid for that ingredient. | **NEW** |
+| 3.7.5 | If a user cannot find a desired ingredient in the dropdown, the system shall allow the user to add it to the ingredient database directly from the selection screen. | **NEW** |
+| 3.7.6 | If a user cannot find a desired unit in the dropdown, the system shall allow the user to add it to the unit database directly from the selection screen. | **NEW** |
+| 3.7.7 | The system shall validate that the ingredient amount entered by the user is a positive number before saving the ingredient entry. | **NEW** |
+
+#### Non-Functional Requirements
+
+| ID | Requirement | Source |
+|---|---|---|
+| 4.1.1 | System shall support readable font sizes and sufficient color contrast. | existing |
+| 4.1.2 | The edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. | **NEW** |
+| 4.2.1 | Search results and page loads shall complete within ≤ 2 seconds under normal load. | existing |
+| 4.2.2 | Ingredient and unit dropdown lists shall populate within ≤ 1 second under normal load. | **NEW** |
+| 4.2.3 | Save/update operations for an edited recipe shall complete within ≤ 2 seconds under normal load. | **NEW** |
+| 4.3.1 | System shall ensure that each recipe and story has a unique identifier. | existing |
+| 4.3.2 | System shall maintain referential integrity between recipes and linked stories. | existing |
+| 4.4.1 | Authorization for edit access shall be enforced server-side; client-side state shall not be the sole gatekeeper. | **NEW** |
+| 4.4.2 | New ingredients and units added by users during editing shall be flagged for moderator review to maintain database quality and consistency. | **NEW** |
+| 4.4.3 | The system shall support saving a draft of in-progress edits if a save attempt fails or the user navigates away mid-edit. | **NEW** |
+
+#### Traceability
+
+| Scenario Step | Requirement IDs |
+|---|---|
+| Enter platform & authenticate | 3.0.2, 3.1.1, 3.1.2 |
+| Navigate to own recipe post | 3.2.2 *(NEW)* |
+| Click three-dot menu → Edit | 3.2.3 *(NEW)* |
+| Authorization check | 3.1.1, 3.2.4 *(NEW)*, 4.4.1 *(NEW)* |
+| Edit page loads pre-filled | 3.2.5 *(NEW)*, 4.2.1 |
+| Select ingredient from dropdown | 3.6.9, 3.7.1 *(NEW)*, 3.7.3 *(NEW)*, 4.2.2 *(NEW)* |
+| Add ingredient to DB if not found | 3.7.5 *(NEW)*, 4.4.2 *(NEW)* |
+| Select unit from dropdown | 3.6.12, 3.7.2 *(NEW)*, 3.7.4 *(NEW)*, 4.2.2 *(NEW)* |
+| Add unit to DB if not found | 3.7.6 *(NEW)*, 4.4.2 *(NEW)* |
+| Enter and validate amount | 3.6.6, 3.7.7 *(NEW)* |
+| Edit / add preparation step text | 3.6.3, 3.2.6 *(NEW)*, 3.2.7 *(NEW)* |
+| Final field validation on submit | 3.6.6, 3.2.7 *(NEW)* |
+| Save changes & update live post | 3.2.8 *(NEW)*, 3.2.9 *(NEW)*, 3.6.7, 3.6.8, 4.2.3 *(NEW)* |
+| Handle save failure / draft | 4.4.3 *(NEW)* |
+| Elderly user accessibility | 4.1.1, 4.1.2 *(NEW)* |
 
 ---
 
