@@ -721,7 +721,7 @@ flowchart TD
 | ID | Requirement |
 |---|---|
 | 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
-| 4.1.2 | The recipe edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. |
+| 4.1.3 | The recipe edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. |
 | 4.2.1 | Search results shall load within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 | 4.2.2 | Ingredient and unit dropdown lists shall populate within an acceptable response time (e.g., ≤ 1 second under normal load). |
 | 4.2.3 | Save/update operations for an edited recipe shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
@@ -737,20 +737,20 @@ flowchart TD
 |---|---|
 | Enter platform | 3.0.1 |
 | Authenticate — register or log in | 3.0.2, 3.1.1, 3.1.2 |
-| Navigate to own recipes; three-dot menu visible only on own cards | 3.2.2 *(NEW)* |
-| Click three-dot menu → Edit (only on own recipe cards) | 3.2.2 *(NEW)*, 3.2.3 *(NEW)* |
-| Edit page loads pre-filled with existing data | 3.2.4 *(NEW)*, 3.6.3, 4.2.1 |
-| Select ingredient from predefined dropdown | 3.6.9, 3.7.1 *(NEW)*, 3.7.3 *(NEW)*, 4.2.2 *(NEW)* |
-| Add new ingredient to DB when not found | 3.7.5 *(NEW)*, 4.4.2 *(NEW)* |
-| Select unit from predefined dropdown | 3.6.5, 3.7.2 *(NEW)*, 3.7.4 *(NEW)*, 4.2.2 *(NEW)* |
-| Add new unit to DB when not found | 3.7.6 *(NEW)*, 4.4.2 *(NEW)* |
-| Enter and validate ingredient amount | 3.6.6, 3.7.7 *(NEW)* |
-| Add or edit preparation step text | 3.6.3, 3.2.5 *(NEW)*, 3.2.6 *(NEW)* |
-| Final field validation before submit | 3.6.6, 3.2.6 *(NEW)* |
-| Save changes and update live post | 3.2.7 *(NEW)*, 3.2.8 *(NEW)*, 3.6.7, 3.6.8, 4.2.3 *(NEW)* |
-| Handle save failure / restore draft | 4.4.3 *(NEW)* |
-| Server-side enforcement of edit access | 4.4.1 *(NEW)* |
-| Elderly user accessibility throughout | 4.1.1, 4.1.2 *(NEW)* |
+| Navigate to own recipes; three-dot menu visible only on own cards | 3.2.2  |
+| Click three-dot menu → Edit (only on own recipe cards) | 3.2.2, 3.2.3|
+| Edit page loads pre-filled with existing data | 3.2.4, 3.6.3, 4.2.1 |
+| Select ingredient from predefined dropdown | 3.6.9, 3.7.1, 3.7.3, 4.2.2 |
+| Add new ingredient to DB when not found | 3.7.5, 4.4.2 |
+| Select unit from predefined dropdown | 3.6.5, 3.7.2, 3.7.4, 4.2.2|
+| Add new unit to DB when not found | 3.7.6, 4.4.2 |
+| Enter and validate ingredient amount | 3.6.6, 3.7.7 |
+| Add or edit preparation step text | 3.6.3, 3.2.5 , 3.2.6 |
+| Final field validation before submit | 3.6.6, 3.2.6 |
+| Save changes and update live post | 3.2.7, 3.2.8, 3.6.7, 3.6.8, 4.2.3 |
+| Handle save failure / restore draft | 4.4.3 |
+| Server-side enforcement of edit access | 4.4.1 |
+| Elderly user accessibility throughout | 4.1.1, 4.1.3 |
 | Authenticated-only access to edit flow | 3.1.1, 3.1.3 |
 
 ---
