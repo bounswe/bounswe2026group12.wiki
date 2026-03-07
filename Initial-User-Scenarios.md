@@ -693,20 +693,21 @@ flowchart TD
 | 3.0.1 | System shall allow guests to browse the platform without requiring authentication. |
 | 3.0.2 | System shall allow users to register and log in to the platform. |
 | 3.1.1 | System shall require authentication before allowing access to post and message functionality. |
-| 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features. |
-| 3.2.2 | The system shall render the three-dot options menu **only** on recipe cards that belong to the currently logged-in user; the menu shall not appear on recipes authored by other users. |
+| 3.1.2 | Unauthenticated users shall be redirected to the login/register page when accessing protected features (e.g., message, story creation). |
+| 3.1.3 | System shall allow authenticated users to create posts. |
+| 3.2.2 | The system shall render the three-dot options menu only on recipe cards that belong to the currently logged-in user; the menu shall not appear on recipes authored by other users. |
 | 3.2.3 | The three-dot options menu on the author's own recipe cards shall include an "Edit" action; this action shall not be exposed on any recipe card the user did not author. |
 | 3.2.4 | The system shall open a Recipe Edit Page pre-populated with all existing recipe data (title, description, ingredients with amounts and units, preparation steps) when the Edit action is triggered. |
 | 3.2.5 | The system shall allow users to add new preparation steps and to edit the text of existing preparation steps on the Recipe Edit Page. |
 | 3.2.6 | The system shall validate that no preparation step has empty text before allowing submission of an edit. |
 | 3.2.7 | The system shall persist all changes made on the Recipe Edit Page and immediately update the public-facing recipe detail page upon successful save. |
 | 3.2.8 | The system shall display a confirmation notification to the user after a successful recipe update. |
-| 3.6.3 | Recipes shall support a free-text or structured description (ingredients, steps). |
-| 3.6.6 | System shall validate required recipe fields before allowing publishing. |
-| 3.6.7 | On successful publishing, the recipe shall become visible according to platform rules. |
-| 3.6.8 | Recipe detail page shall display video, description, and ingredients. |
-| 3.6.9 | System shall maintain a hierarchy/database of ingredients. |
-| 3.6.12 | System shall support dynamic unit conversion between measurement systems. |
+| 3.6.3 | Recipes shall support a free-text or structured description (ingredients, steps); system shall support parsing and normalization of free-text into structured data where applicable. |
+| 3.6.5 | System shall support unit conversion for recipe ingredients (e.g., diverse measurement systems). |
+| 3.6.6 | System shall validate required recipe fields (e.g., title, video or description, ingredients) before allowing publishing. |
+| 3.6.7 | On successful publishing, the recipe shall become visible according to platform rules (e.g., public or pending review). |
+| 3.6.8 | Recipe detail page shall display video, description, and ingredients (and linked story if present from 3.5). |
+| 3.6.9 | System shall maintain a hierarchy of ingredients based on flavor, texture, and chemical properties. |
 | 3.7.1 | The system shall maintain a predefined ingredient database used to populate ingredient selection dropdowns across all recipe creation and editing flows. |
 | 3.7.2 | The system shall maintain a predefined unit list per ingredient, used to populate unit selection dropdowns during ingredient entry. |
 | 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined ingredient database. |
@@ -721,35 +722,36 @@ flowchart TD
 |---|---|
 | 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
 | 4.1.2 | The recipe edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. |
-| 4.2.1 | Search results and page loads shall complete within ≤ 2 seconds under normal load. |
-| 4.2.2 | Ingredient and unit dropdown lists shall populate within ≤ 1 second under normal load. |
-| 4.2.3 | Save/update operations for an edited recipe shall complete within ≤ 2 seconds under normal load. |
+| 4.2.1 | Search results shall load within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
+| 4.2.2 | Ingredient and unit dropdown lists shall populate within an acceptable response time (e.g., ≤ 1 second under normal load). |
+| 4.2.3 | Save/update operations for an edited recipe shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
 | 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
 | 4.3.2 | System shall maintain referential integrity between recipes and linked stories. |
-| 4.4.1 | Edit actions shall be enforced server-side as well; the UI restriction (menu and Edit action hidden for non-authors) is a convenience, not the sole security control. |
-| 4.4.2 | New ingredients and units added by users during editing shall be flagged for moderator review to maintain database quality and consistency. |
-| 4.4.3 | The system shall support saving a draft of in-progress edits if a save attempt fails or the user navigates away mid-edit. |
+| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction of hiding the three-dot menu and Edit action for non-authors is a convenience measure, not the sole security control. |
+| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
+| 4.4.3 | The system shall preserve a draft of in-progress edits if a save attempt fails or the user navigates away mid-edit, and shall offer to restore it on return. |
 
 #### Traceability
 
 | Scenario Step | Requirement IDs |
 |---|---|
 | Enter platform | 3.0.1 |
-| Authenticate (register / login) | 3.0.2, 3.1.1, 3.1.2 |
-| Navigate to own recipes — menu visible only on own cards | 3.2.2 |
-| Click three-dot menu → Edit (only on own recipe cards) | 3.2.2 , 3.2.3  |
-| Edit page loads pre-filled | 3.2.4, 4.2.1 |
-| Select ingredient from dropdown | 3.6.9, 3.7.1, 3.7.3, 4.2.2 |
-| Add ingredient to DB if not found | 3.7.5, 4.4.2 |
-| Select unit from dropdown | 3.6.12, 3.7.2, 3.7.4, 4.2.2 |
-| Add unit to DB if not found | 3.7.6, 4.4.2 |
-| Enter and validate amount | 3.6.6, 3.7.7 |
-| Edit / add preparation step text | 3.6.3, 3.2.5, 3.2.6 |
-| Final field validation on submit | 3.6.6, 3.2.6 |
-| Save changes & update live post | 3.2.7, 3.2.8, 3.6.7, 3.6.8, 4.2.3 |
-| Handle save failure / draft | 4.4.3 |
-| Server-side edit enforcement | 4.4.1 |
-| Elderly user accessibility | 4.1.1, 4.1.2 |
+| Authenticate — register or log in | 3.0.2, 3.1.1, 3.1.2 |
+| Navigate to own recipes; three-dot menu visible only on own cards | 3.2.2 *(NEW)* |
+| Click three-dot menu → Edit (only on own recipe cards) | 3.2.2 *(NEW)*, 3.2.3 *(NEW)* |
+| Edit page loads pre-filled with existing data | 3.2.4 *(NEW)*, 3.6.3, 4.2.1 |
+| Select ingredient from predefined dropdown | 3.6.9, 3.7.1 *(NEW)*, 3.7.3 *(NEW)*, 4.2.2 *(NEW)* |
+| Add new ingredient to DB when not found | 3.7.5 *(NEW)*, 4.4.2 *(NEW)* |
+| Select unit from predefined dropdown | 3.6.5, 3.7.2 *(NEW)*, 3.7.4 *(NEW)*, 4.2.2 *(NEW)* |
+| Add new unit to DB when not found | 3.7.6 *(NEW)*, 4.4.2 *(NEW)* |
+| Enter and validate ingredient amount | 3.6.6, 3.7.7 *(NEW)* |
+| Add or edit preparation step text | 3.6.3, 3.2.5 *(NEW)*, 3.2.6 *(NEW)* |
+| Final field validation before submit | 3.6.6, 3.2.6 *(NEW)* |
+| Save changes and update live post | 3.2.7 *(NEW)*, 3.2.8 *(NEW)*, 3.6.7, 3.6.8, 4.2.3 *(NEW)* |
+| Handle save failure / restore draft | 4.4.3 *(NEW)* |
+| Server-side enforcement of edit access | 4.4.1 *(NEW)* |
+| Elderly user accessibility throughout | 4.1.1, 4.1.2 *(NEW)* |
+| Authenticated-only access to edit flow | 3.1.1, 3.1.3 |
 
 ---
 
