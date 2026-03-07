@@ -85,6 +85,7 @@
   * [[Sequence Diagram - 6]]
   * [[Sequence Diagram - 7]] (Left the group)
   * [[Sequence Diagram - 8]]
+  * [[Sequence Diagram - 9]](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram-9)
   * [[Sequence Diagram - 10]]
 
 </details>
