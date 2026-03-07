@@ -117,7 +117,7 @@ These requirements were obtained from the elicitation questions asked to custome
 | ID | Requirement |
 |----|-------------|
 | 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
-| 4.2.1 | System shall support keyboard navigation for major interactions. |
+| 4.1.2 | System shall support keyboard navigation for major interactions. |
 
 ### 4.2 Performance
 | ID | Requirement |
