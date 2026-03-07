@@ -602,22 +602,22 @@ flowchart TD
     AuthCheck -->|Yes| Home
 
     Home --> MyRecipes[Navigate to My Recipes / Profile]
-    MyRecipes --> RecipeCard[Locate own recipe card\nThree-dot menu visible only on own cards]
+    MyRecipes --> RecipeCard[Locate own recipe card Three-dot menu visible only on own cards]
     RecipeCard --> ThreeDot[Click three-dot menu]
     ThreeDot --> ClickEdit[Click Edit]
-    ClickEdit --> EditPage[Recipe Edit Page loads\npre-filled with existing data]
+    ClickEdit --> EditPage[Recipe Edit Page loads pre-filled with existing data]
 
     EditPage --> AddIngredient[Click Add Ingredient]
-    AddIngredient --> SelectIngredient[Select ingredient from\npredefined Ingredient DB dropdown]
+    AddIngredient --> SelectIngredient[Select ingredient from predefined Ingredient DB dropdown]
     SelectIngredient --> IngFound{Ingredient found?}
-    IngFound -->|No| ProposeIng[Propose new ingredient\nFlagged for moderation]
+    IngFound -->|No| ProposeIng[Propose new ingredient Flagged for moderation]
     IngFound -->|Yes| EnterAmount[Enter numeric amount]
     ProposeIng --> EnterAmount
-    EnterAmount --> AmountValid{Amount valid?\nPositive number?}
+    EnterAmount --> AmountValid{Amount valid? Positive number?}
     AmountValid -->|No| EnterAmount
-    AmountValid -->|Yes| SelectUnit[Select unit from\npredefined Unit DB dropdown]
+    AmountValid -->|Yes| SelectUnit[Select unit from predefined Unit DB dropdown]
     SelectUnit --> UnitFound{Unit found?}
-    UnitFound -->|No| ProposeUnit[Propose new unit\nFlagged for moderation]
+    UnitFound -->|No| ProposeUnit[Propose new unit Flagged for moderation]
     UnitFound -->|Yes| IngRowAdded[Ingredient row added to recipe]
     ProposeUnit --> IngRowAdded
 
@@ -630,9 +630,9 @@ flowchart TD
     ValidCheck -->|No| EditPage
     ValidCheck -->|Yes| Save[Click Save / Update]
     Save --> SaveResult{Save succeeds?}
-    SaveResult -->|No| SaveError[Show error\nRetry]
+    SaveResult -->|No| SaveError[Show error Retry]
     SaveError --> Save
-    SaveResult -->|Yes| Confirmation[Confirmation shown\nLive post updated]
+    SaveResult -->|Yes| Confirmation[Confirmation shown Live post updated]
     Confirmation --> PostUpdate{Post-update action?}
     PostUpdate -->|View| ViewRecipe[View updated recipe]
     PostUpdate -->|Continue editing| EditPage
