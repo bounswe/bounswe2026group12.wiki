@@ -602,7 +602,7 @@ flowchart TD
     AuthCheck -->|Yes| Home
 
     Home --> MyRecipes[Navigate to My Recipes / Profile]
-    MyRecipes --> RecipeCard[Locate own recipe card Three-dot menu visible only on own cards]
+    MyRecipes --> RecipeCard[Locate own recipe card — Three-dot menu visible only on own cards]
     RecipeCard --> ThreeDot[Click three-dot menu]
     ThreeDot --> ClickEdit[Click Edit]
     ClickEdit --> EditPage[Recipe Edit Page loads pre-filled with existing data]
@@ -610,14 +610,14 @@ flowchart TD
     EditPage --> AddIngredient[Click Add Ingredient]
     AddIngredient --> SelectIngredient[Select ingredient from predefined Ingredient DB dropdown]
     SelectIngredient --> IngFound{Ingredient found?}
-    IngFound -->|No| ProposeIng[Propose new ingredient Flagged for moderation]
+    IngFound -->|No| ProposeIng[Propose new ingredient — Flagged for moderation]
     IngFound -->|Yes| EnterAmount[Enter numeric amount]
     ProposeIng --> EnterAmount
     EnterAmount --> AmountValid{Amount valid? Positive number?}
     AmountValid -->|No| EnterAmount
     AmountValid -->|Yes| SelectUnit[Select unit from predefined Unit DB dropdown]
     SelectUnit --> UnitFound{Unit found?}
-    UnitFound -->|No| ProposeUnit[Propose new unit Flagged for moderation]
+    UnitFound -->|No| ProposeUnit[Propose new unit — Flagged for moderation]
     UnitFound -->|Yes| IngRowAdded[Ingredient row added to recipe]
     ProposeUnit --> IngRowAdded
 
@@ -630,9 +630,9 @@ flowchart TD
     ValidCheck -->|No| EditPage
     ValidCheck -->|Yes| Save[Click Save / Update]
     Save --> SaveResult{Save succeeds?}
-    SaveResult -->|No| SaveError[Show error Retry]
+    SaveResult -->|No| SaveError[Show error — Retry]
     SaveError --> Save
-    SaveResult -->|Yes| Confirmation[Confirmation shown Live post updated]
+    SaveResult -->|Yes| Confirmation[Confirmation shown — Live post updated]
     Confirmation --> PostUpdate{Post-update action?}
     PostUpdate -->|View| ViewRecipe[View updated recipe]
     PostUpdate -->|Continue editing| EditPage
@@ -672,24 +672,26 @@ flowchart TD
 | 3.0.2 | System shall allow users to register and log in to the platform. |
 | 3.1.1 | System shall require authentication before allowing access to post and message functionality. |
 | 3.1.3 | System shall allow authenticated users to create posts. |
-| 3.2.2 | System shall render the three-dot options menu only on recipe cards authored by the currently logged-in user. |
-| 3.2.3 | The three-dot options menu shall include an Edit action only on the author's own recipe cards. |
-| 3.2.4 | The Recipe Edit Page shall load pre-filled with all existing recipe data (title, description, ingredient list). |
+| 3.2.2 | The system shall render the three-dot options menu **only** on recipe cards that belong to the currently logged-in user; the menu shall not appear on recipes authored by other users. |
+| 3.2.3 | The three-dot options menu on the author's own recipe cards shall include an "Edit" action; this action shall not be exposed on any recipe card the user did not author. |
+| 3.2.4 | The system shall open a Recipe Edit Page pre-populated with all existing recipe data (title, description, and ingredients with amounts and units) when the Edit action is triggered. |
 | 3.2.5 | The system shall persist all changes made on the Recipe Edit Page and immediately update the public-facing recipe detail page upon successful save. |
 | 3.2.6 | The system shall display a confirmation notification to the user after a successful recipe update. |
-| 3.2.7 | System shall allow the author to add new ingredients to a recipe from the predefined Ingredient database via a dropdown. |
-| 3.2.8 | System shall validate that the entered ingredient amount is a positive number before the row is accepted. |
-| 3.2.9 | System shall allow the author to select a unit for each ingredient from the predefined Unit database via a dropdown. |
-| 3.2.10 | System shall allow the author to update the recipe's free-text description field. |
-| 3.2.11 | System shall validate all required recipe fields (title, at least one ingredient, description) before allowing the update to be saved. |
-| 3.6.3 | Recipes shall support a free-text description; system shall support parsing and normalization of free-text into structured data where applicable. |
-| 3.6.6 | System shall validate required recipe fields before allowing publishing. |
-| 3.6.8 | Recipe detail page shall display video, description, and ingredients. |
-| 3.7.1 | System shall maintain a predefined Ingredient database used to populate ingredient selection dropdowns. |
-| 3.7.2 | System shall maintain a predefined Unit database (flat, not scoped per ingredient) used to populate unit selection dropdowns. |
-| 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined Ingredient database. |
-| 3.7.4 | System shall allow a user to propose a new ingredient name when their search finds no match; the proposal shall be flagged for moderator review before becoming active. |
-| 3.7.5 | System shall allow a user to propose a new unit name when their search finds no match; the proposal shall be flagged for moderator review before becoming active. |
+| 3.2.7 | The system shall allow the author to add new ingredients to a recipe by selecting from the predefined Ingredient database via a dropdown. |
+| 3.2.8 | The system shall validate that the entered ingredient amount is a positive number before the ingredient row is accepted. |
+| 3.2.9 | The system shall allow the author to select a unit for each ingredient from the predefined Unit database via a dropdown. |
+| 3.2.10 | The system shall allow the author to update the recipe's free-text description field directly on the Recipe Edit Page. |
+| 3.2.11 | The system shall validate all required recipe fields (title, at least one ingredient, description) before allowing the update to be saved. |
+| 3.6.3 | Recipes shall support a free-text description field; system shall support parsing and normalization of free-text into structured data where applicable. |
+| 3.6.6 | System shall validate required recipe fields (e.g., title, video or description, ingredients) before allowing publishing. |
+| 3.6.8 | Recipe detail page shall display video, description, and ingredients (and linked story if present from 3.5). |
+| 3.7.1 | The system shall maintain a predefined ingredient database used to populate ingredient selection dropdowns across all recipe creation and editing flows. |
+| 3.7.2 | The system shall maintain a predefined Unit database as a **flat, independent list** (not scoped per ingredient), used to populate unit selection dropdowns during ingredient entry. |
+| 3.7.3 | During recipe creation and editing, the system shall provide an ingredient selection dropdown populated from the predefined ingredient database. |
+| 3.7.4 | If a user cannot find a desired ingredient in the dropdown, the system shall allow the user to submit it as a new ingredient to the database directly from the selection screen. |
+| 3.7.5 | If a user cannot find a desired unit in the dropdown, the system shall allow the user to submit it as a new unit to the database directly from the selection screen. |
+| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction of hiding the three-dot menu and Edit action for non-authors is a convenience measure, not the sole security control. |
+| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
 
 **Non-Functional Requirements**
 
@@ -697,12 +699,9 @@ flowchart TD
 | --- | --- |
 | 4.1.1 | System shall support readable font sizes and sufficient color contrast. |
 | 4.1.3 | The recipe edit flow shall use large touch targets, clearly labelled dropdowns, plain-language prompts, and minimal required steps to remain accessible to elderly users. |
-| 4.2.1 | Search results shall load within an acceptable response time (≤ 2 seconds under normal load). |
-| 4.2.2 | Ingredient and unit dropdowns shall populate within ≤ 1 second. |
-| 4.2.3 | Save/update operations shall complete within ≤ 2 seconds. |
-| 4.3.1 | System shall ensure that each recipe has a unique identifier. |
-| 4.4.1 | Edit actions shall be enforced server-side; the UI restriction on the three-dot menu is not the sole control. |
-| 4.4.2 | New ingredients and units submitted by users during editing shall be flagged for moderator review before becoming active in the predefined database. |
+| 4.2.2 | Ingredient and unit dropdown lists shall populate within an acceptable response time (e.g., ≤ 1 second under normal load). |
+| 4.2.3 | Save/update operations for an edited recipe shall complete within an acceptable response time (e.g., ≤ 2 seconds under normal load). |
+| 4.3.1 | System shall ensure that each recipe and story has a unique identifier. |
 
 **Traceability**
 
