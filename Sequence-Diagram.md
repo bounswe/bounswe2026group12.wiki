@@ -1,5 +1,10 @@
 # Sequence Diagrams
 
+After discussions on how to do sequence diagrams we obtained sequence diagrams for each of our scenarios.
+
+They are listed below:
+
+
 ## Scenario 1: Guest — Surf and Restricted Usage
 
 ### Overview
