@@ -8,15 +8,15 @@ Derived from four use case scenarios and the core domain features: video demonst
 | Class | Responsibility | Scenario |
 |---|---|---|
 | `User` | Base actor; authentication, profile, Q&A, and matching | Core |
-| `Recipe` | Core content with region, language, ingredients, and videos; supports editing and structured data | Core, S9 |
-| `RecipeStructure` | Holds structured (parsed) fields of a recipe; can be edited independently of the raw description | S9 |
+| `Recipe` | Core content with region, language, ingredients, and videos | Core |
 | `Ingredient` | Part of a recipe; supports availability check and substitution | S3 |
 | `IngredientSubstitution` | Ingredient ontology; maps originals to substitutes | S3 |
 | `Video` | Video demonstration linked to a recipe | Core |
 | `VideoAnnotation` | Marks a specific technique at a timestamp in a video | Core |
 | `Story` | User-written mealtime story; optionally linked to a recipe | S4 |
-| `Message` | Question or reply on a recipe; can be marked helpful | S1 |
-| `Notification` | Triggered by messages or recipe edit confirmations | S1, S9 |
+| `Comment` | Question or reply on a recipe; can be marked helpful | S1 |
+| `Message` | Direct message between users | Core |
+| `Notification` | Triggered by comments and messages | S1 |
 | `ShoppingList` | Tracks selected substitute ingredients per user | S3 |
 | `ShoppingListItem` | Individual item in a shopping list | S3 |
 | `SearchService` | Search by keyword, region, language, or available ingredients | S2 |
@@ -24,7 +24,6 @@ Derived from four use case scenarios and the core domain features: video demonst
 | `SearchResult` | Individual search result entry referencing Recipe or Story | S2 |
 | `UnitConverter` | Converts ingredient units between measurement systems | S3 |
 | `MatchingService` | Connects users based on region and interest | S1 |
-
 
 ## Diagram
 
@@ -45,47 +44,28 @@ classDiagram
         updateProfile()
         getNotifications()
         askQuestion(recipeId, content)
-        replyToMessage(messageId, content)
-        markMessageAsHelpful(messageId)
+        replyToComment(commentId, content)
+        markCommentAsHelpful(commentId)
+        sendMessage(recipientId, content)
+        getMessages()
         shareRecipe(recipe)
         getMatchedUsers()
-        getOwnedRecipes()
     }
 
     class Recipe {
         id: int
         title: String
-        rawDescription: String
+        description: String
         region: String
         language: String
         authorId: int
         isPublished: boolean
-        isDraft: boolean
         createdAt: DateTime
-        updatedAt: DateTime
         publish()
         update()
         delete()
-        edit()
-        saveDraft()
-        republish()
         getIngredients()
         getVideos()
-        getStructure()
-    }
-
-    class RecipeStructure {
-        id: int
-        recipeId: int
-        parsedIngredients: String
-        parsedSteps: String
-        parsedTitle: String
-        structuringSource: String
-        lastEditedBy: int
-        lastEditedAt: DateTime
-        updateField(fieldName, value)
-        resetToAutoStructured()
-        getEditHistory()
     }
 
     class Ingredient {
@@ -116,7 +96,6 @@ classDiagram
         language: String
         createdAt: DateTime
         upload()
-        replace(newVideoFile)
         getAnnotations()
     }
 
@@ -127,7 +106,6 @@ classDiagram
         technique: String
         description: String
         addAnnotation()
-        editAnnotation()
     }
 
     class Story {
@@ -144,17 +122,28 @@ classDiagram
         linkRecipe(recipeId)
     }
 
-    class Message {
+    class Comment {
         id: int
         content: String
         authorId: int
         recipeId: int
-        parentMessageId: int
+        parentCommentId: int
         isMarkedHelpful: boolean
         createdAt: DateTime
         send()
         markAsHelpful()
         getReplies()
+    }
+
+    class Message {
+        id: int
+        content: String
+        senderId: int
+        recipientId: int
+        isRead: boolean
+        createdAt: DateTime
+        send()
+        markAsRead()
     }
 
     class Notification {
@@ -166,14 +155,6 @@ classDiagram
         createdAt: DateTime
         send()
         markAsRead()
-    }
-
-    class NotificationType {
-        <>
-        NEW_MESSAGE
-        REPLY
-        RECIPE_UPDATED
-        RECIPE_PUBLISHED
     }
 
     class ShoppingList {
@@ -219,7 +200,7 @@ classDiagram
     }
 
     class ResultType {
-        <>
+        <<enumeration>>
         RECIPE
         STORY
     }
@@ -240,17 +221,16 @@ classDiagram
     User "1" --> "1" ShoppingList : owns
     User "1" --> "1" SearchService : uses
     Recipe "1" --> "*" Ingredient : contains
-    Recipe "1" --> "*" Message : has
+    Recipe "1" --> "*" Comment : has
     Recipe "1" --> "*" Video : has
-    Recipe "1" --> "1" RecipeStructure : has
     Recipe "0..*" -- "1" Region : belongsTo
-    RecipeStructure "1" --> "1" Recipe : structuredFor
     Video "1" --> "*" VideoAnnotation : has
-    Message "1" --> "*" Message : replies to
+    Comment "1" --> "*" Comment : replies to
     Story "*" --> "0..1" Recipe : links
     Story "0..*" -- "1" Region : belongsTo
-    Message --> Notification : triggers
-    Recipe --> Notification : triggers on edit
+    Comment --> Notification : triggers
+    User "1" --> "*" Message : sends
+    User "1" --> "*" Message : receives
     ShoppingList "1" --> "*" ShoppingListItem : contains
     Ingredient --> IngredientSubstitution : has
     Ingredient --> UnitConverter : uses
@@ -259,33 +239,29 @@ classDiagram
     SearchResult "0..*" --> "0..1" Recipe : references
     SearchResult "0..*" --> "0..1" Story : references
     SearchResult ..> ResultType
-    Notification ..> NotificationType
     MatchingService --> User : suggests
 ```
 
 ---
 
-
 ## Relationships Summary
 
 | Relationship | Type | Multiplicity | Scenario |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | User --> Recipe | Association | 1 --- * | Core |
 | User --> Story | Association | 1 --- * | Core |
 | User --> ShoppingList | Association | 1 --- 1 | S3 |
 | User --> SearchService | Association | 1 --- 1 | S2 |
 | Recipe --> Ingredient | Association | 1 --- * | S3 |
-| Recipe --> Message | Association | 1 --- * | S1 |
+| Recipe --> Comment | Association | 1 --- * | S1 |
 | Recipe --> Video | Association | 1 --- * | Core |
-| Recipe --> RecipeStructure | Composition | 1 --- 1 | S9 |
 | Recipe -- Region | Association | 0..* --- 1 | S2 |
-| RecipeStructure --> Recipe | Association | 1 --- 1 | S9 |
 | Video --> VideoAnnotation | Association | 1 --- * | Core |
-| Message --> Message | Association | 1 --- * | S1 |
+| Comment --> Comment | Association | 1 --- * | S1 |
 | Story --> Recipe | Association | * --- 0..1 | S4 |
 | Story -- Region | Association | 0..* --- 1 | S2 |
-| Message --> Notification | Dependency | | S1 |
-| Recipe --> Notification | Dependency | | S9 |
+| Comment --> Notification | Dependency | | S1 |
+| User --> Message | Association | 1 --- * | Core |
 | ShoppingList --> ShoppingListItem | Association | 1 --- * | S3 |
 | Ingredient --> IngredientSubstitution | Association | | S3 |
 | Ingredient --> UnitConverter | Dependency | | S3 |
@@ -294,7 +270,6 @@ classDiagram
 | SearchResult --> Recipe | Association | 0..* --- 0..1 | S2 |
 | SearchResult --> Story | Association | 0..* --- 0..1 | S2 |
 | SearchResult ..> ResultType | Dependency | | S2 |
-| Notification ..> NotificationType | Dependency | | S1, S9 |
 | MatchingService --> User | Dependency | | S1 |
 
 ---
@@ -305,14 +280,14 @@ classDiagram
 
 | Requirement | Mapped To |
 |---|---|
-| User asks question on recipe | `User.askQuestion(recipeId, content)` -> `Message.send()` |
-| User receives notification | `Message --> Notification : triggers` -> `Notification.send()` |
-| User replies to message | `User.replyToMessage(messageId, content)` -> `Message.send()` |
-| User receives notification of reply | `Message --> Notification : triggers` -> `Notification.send()` |
-| User marks message as helpful | `User.markMessageAsHelpful(messageId)` -> `Message.markAsHelpful()` |
+| User asks question on recipe | `User.askQuestion(recipeId, content)` -> `Comment.send()` |
+| User receives notification | `Comment --> Notification : triggers` -> `Notification.send()` |
+| User replies to comment | `User.replyToComment(commentId, content)` -> `Comment.send()` |
+| User receives notification of reply | `Comment --> Notification : triggers` -> `Notification.send()` |
+| User marks comment as helpful | `User.markCommentAsHelpful(commentId)` -> `Comment.markAsHelpful()` |
 | User matching | `MatchingService.getSuggestedUsers(userId)` |
 
-**Classes:** User, Recipe, Message, Notification, MatchingService
+**Classes:** User, Recipe, Comment, Notification, MatchingService
 
 ### Scenario 2: Searching a Recipe or Story by Region
 
@@ -350,20 +325,3 @@ classDiagram
 | Publish the story | `Story.publish()` sets `isPublished = true` |
 
 **Classes:** User, Story, Recipe
-
-
-### Scenario 9: Content Creator — Edit the Recipe After Sharing
-
-| Requirement | Mapped To |
-| --- | --- |
-| User navigates to own recipes | `User.getOwnedRecipes()` -> list of `Recipe` authored by user |
-| User opens edit mode on a published recipe | `Recipe.edit()` sets `isDraft = true`, opens edit view |
-| System displays auto-structured content for review | `Recipe.getStructure()` -> `RecipeStructure` with `parsedIngredients`, `parsedSteps`, `parsedTitle` |
-| User modifies structured fields (e.g., fix ingredient quantity, reorder steps) | `RecipeStructure.updateField(fieldName, value)` |
-| User saves changes without publishing immediately (draft) | `Recipe.saveDraft()` persists changes, keeps `isPublished = false` or retains previous published state |
-| User re-publishes the updated recipe | `Recipe.republish()` sets `isPublished = true`, updates `updatedAt` |
-| System notifies relevant parties of the update | `Recipe --> Notification : triggers on edit` using `NotificationType.RECIPE_UPDATED` |
-| User can reset structure to auto-generated version | `RecipeStructure.resetToAutoStructured()` |
-| System records who last edited the structure and when | `RecipeStructure.lastEditedBy`, `RecipeStructure.lastEditedAt` |
-
-**Classes:** User, Recipe, RecipeStructure, Notification, NotificationType
