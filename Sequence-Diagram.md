@@ -89,7 +89,7 @@ sequenceDiagram
 
 
 
-## Scenario 2: Guest — Surf and Restricted Usage
+## Scenario 2
 
 ```mermaid
 sequenceDiagram
