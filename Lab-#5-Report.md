@@ -8,7 +8,7 @@
 - [ ] **Ufuk Altunbulak**: [Status of button/Dockerfile/Merge]
 - [ ] **Uygar Apan**: Implemented my button and successfully and waiting for merge.
 ## Planning Situation
-> We have decided to have a planning meeting at the weekend.
+> We have decided to hold a planning meeting over the weekend. This section will be completed based on the outcomes of that meeting.
 
 ## Conventions
 Our convention decisions can be seen: [[Github Conventions]]
