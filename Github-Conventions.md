@@ -77,15 +77,21 @@ Create a new branch for every task or feature.
 
 # 3. Pull Request and Merge Policy
 
-Pull Requests (PRs) act as the quality gate before changes reach the `main` branch.
+Pull Requests act as the quality gate before changes reach the `main` branch.
+
+## Testing Before Push
+
+Code must be tested locally before pushing to the repository.  
+Do not push changes that have not been tested.
 
 ## One-Peer Rule
 
 A PR cannot be merged without at least **one approval from another team member**.
 
-This ensures:
-- At least two people understand the code.
-- Code quality is reviewed before merging.
+## PR Ownership Rule
+
+The person who opens a Pull Request **cannot approve or merge their own PR**.  
+Another team member must review and complete the merge.
 
 ## Atomic Pull Requests
 
@@ -94,14 +100,10 @@ Prefer small changes instead of very large PRs.
 
 ## Merge Method
 
-Use **Squash and Merge**.
+Use **Squash and Merge** when merging PRs.
 
-This combines multiple small commits into a single clean commit on the `main` branch, keeping the commit history organized.
+This combines multiple commits into a single clean commit on the `main` branch and keeps the commit history organized.
 
-## CI/CD Checks
+## Branch Cleanup
 
-If automated checks are configured (tests, builds, linting, etc.), the PR **must pass all checks before it can be merged**.
-
-The merge should only happen after all checks succeed.
-
----
+After a PR is successfully merged, the **feature branch should be deleted** to keep the repository clean.
