@@ -1,5 +1,5 @@
 ## Stub App Completion
-- [ ] **Mustafa Ocak**: [Status of button/Dockerfile/Merge]
+- [ ] **Mustafa Ocak**: Implemented my button and successfully merged with feature/stub-app branch.
 - [ ] **Eren Can Özkaya**: [Status of button/Dockerfile/Merge]
 - [ ] **Emirhan Şimşek**: [Status of button/Dockerfile/Merge]
 - [ ] **Dağlar Tekşen**: [Status of button/Dockerfile/Merge]
