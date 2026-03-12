@@ -7,6 +7,8 @@
 * [ ] Ahmet Ayberk Durak
 * [ ] Ufuk Altunbulak
 * [ ] Dağlar Tekşen
+* [ ] Mustafa Çağan İslam
+* [ ] Ahmet Akdağ
 
 ---
 
