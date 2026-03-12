@@ -24,3 +24,12 @@
 
 ## Individual Contributions
 
+### Mustafa Ocak
+* Created Lab #5 Report
+* Created initial stub app repo on my local and pushed to remote
+* Created my own button for the stub app
+* Worked alongside with my team on decision on Git conventions
+* Discussed team structure and roles with my team
+* Discussed implementation plan with my team
+
+
