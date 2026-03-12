@@ -25,7 +25,9 @@ Our convention decisions can be seen: [[Github Conventions]]
 *
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
-*
+* Discussed the conventions of committing, merging etc. 
+* Creating the branch on the stub app project to show the live location of the ISS.
+
 
 ### [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
 * Create Wiki Page for Github Conventions [#104](https://github.com/bounswe/bounswe2026group12/issues/104)
