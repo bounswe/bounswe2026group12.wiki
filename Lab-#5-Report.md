@@ -12,9 +12,7 @@
 > [Brief description of your planning situation for the term]
 
 ## Conventions
-* **Commit Naming**: [e.g., feat: description, fix: description]
-* **Branching Strategy**: [e.g., GitFlow, Feature Branching]
-* **Merge Policy**: [e.g., Pull Request with at least one review]
+Our convention decisions can be seen: [[Github Conventions]]
 
 ## Team Structure and Roles
 * **Chosen Structure**: [Option A or B]
