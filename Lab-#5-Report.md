@@ -48,8 +48,11 @@ Our convention decisions can be seen: [[Github Conventions]]
 * Created my own button for the stub app [#124](https://github.com/bounswe/bounswe2026group12/issues/124)
 * Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
+
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-*
+* Generated SSH key for allowing myself to push the branches to the git. 
+* Pushed my branch to the correct place.
+* Created my own button. 
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 * Created my own button for the stub app [#121](https://github.com/bounswe/bounswe2026group12/issues/121)
