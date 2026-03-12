@@ -39,8 +39,11 @@ Participate with my team on decision on Git conventions [#110](https://github.co
 ### [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
 *
 
-### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)
-*
+### Mustafa Çağan İslam
+
+* opened a pull request for my Cagan-button [#122](https://github.com/bounswe/bounswe2026group12/issues/122)
+* Finished my assigned button placement [#120](https://github.com/bounswe/bounswe2026group12/issues/120)
+* Discussed the naming conventions for git with teammates [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
 * Created Lab #5 Report [#108](https://github.com/bounswe/bounswe2026group12/issues/108)
