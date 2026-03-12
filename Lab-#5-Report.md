@@ -4,7 +4,7 @@
 - [ ] **Emirhan Şimşek**: [Status of button/Dockerfile/Merge]
 - [ ] **Dağlar Tekşen**: [Status of button/Dockerfile/Merge]
 - [ ] **Mustafa Çağan İslam**: Implemented my button and merged with the main branch
-- [ ] **Ahmet Akdağ**: [Status of button/Dockerfile/Merge]
+- [ ] **Ahmet Akdağ**: [Implemented my button and successfully merged with feature/stub-app branch]
 - [ ] **Ufuk Altunbulak**: [Status of button/Dockerfile/Merge]
 - [ ] **Uygar Apan**: Implemented my button and successfully and waiting for merge.
 ## Planning Situation
