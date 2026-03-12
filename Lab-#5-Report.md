@@ -6,8 +6,7 @@
 - [ ] **Mustafa Çağan İslam**: [Status of button/Dockerfile/Merge]
 - [ ] **Ahmet Akdağ**: [Status of button/Dockerfile/Merge]
 - [ ] **Ufuk Altunbulak**: [Status of button/Dockerfile/Merge]
-- [ ] **Uygar Apan**: [Status of button/Dockerfile/Merge]
-
+- [ ] **Uygar Apan**: Implemented my button and successfully and waiting for merge.
 ## Planning Situation
 > [Brief description of your planning situation for the term]
 
