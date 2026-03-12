@@ -6,6 +6,7 @@
 * [ ] Eren Can Özkaya
 * [ ] Ahmet Ayberk Durak
 * [ ] Ufuk Altunbulak
+* [ ] Dağlar Tekşen
 
 ---
 
