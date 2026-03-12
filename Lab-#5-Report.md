@@ -45,7 +45,9 @@ Our convention decisions can be seen: [[Github Conventions]]
 * Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
-*
+* Created initial stub app repo on my local and pushed to remote [#124](https://github.com/bounswe/bounswe2026group12/issues/109)
+* Created my own button for the stub app [#112](https://github.com/bounswe/bounswe2026group12/issues/112)
+* Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
 *
