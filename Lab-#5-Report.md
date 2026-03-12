@@ -38,7 +38,9 @@ Our convention decisions can be seen: [[Github Conventions]]
 * Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
-*
+* opened a pull request for my Ahmet Ayberk Durak-button [#125](https://github.com/bounswe/bounswe2026group12/issues/125)
+* Finished my button creation task[#123](https://github.com/bounswe/bounswe2026group12/issues/123)
+* Discussed the naming conventions for git with teammates [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Mustafa Çağan İslam](https://github.com/CaganIslam)
 * opened a pull request for my Cagan-button [#122](https://github.com/bounswe/bounswe2026group12/issues/122)
