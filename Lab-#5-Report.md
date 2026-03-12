@@ -61,7 +61,6 @@ Participate with my team on decision on Git conventions [#110](https://github.co
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 * Created my own button for the stub app [#121](https://github.com/bounswe/bounswe2026group12/issues/121)
-* Reviewed Emirhan Button in order to merge. 
 * Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 
