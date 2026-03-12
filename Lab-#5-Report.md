@@ -47,6 +47,7 @@ Our convention decisions can be seen: [[Github Conventions]]
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Created my own button for the stub app [#124](https://github.com/bounswe/bounswe2026group12/issues/124)
 * Worked alongside with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
+* Reviewed Mustada Ocak Button in order to merge. [#112](https://github.com/bounswe/bounswe2026group12/issues/112)
 
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
