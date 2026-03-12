@@ -13,7 +13,7 @@
 ---
 
 ### Agenda
-1.  **Topic 1:** Preparations before the 4rd lab
+1.  **Topic 1:** Preparations before the 4th lab
 2.  **Topic 2:** Create class diagrams for all four user scenarios
 3.  **Topic 3:** Discuss how to complete final class diagram
 
@@ -22,7 +22,7 @@
 ### Notes
 Discussed and went over the PS conducted the day before .
 
-Discussed what should be the preparations for the 3rd lab.
+Discussed what should be the preparations for the 4th lab.
 
 Discussed use case diagram creation for user scenarios.
 
