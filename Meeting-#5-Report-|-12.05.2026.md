@@ -19,6 +19,8 @@
 ### Notes
 Discussed and went over the PS conducted the day before .
 
+Checked whether every team member achieved prelab requirements.
+
 Discussed what should be the preparations for the 5th lab.
 
 Discussed the usage of Roadmap project
