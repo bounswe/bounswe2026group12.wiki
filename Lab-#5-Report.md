@@ -23,7 +23,8 @@ Our convention decisions can be seen: [[Github Conventions]]
 
 ### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
 * Created a fun fact button for the stub app [#113](https://github.com/bounswe/bounswe2026group12/issues/113)
-* Reviewed Ufuk Button in order to merge.
+* Created a pull request [#119](https://github.com/bounswe/bounswe2026group12/pull/119)
+* (will)Reviewed Ufuk Button in order to merge.
 * Participate with my team on decision on Git conventions [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
