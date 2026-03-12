@@ -40,8 +40,7 @@ Our convention decisions can be seen: [[Github Conventions]]
 ### [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
 *
 
-### Mustafa Çağan İslam
-
+### [Mustafa Çağan İslam](https://github.com/CaganIslam)
 * opened a pull request for my Cagan-button [#122](https://github.com/bounswe/bounswe2026group12/issues/122)
 * Finished my assigned button placement [#120](https://github.com/bounswe/bounswe2026group12/issues/120)
 * Discussed the naming conventions for git with teammates [#110](https://github.com/bounswe/bounswe2026group12/issues/110)
