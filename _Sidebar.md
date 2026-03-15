@@ -29,6 +29,12 @@
 ---
 
 <details open>
+  <summary><b>🛠️ Milestone Roadmap</b></summary>
+
+  * [[Milestone Roadmap]]
+</details>
+
+<details open>
   <summary><b>🛠️ Labs</b></summary>
 
   * [Lab #1 Report](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%231-Report)
