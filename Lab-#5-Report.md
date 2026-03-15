@@ -14,10 +14,10 @@
 Our convention decisions can be seen: [[Github Conventions]]
 
 ## Team Structure and Roles
-* **Chosen Structure**: [Option A or B]
+* **Chosen Structure**: Option A 
 
 ## Implementation Plan
-**Implementation Plan (MVP + Final Milestone):** [Insert Link Here]
+**[Implementation Plan (MVP + Final Milestone)](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026)**
 
 ## Individual Contributions
 
