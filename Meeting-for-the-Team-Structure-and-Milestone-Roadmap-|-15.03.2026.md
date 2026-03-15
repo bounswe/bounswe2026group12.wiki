@@ -28,9 +28,9 @@ The team discussed the two available structures (Option A: Specialized Sub-Teams
 **Role Assignments:**
 The following sub-team assignments were decided:
 
-- **Frontend:** Emirhan Şimşek, Uygar Apan, Eren Can Özkaya
-- **Backend:** Ahmet Akdağ, Ufuk Altunbulak, Dağlar Tekşen
-- **DevOps:** Mustafa Ocak *(also Backend)*, Mustafa Çağan İslam *(also Frontend)*
+- **Frontend:** Eren Can Özkaya, Mustafa Ocak, Mustafa Çağan İslam
+- **Backend:** Ahmet Akdağ, Ufuk Altunbulak, Dağlar Tekşen, Ahmet Ayberk Durak, Emirhan Şimşek
+- **DevOps:** Mustafa Ocak *(also Frontend)*, Mustafa Çağan İslam *(also Frontend)*, Emirhan Şimşek *(also Backend)*, Ahmet Akdağ *(also Backend)*
 
 Per the course rules, all DevOps members are also assigned to either the Frontend or Backend sub-team.
 
