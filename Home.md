@@ -58,7 +58,6 @@ https://www.tasty.co
 
 https://github.com/topics/recipe-app
 
-https://github.com/kamranahmedse/recipe-app
 
 ## 🎦 Scenarios
 
