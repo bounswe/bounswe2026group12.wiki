@@ -1,7 +1,7 @@
-**Date:** 25th February 2026 
-**Time:** 20:30
-**Location:** Remote on Zoom
-**Duration:** 30 mins
+📅 **Date:** 25th February 2026
+⏰ **Time:** 20:30
+📍 **Location:** Remote on Zoom 💻
+⏳ **Duration:** 30 minutes
 
 ### Participants
 * [ ] Mustafa Ocak
