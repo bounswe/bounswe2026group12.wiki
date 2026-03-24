@@ -1,4 +1,7 @@
-**Date:** 12th March 2026 12:20-12:50
+📅 **Date:** 12th March 2026 
+⏰ **Time:** 12:20
+📍 **Location:** Remote on Zoom 💻
+⏳ **Duration:** 30 minutes
 
 ### Participants
 * [ ] Mustafa Ocak
