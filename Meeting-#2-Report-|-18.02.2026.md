@@ -1,4 +1,5 @@
 **Date:** 12th February 2026
+**Location:** Remote on Zoom
 
 ### Participants
 * [ ] Mustafa Ocak
