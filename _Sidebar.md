@@ -33,6 +33,7 @@
   <summary><b>🛠️ Milestone Roadmap</b></summary>
 
   * [[Milestone Roadmap]]
+  * [[MVP Milestone - Tasks]]
 </details>
 
 <details open>
