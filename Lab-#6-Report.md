@@ -9,7 +9,10 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Defined user acceptance criteria for all 6 milestones                                                                                                         
 * Mapped scenario coverage to acceptance criteria 
 * Worked with the team to put together and complete the Test Plan & Coverage wiki page [Test and Coverage Strategy](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy)                                                                                                                
-* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138)         
+* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138)   
+
+### Mustafa Ocak    
+* Worked on turning Milestone 1 tasks into issues and added them to Project Roadmap [#140](https://github.com/bounswe/bounswe2026group12/issues/140)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Created the lab report.
