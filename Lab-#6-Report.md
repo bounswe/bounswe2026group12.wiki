@@ -9,7 +9,10 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Defined user acceptance criteria for all 6 milestones                                                                                                         
 * Mapped scenario coverage to acceptance criteria 
 * Worked with the team to put together and complete the Test Plan & Coverage wiki page [Test and Coverage Strategy](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy)                                                                                                                
-* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138)   
+* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138) 
+* Created test-related issues for Milestones 1–3: [#174](https://github.com/bounswe/bounswe2026group12/issues/174),                                             
+  [#175](https://github.com/bounswe/bounswe2026group12/issues/175), [#177](https://github.com/bounswe/bounswe2026group12/issues/177),                             
+  [#178](https://github.com/bounswe/bounswe2026group12/issues/178)    
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
 
