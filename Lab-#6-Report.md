@@ -15,6 +15,19 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 
 * Participated the discussions about Project Plan, Test Plan & Coverage
 
+### [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
+* Created All Issues for Milestone 3:
+* [#148](https://github.com/bounswe/bounswe2026group12/issues/148)
+* [#152](https://github.com/bounswe/bounswe2026group12/issues/152)
+* [#160](https://github.com/bounswe/bounswe2026group12/issues/160)
+* [#164](https://github.com/bounswe/bounswe2026group12/issues/164)
+* [#168](https://github.com/bounswe/bounswe2026group12/issues/168)
+* [#169](https://github.com/bounswe/bounswe2026group12/issues/169)
+* [#170](https://github.com/bounswe/bounswe2026group12/issues/170)
+* [#171](https://github.com/bounswe/bounswe2026group12/issues/171)
+* [#172](https://github.com/bounswe/bounswe2026group12/issues/172)
+
+
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)  
 * Discussed with my team on our test strategy and project plan        
 * Worked on turning Milestone 1 tasks into issues and added them to Project Roadmap [#140](https://github.com/bounswe/bounswe2026group12/issues/140)
