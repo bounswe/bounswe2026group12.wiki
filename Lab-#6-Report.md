@@ -49,4 +49,6 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-* Created the [Milestone 1](https://github.com/bounswe/bounswe2026group12/milestone/1), [Milestone 2](https://github.com/bounswe/bounswe2026group12/milestone/2), [Milestone 3](https://github.com/bounswe/bounswe2026group12/milestone/3) and the [MVP](https://github.com/bounswe/bounswe2026group12/milestone/4). 
+* Contributed to the testing strategy part of the [Test and Coverage Strategy] wiki page. [#138](https://github.com/bounswe/bounswe2026group12/issues/138)
+* Created the [Milestone 1](https://github.com/bounswe/bounswe2026group12/milestone/1), [Milestone 2](https://github.com/bounswe/bounswe2026group12/milestone/2), [Milestone 3](https://github.com/bounswe/bounswe2026group12/milestone/3) and the [MVP](https://github.com/bounswe/bounswe2026group12/milestone/4). [#138](https://github.com/bounswe/bounswe2026group12/issues/138)
+* Created some issues to the milestones like the MVP milestone [#173](https://github.com/bounswe/bounswe2026group12/issues/173)
