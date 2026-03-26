@@ -3,11 +3,13 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 
 # Individual Contributions
 
-### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)                                                                               
+
+### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
+* Worked on the Test Plan & Coverage wiki page with the team [Test and Coverage Strategy](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy)                                                                                                                                                                  
 * Worked on the Test Plan & Coverage wiki page with the team [#138](https://github.com/bounswe/bounswe2026group12/issues/138)                                   
 * Defined user acceptance criteria for all 6 milestones                                                                                                         
 * Mapped scenario coverage to acceptance criteria                                                                                                               
-* Created the test coverage traceability matrix         
+* Created the test coverage traceability matrix       
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Created the lab report.
