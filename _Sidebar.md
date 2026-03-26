@@ -34,6 +34,7 @@
 
   * [[Milestone Roadmap]]
   * [[MVP Milestone - Tasks]]
+  * [[Test and Coverage Strategy]]
 </details>
 
 <details open>
