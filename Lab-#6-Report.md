@@ -19,6 +19,11 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Discussed with my team on our test strategy and project plan        
 * Worked on turning Milestone 1 tasks into issues and added them to Project Roadmap [#140](https://github.com/bounswe/bounswe2026group12/issues/140)
 
+### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)  
+* Discussed with my team on our test strategy and project plan        
+* Worked on turning Milestone 2 tasks into issues and added them to Project Roadmap [#167](https://github.com/bounswe/bounswe2026group12/issues/167)
+*Took notes on the meeting and create a report page on wiki.[#176](https://github.com/bounswe/bounswe2026group12/issues/176)
+
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Created the lab report.
 * Edited the project wiki home page to keep it up with the project progress.
