@@ -1,5 +1,7 @@
 # Test Plan & Coverage
 You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy) from here.
+The milestones are available here in this [milestones page](https://github.com/bounswe/bounswe2025group9/milestones).
+
 
 # Individual Contributions
 
