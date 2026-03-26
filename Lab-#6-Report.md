@@ -9,10 +9,7 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Defined user acceptance criteria for all 6 milestones                                                                                                         
 * Mapped scenario coverage to acceptance criteria 
 * Worked with the team to put together and complete the Test Plan & Coverage wiki page [Test and Coverage Strategy](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy)                                                                                                                
-* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138) 
-* Created test-related issues for Milestones 1–3: [#174](https://github.com/bounswe/bounswe2026group12/issues/174),                                             
-  [#175](https://github.com/bounswe/bounswe2026group12/issues/175), [#177](https://github.com/bounswe/bounswe2026group12/issues/177),                             
-  [#178](https://github.com/bounswe/bounswe2026group12/issues/178)    
+* Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138)   
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
 
@@ -55,3 +52,4 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Contributed to the testing strategy part of the [Test and Coverage Strategy] wiki page. [#138](https://github.com/bounswe/bounswe2026group12/issues/138)
 * Created the [Milestone 1](https://github.com/bounswe/bounswe2026group12/milestone/1), [Milestone 2](https://github.com/bounswe/bounswe2026group12/milestone/2), [Milestone 3](https://github.com/bounswe/bounswe2026group12/milestone/3) and the [MVP](https://github.com/bounswe/bounswe2026group12/milestone/4). [#138](https://github.com/bounswe/bounswe2026group12/issues/138)
 * Created some issues to the milestones like the MVP milestone [#173](https://github.com/bounswe/bounswe2026group12/issues/173)
+* Reviewed the [project roadmap](https://github.com/orgs/bounswe/projects/160) and confirmed it works properly. 
