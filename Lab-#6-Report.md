@@ -30,4 +30,4 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-* Created the milestones 1, 2 and 3 in their initial forms. 
+* Created the [Milestone 1](https://github.com/bounswe/bounswe2026group12/milestone/1), [Milestone 2](https://github.com/bounswe/bounswe2026group12/milestone/2), [Milestone 3](https://github.com/bounswe/bounswe2026group12/milestone/3) and the [MVP](https://github.com/bounswe/bounswe2026group12/milestone/4). 
