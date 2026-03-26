@@ -11,7 +11,8 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Worked with the team to put together and complete the Test Plan & Coverage wiki page [Test and Coverage Strategy](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy)                                                                                                                
 * Reviewed and closed the issue [#138](https://github.com/bounswe/bounswe2026group12/issues/138)   
 
-### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)          
+### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)  
+* Discussed with my team on our test strategy and project plan        
 * Worked on turning Milestone 1 tasks into issues and added them to Project Roadmap [#140](https://github.com/bounswe/bounswe2026group12/issues/140)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
