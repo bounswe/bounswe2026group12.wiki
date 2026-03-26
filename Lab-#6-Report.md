@@ -11,6 +11,8 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Created the lab report.
+* Edited the project wiki home page to keep it up with the project progress.
+* Reviewed the [Test Plan & Coverage Wiki Page](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy).
 
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
