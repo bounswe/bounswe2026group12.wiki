@@ -23,6 +23,8 @@ You can see the [Test Plan & Coverage Wiki page](https://github.com/bounswe/boun
 * Created the lab report.
 * Edited the project wiki home page to keep it up with the project progress.
 * Reviewed and closed the issue [#140](https://github.com/bounswe/bounswe2026group12/issues/140)
+* Reviewed and closed the issue [#142](https://github.com/bounswe/bounswe2026group12/issues/142)
+* Reviewed and closed the issue [#139](https://github.com/bounswe/bounswe2026group12/issues/139)
 * Reviewed and closed the issue [#167](https://github.com/bounswe/bounswe2026group12/issues/167)
 * Reviewed the [Test Plan & Coverage Wiki Page](https://github.com/bounswe/bounswe2026group12/wiki/Test-and-Coverage-Strategy).
 
