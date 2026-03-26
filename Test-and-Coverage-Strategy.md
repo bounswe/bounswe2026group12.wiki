@@ -78,78 +78,52 @@ Our testing coverage focuses heavily on validating that we are building "the rig
 
 #### Milestone 1: Foundation & Authentication
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-1.1 | A guest user can open the home page, browse recipes, and view recipe/story detail pages without logging in | 3.0.1, 3.1.4 |
-| UAC-1.2 | A guest user can use the search bar and see results without authentication | 3.0.1, 3.1.4 |
-| UAC-1.3 | A new user can register with email, name, and password, then log in successfully | 3.0.2 |
-| UAC-1.4 | When a guest tries to create a recipe or story, they are redirected to the login/register page | 3.1.1, 3.1.2 |
-| UAC-1.5 | After logging in, the user can access protected features (recipe creation, story creation) | 3.1.3 |
-| UAC-1.6 | A logged-in user can log out and is returned to guest state | 3.0.2 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-1.1 | A guest can browse the home page, view recipes/stories, and use the search bar without logging in | 3.0.1, 3.1.4 |
+| UAC-1.2 | A new user can register and log in; a logged-in user can log out | 3.0.2 |
+| UAC-1.3 | Guests are redirected to login/register when attempting protected actions; after auth they gain full access | 3.1.1, 3.1.2, 3.1.3 |
 
 #### Milestone 2: Core Recipe Features
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-2.1 | An authenticated user can create a recipe with title, description, ingredients (from dropdown), amounts, units, and optional video upload | 3.6.1, 3.6.2, 3.7.1, 3.7.3 |
-| UAC-2.2 | The system rejects a recipe missing required fields (title, at least one ingredient, description) | 3.6.6, 3.2.11 |
-| UAC-2.3 | Ingredient amount is validated as a positive number; invalid values are rejected | 3.2.8, 3.7.6 |
-| UAC-2.4 | A user can submit a new ingredient or unit if not found in the dropdown | 3.7.4, 3.7.5 |
-| UAC-2.5 | A published recipe is publicly visible on its detail page showing video, description, and ingredients | 3.6.7, 3.6.8 |
-| UAC-2.6 | The three-dot menu and "Edit" action only appear on the author's own recipe cards | 3.2.2, 3.2.3 |
-| UAC-2.7 | The Edit page loads pre-populated with all existing recipe data | 3.2.4 |
-| UAC-2.8 | After saving edits, the public recipe detail page immediately reflects the changes and a confirmation notification is shown | 3.2.5, 3.2.6 |
-| UAC-2.9 | The recipe author can toggle Q&A on/off for their recipe | 3.2.1 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-2.1 | An authenticated user can create a recipe with title, description, ingredients (from dropdown with amount/unit), and optional video; required fields and positive-number amounts are validated before saving | 3.6.1, 3.6.2, 3.6.6, 3.7.1, 3.7.3, 3.2.8, 3.2.11 |
+| UAC-2.2 | If an ingredient or unit is not found in the dropdown, the user can submit a new one | 3.7.4, 3.7.5 |
+| UAC-2.3 | A published recipe is publicly visible with video, description, and ingredients; the author can edit it via a pre-populated Edit page and changes are reflected immediately with a confirmation notification | 3.6.7, 3.6.8, 3.2.2, 3.2.4, 3.2.5, 3.2.6 |
+| UAC-2.4 | The Edit/three-dot menu is only visible to the recipe author; the author can toggle Q&A on/off | 3.2.1, 3.2.2, 3.2.3 |
 
 #### Milestone 3: Search & Stories
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-3.1 | The search bar is accessible from the home page | 3.3.1 |
-| UAC-3.2 | A user can select a region from the filter dropdown and see matching recipes and stories | 3.3.2, 3.3.3, 3.3.4 |
-| UAC-3.3 | Search results display title, thumbnail, and region tag for each result | 3.3.5 |
-| UAC-3.4 | Clicking a search result navigates to the corresponding recipe or story detail page | 3.3.7 |
-| UAC-3.5 | When no results match, an appropriate "No results found" message is displayed and the user can adjust the filter | 3.3.6, 3.3.8 |
-| UAC-3.6 | An authenticated user can create a story with title and body text | 3.5.1, 3.5.3 |
-| UAC-3.7 | During story creation, the user can search and select an existing recipe to link | 3.3.9, 3.5.2 |
-| UAC-3.8 | A published story is publicly visible and displays the linked recipe preview | 3.5.4, 3.5.5 |
-| UAC-3.9 | Clicking the linked recipe on a story page navigates to the recipe detail page | 3.5.6 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-3.1 | Users can search from the home page with a region filter and see results displaying title, thumbnail, and region tag; clicking a result navigates to its detail page; "No results found" is shown when appropriate | 3.3.1–3.3.8 |
+| UAC-3.2 | An authenticated user can create a story with title and body, and optionally search and link an existing recipe | 3.5.1, 3.5.2, 3.5.3, 3.3.9 |
+| UAC-3.3 | A published story is publicly visible with a linked recipe preview; clicking the linked recipe navigates to the recipe detail page | 3.5.4, 3.5.5, 3.5.6 |
 
 #### Milestone 4: Social & Interaction
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-4.1 | An authenticated user can post a question or comment on a recipe page | 3.4.1 |
-| UAC-4.2 | The recipe creator receives a notification when a new question is posted on their recipe | 3.4.2 |
-| UAC-4.3 | A user receives an in-app notification when their question gets a reply | 3.4.3 |
-| UAC-4.4 | A user can upvote or mark a reply as "Helpful" | 3.4.4 |
-| UAC-4.5 | A user can contact the recipe owner via a dedicated "Contact the Cook" button on the recipe page | 3.4.5 |
-| UAC-4.6 | A recipe author can toggle whether others can contact them through their recipes | 3.4.6 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-4.1 | An authenticated user can post questions/comments on a recipe page, and upvote or mark replies as "Helpful" | 3.4.1, 3.4.4 |
+| UAC-4.2 | The recipe creator and commenters receive in-app notifications for new questions and replies | 3.4.2, 3.4.3 |
+| UAC-4.3 | A user can contact the recipe owner via a "Contact the Cook" button; the author can toggle contact availability | 3.4.5, 3.4.6 |
 
 #### Milestone 5: Advanced Recipe Features
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-5.1 | The system suggests alternative ingredients when a user requests a substitution for an unavailable item | 3.6.10 |
-| UAC-5.2 | Substitution suggestions are categorized by type (e.g., "Flavor Match", "Texture Match") | 3.6.11 |
-| UAC-5.3 | A user can toggle between original and converted measurement units on the recipe page | 3.6.14 |
-| UAC-5.4 | Unit conversions are ingredient-specific (e.g., a cup of flour ≠ a cup of lentils by weight) | 3.6.13 |
-| UAC-5.5 | A user can check off available ingredients to isolate what needs substitution | 3.6.15 |
-| UAC-5.6 | The shopping list updates dynamically based on selected ingredient substitutes | 3.6.16 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-5.1 | The system suggests categorized alternative ingredients (e.g., "Flavor Match", "Texture Match") when a user marks an item as unavailable | 3.6.10, 3.6.11, 3.6.15 |
+| UAC-5.2 | Users can toggle between original and converted (metric/imperial) units; conversions are ingredient-specific | 3.6.12, 3.6.13, 3.6.14 |
+| UAC-5.3 | The shopping list updates dynamically based on selected ingredient substitutes | 3.6.16 |
 
 #### Milestone 6: Non-Functional Requirements & Final Polish
 
-| ID | Acceptance Criterion | Requirement |
-|----|----------------------|-------------|
-| UAC-6.1 | Font sizes are readable and color contrast meets accessibility standards | 4.1.1 |
-| UAC-6.2 | Major interactions are navigable via keyboard | 4.1.2 |
-| UAC-6.3 | The recipe edit flow uses large touch targets, clear labels, and minimal steps (elderly-friendly) | 4.1.3 |
-| UAC-6.4 | Search results load within ≤ 2 seconds under normal load | 4.2.1 |
-| UAC-6.5 | Ingredient and unit dropdowns populate within ≤ 1 second | 4.2.2 |
-| UAC-6.6 | Save/update operations complete within ≤ 2 seconds | 4.2.3 |
-| UAC-6.7 | Edit actions are enforced server-side (not only UI-level) | 4.4.1 |
-| UAC-6.8 | User-submitted ingredients and units are flagged for moderator review before becoming active | 4.4.2 |
-| UAC-6.9 | In-progress edits are preserved as draft if save fails or user navigates away, and restored on return | 4.4.3 |
+| ID | Acceptance Criterion | Requirements |
+|----|----------------------|--------------|
+| UAC-6.1 | The UI meets accessibility standards: readable fonts, sufficient contrast, keyboard navigation, and elderly-friendly edit flows with large touch targets | 4.1.1, 4.1.2, 4.1.3 |
+| UAC-6.2 | Search results load within ≤ 2s, dropdowns populate within ≤ 1s, and save/update operations complete within ≤ 2s | 4.2.1, 4.2.2, 4.2.3 |
+| UAC-6.3 | Edit actions are enforced server-side; user-submitted ingredients/units are flagged for moderation; in-progress edits are auto-saved as drafts | 4.4.1, 4.4.2, 4.4.3 |
 
 ---
 
@@ -159,16 +133,12 @@ To be considered acceptable, our MVP must successfully handle the following core
 
 | Scenario | Description | Must-Pass Acceptance Criteria |
 |----------|-------------|-------------------------------|
-| **Scenario 1** | Guest browses content, gets redirected to login when attempting to comment, then comments after auth | UAC-1.1, UAC-1.2, UAC-1.4, UAC-1.3, UAC-4.1 |
-| **Scenario 2** | Student searches for a recipe, uses unit conversion, and finds ingredient substitutions | UAC-3.1, UAC-3.2, UAC-3.4, UAC-5.3, UAC-5.4, UAC-5.1, UAC-5.2, UAC-5.6 |
-| **Scenario 3** | Young man creates a story with audio recording and links a newly created recipe | UAC-1.5, UAC-3.6, UAC-3.7, UAC-2.1, UAC-3.8 |
-| **Scenario 4** | Student watches a recipe, contacts the cook via messaging to ask about technique | UAC-1.1, UAC-1.3, UAC-2.5, UAC-4.5, UAC-4.6 |
-| **Scenario 5** | Researcher searches recipes by region filter and navigates to detail pages | UAC-3.1, UAC-3.2, UAC-3.3, UAC-3.4, UAC-3.5 |
-| **Scenario 6** | Food enthusiast searches recipes by ingredients | UAC-3.1, UAC-3.2, UAC-3.4 |
-| **Scenario 7** | Researcher browses story feed, reads a story, navigates to the linked recipe | UAC-3.8, UAC-3.9, UAC-2.5 |
-| **Scenario 8** | Elderly content creator registers, uploads a recipe video with free-text description | UAC-1.3, UAC-1.5, UAC-2.1, UAC-2.2, UAC-2.5, UAC-6.3 |
-| **Scenario 9** | Content creator edits a published recipe — adds missing ingredient, updates description | UAC-2.6, UAC-2.7, UAC-2.3, UAC-2.4, UAC-2.8, UAC-2.9 |
-| **Scenario 10** | Food enthusiast creates a story and links an existing recipe | UAC-1.5, UAC-3.6, UAC-3.7, UAC-3.8, UAC-3.9 |
+| **Scenario 1** | Guest browses content, gets redirected to login when attempting to comment, then comments after auth | UAC-1.1, UAC-1.3, UAC-1.2, UAC-4.1 |
+| **Scenario 2** | Student searches for a recipe, uses unit conversion, and finds ingredient substitutions | UAC-3.1, UAC-5.2, UAC-5.1, UAC-5.3 |
+| **Scenario 3** | Researcher searches recipes by region filter and navigates to detail pages | UAC-3.1, UAC-3.3 |
+| **Scenario 4** | Student watches a recipe, contacts the cook via messaging to ask about technique | UAC-1.1, UAC-1.2, UAC-2.3, UAC-4.3 |
+| **Scenario 5** | Elderly content creator registers, uploads a recipe video, and edits it afterwards | UAC-1.2, UAC-2.1, UAC-2.3, UAC-2.4, UAC-6.1 |
+| **Scenario 6** | Food enthusiast creates a story and links an existing recipe | UAC-1.3, UAC-3.2, UAC-3.3 |
 
 ---
 
