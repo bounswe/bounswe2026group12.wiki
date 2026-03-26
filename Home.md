@@ -48,7 +48,7 @@ Stay up-to-date with our progress:
 * [Meeting #2 Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%232-Report-%7C-18.02.2026)
 * [Meeting #3 Report | 25.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%233-Report-%7C-25.02.2026)
 * [Meeting #4 Report | 05.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%234-Report-%7C-05.03.2026)
-* [Meeting #5 Report]| 12.05.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%235-Report-%7C-12.05.2026)
+* [Meeting #5 Report | 12.05.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-%235-Report-%7C-12.05.2026)
 * [Meeting for the Team Structure and Milestone Roadmap | 15.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026)
 * [Meeting for the Design and Implementation | 05.03.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Design-and-Implementation-%7C-05.03.2026)
 * [Meeting with the Customer Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-with-Customer)
