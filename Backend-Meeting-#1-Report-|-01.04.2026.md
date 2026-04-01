@@ -1,7 +1,7 @@
 📅 **Date:** 1st April 2026  
-⏰ **Time:**  20:00
-📍 **Location:**  Google Meet
-⏳ **Duration:**  20 mins
+⏰ **Time:**  20:00  
+📍 **Location:**  Google Meet  
+⏳ **Duration:**  20 mins  
 
 Backend Team:
 * [ ] Emirhan Şimşek
