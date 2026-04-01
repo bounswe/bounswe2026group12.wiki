@@ -62,8 +62,7 @@
 
 <details open>
   <summary><b>Backend Team</b></summary>
-  * [Backend Meeting #1 Report | 01.04.2026](https://github.com/bounswe/bounswe2026group12/wiki/Backend-Meeting-%231-Report-%7C-01.04.2026)
-
+  * [Backend Meeting #1 Report | 01.04.2026](https://github.com/bounswe/bounswe2026group12/wiki/Backend-Meeting-%231-Report-%7C-01.04.2026)  
 </details>
 
 <details>
