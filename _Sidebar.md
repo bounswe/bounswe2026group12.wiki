@@ -60,7 +60,7 @@
   * [[Use Case Diagram (Final)]]
 </details>
 
-<details open>
+<details>
   <summary><b>Scenarios and Mockups</b></summary>
 
   * [[Scenario 1]]
@@ -75,7 +75,7 @@
 </details>
 
 
-<details open>
+<details>
   <summary><b>Class Diagrams</b></summary>
 
   * [[Class Diagram]]
@@ -86,7 +86,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary><b>Sequence Diagrams</b></summary>
 
   * [[Sequence Diagram]]
@@ -103,7 +103,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary><b>🛠️ Templates</b></summary>
 
   * [[About Me Template]]
