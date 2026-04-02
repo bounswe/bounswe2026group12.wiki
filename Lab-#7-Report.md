@@ -8,7 +8,7 @@
 
 ### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
 * Participated in team discussions regarding the MVP Demo Plan and role distribution
-* Revieved and closed the unintended commit to the main branch https://github.com/bounswe/bounswe2026group12/issues/181
+* Revieved and closed the unintended commit to the main branch [#181](https://github.com/bounswe/bounswe2026group12/issues/181)
 * Set up the initial repository structure                                                                                                                       
 * Configured the domain and server, and configured the SSL certificate [#195](https://github.com/bounswe/bounswe2026group12/issues/195)                                                                                                           
 
