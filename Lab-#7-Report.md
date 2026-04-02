@@ -46,7 +46,7 @@ assignees of the demo
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
 * Merged a pull request. [#193](https://github.com/bounswe/bounswe2026group12/pull/193)
 * Updated the [home](https://github.com/bounswe/bounswe2026group12/wiki) page. 
-* Looked for RAM and saved a RAM template.
+* Looked for RAM and saved a RAM template.[#197](https://github.com/bounswe/bounswe2026group12/wiki/RAM-Template)
 * Discussed the MVP Demo scenario. 
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
