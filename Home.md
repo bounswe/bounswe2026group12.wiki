@@ -1,9 +1,9 @@
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" width="300">
-</p>
-
 # 🍽️  Cross-Generational Recipe & Food Heritage Platform 🍽️ 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" width="200">
+</p>
 
 ## 👥 Who Are We?
 
