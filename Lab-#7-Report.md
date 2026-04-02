@@ -28,7 +28,9 @@
 *
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-*
+* Merged a pull request.
+* Updated the home page.
+* Looked for RAM and saved a RAM template.
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 *
