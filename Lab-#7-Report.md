@@ -7,7 +7,9 @@
 ## **Individual Contributions**
 
 ### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
-*
+* Participated in team discussions regarding the MVP Demo Plan and role distribution
+* Revieved and closed the unintended commit to the main branch https://github.com/bounswe/bounswe2026group12/issues/181
+* Set up the initial repository structure                                                                                                                       
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
 *
@@ -29,10 +31,7 @@
 * Reviewed and closed the issue [#195](https://github.com/bounswe/bounswe2026group12/issues/195)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
-*Created issues [#184](https://github.com/bounswe/bounswe2026group12/issues/184)￼, [#185](https://github.com/bounswe/bounswe2026group12/issues/185)￼, [#186](https://github.com/bounswe/bounswe2026group12/issues/186)￼, [#187](https://github.com/bounswe/bounswe2026group12/issues/187)￼, [#188](https://github.com/bounswe/bounswe2026group12/issues/188)￼, [#189](https://github.com/bounswe/bounswe2026group12/issues/189)￼, [#190](https://github.com/bounswe/bounswe2026group12/issues/190)￼, [#191](https://github.com/bounswe/bounswe2026group12/issues/191)￼, and [#194](https://github.com/bounswe/bounswe2026group12/issues/194)￼.
-*Reviewed issue [#181](https://github.com/bounswe/bounswe2026group12/issues/181)￼.
-*Reviewed and merged a pull request.
-*Started working on the issues related to the mobile app setup, protected routes, state management, auth UI flows, and public routing.
+*
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
 * Merged a pull request.
