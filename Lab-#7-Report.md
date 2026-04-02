@@ -23,7 +23,11 @@
 
 ### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)
 *
-
+* wrote the detailed demo plan: https://github.com/bounswe/bounswe2026group12/wiki/MVP-Demo-Plan
+data plan
+user scenarios
+demo plan
+assignees of the demo
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
 * Discussed ideas with my teammates on the MVP Demo Plan & roles
 * Fixed the accidental push to main [#181](https://github.com/bounswe/bounswe2026group12/issues/181)
