@@ -23,7 +23,10 @@
 *
 
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
-*
+* Discussed ideas with my teammates on the MVP Demo Plan & roles
+* Fixed the accidental push to main [#181](https://github.com/bounswe/bounswe2026group12/issues/181)
+* Created initial setup of our repository 
+* Reviewed and closed the issue [#195](https://github.com/bounswe/bounswe2026group12/issues/195)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 *
