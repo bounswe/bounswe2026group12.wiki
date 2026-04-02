@@ -24,12 +24,12 @@
 * Review mvp demo page [#198](https://github.com/bounswe/bounswe2026group12/issues/198)
 
 ### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)
-*
-* wrote the detailed demo plan: https://github.com/bounswe/bounswe2026group12/wiki/MVP-Demo-Plan
-data plan
-user scenarios
-demo plan
-assignees of the demo
+* Participated in team discussions regarding the MVP Demo Plan and role distribution
+* Authored the detailed MVP Demo Plan page
+* Prepared the data plan, user scenarios, demo flow, and assignee sections for the MVP Demo with 
+* Issue: [#198](https://github.com/bounswe/bounswe2026group12/issues/198)
+* Did this with my partner [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
+
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
 * Discussed ideas with my teammates on the MVP Demo Plan & roles
 * Fixed the accidental push to main [#181](https://github.com/bounswe/bounswe2026group12/issues/181)
