@@ -46,7 +46,7 @@
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
 * Merged a pull request. [#193](https://github.com/bounswe/bounswe2026group12/pull/193)
 * Updated the [home](https://github.com/bounswe/bounswe2026group12/wiki) page. 
-* Looked for RAM and saved a RAM template.[#197](https://github.com/bounswe/bounswe2026group12/wiki/RAM-Template)
+* Looked for RAM and saved a [RAM template]((https://github.com/bounswe/bounswe2026group12/wiki/RAM-Template)).[#197](https://github.com/bounswe/bounswe2026group12/issues/197) 
 * Discussed the MVP Demo scenario. 
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
