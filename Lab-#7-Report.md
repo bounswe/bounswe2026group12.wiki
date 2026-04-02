@@ -16,7 +16,8 @@
 *
 
 ### [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
-*
+* Created mvp demo [page](https://github.com/bounswe/bounswe2026group12/wiki/MVP-Demo-Plan)
+* Created lab report [page](https://github.com/bounswe/bounswe2026group12/wiki/Lab-%237-Report)
 
 ### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)
 *
