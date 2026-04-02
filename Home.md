@@ -98,6 +98,4 @@ https://github.com/topics/recipe-app
 
 [[About Me Template]]
 
-[[Meeting Notes Template]]
-
 [[Lab Template]]
