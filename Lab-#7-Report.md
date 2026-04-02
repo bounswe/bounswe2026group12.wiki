@@ -37,4 +37,5 @@
 * Looked for RAM and saved a RAM template.
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
-*
+* Discussed ideas with my teammates on the MVP Demo Plan & roles
+* Searched for initial design ideas for website frontend 
