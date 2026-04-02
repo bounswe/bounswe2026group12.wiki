@@ -121,6 +121,7 @@
   * [[Lab Template]]
   * [[Scenario Template]]
   * [[Issue Template]]
+  * [[RAM Template]]
 </details>
 
 ---
