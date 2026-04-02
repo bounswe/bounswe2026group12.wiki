@@ -9,11 +9,13 @@
 
 We are a group of students from the Software Engineering course at Boğaziçi University.
 Our goal is to design and implement a digital platform that preserves culinary heritage and connects generations through recipies.
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0fdf6f71-cb92-4ad0-829d-e734a55d7865" width="400">
-</p>
+
 
 ## Team Members
+
+<table>
+<tr>
+<td valign="top">
 
 * [[Ahmet Akdağ]]
 * [[Ufuk Altunbulak]]
@@ -24,6 +26,13 @@ Our goal is to design and implement a digital platform that preserves culinary h
 * [[Eren Can Özkaya]]
 * [[Emirhan Şimşek]]
 * [[Dağlar Eren Tekşen]]
+
+</td>
+<td valign="top">
+  <img src="https://github.com/user-attachments/assets/0fdf6f71-cb92-4ad0-829d-e734a55d7865" width="400">
+</td>
+</tr>
+</table>
 
 ## 🍲 What is the Project?
 
