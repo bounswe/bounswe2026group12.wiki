@@ -6,7 +6,7 @@
 <table>
 <tr>
 <td valign="top">
-  <img src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" width="900">
+  <img src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" width="1200">
 </td>
 <td valign="top">
 
