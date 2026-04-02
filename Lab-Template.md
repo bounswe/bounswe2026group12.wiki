@@ -1,7 +1,6 @@
-# **Lab [Number] Report**
+# **Lab 7 Report**
 
-**Team Communicator:** [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
-
+[MVP Demo page](https://github.com/bounswe/bounswe2026group12/wiki/MVP-Demo-Plan)
 
 ## **Individual Contributions**
 
