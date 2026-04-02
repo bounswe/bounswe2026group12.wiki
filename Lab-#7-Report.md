@@ -43,9 +43,10 @@ assignees of the demo
 * Started working on the issues related to the mobile app setup, protected routes, state management, auth UI flows, and public routing.
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-* Merged a pull request.
-* Updated the home page.
+* Merged a pull request. [#193](https://github.com/bounswe/bounswe2026group12/pull/193)
+* Updated the [home](https://github.com/bounswe/bounswe2026group12/wiki) page. 
 * Looked for RAM and saved a RAM template.
+* Discussed the MVP Demo scenario. 
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 * Discussed ideas with my teammates on the MVP Demo Plan & roles
