@@ -1,9 +1,20 @@
 
 # 🍽️  Cross-Generational Recipe & Food Heritage Platform 🍽️ 
 
-<p align="center">
+## 🍲 What is the Project?
+
+<table>
+<tr>
+<td valign="top">
   <img src="https://github.com/user-attachments/assets/07b37ad0-ee29-403b-9d31-00be513424c1" width="200">
-</p>
+</td>
+<td valign="top">
+
+The Cross-Generational Recipe & Food Heritage Platform is a collaborative web platform designed to preserve culinary traditions and connect generations through cooking knowledge. The system enables users to document family recipes, share cooking techniques through videos, and record cultural stories associated with meals. It also supports ingredient substitution suggestions and structured recipe representation. By bridging elder home cooks with younger learners, the platform aims to sustain cultural heritage while fostering community interaction and learning.
+
+</td>
+</tr>
+</table>
 
 ## 👥 Who Are We?
 
@@ -34,9 +45,7 @@ Our goal is to design and implement a digital platform that preserves culinary h
 </tr>
 </table>
 
-## 🍲 What is the Project?
 
-The Cross-Generational Recipe & Food Heritage Platform is a collaborative web platform designed to preserve culinary traditions and connect generations through cooking knowledge. The system enables users to document family recipes, share cooking techniques through videos, and record cultural stories associated with meals. It also supports ingredient substitution suggestions and structured recipe representation. By bridging elder home cooks with younger learners, the platform aims to sustain cultural heritage while fostering community interaction and learning.
 
 
 ## 📜 Documentation
