@@ -38,6 +38,7 @@
   * [[Test and Coverage Strategy]]
   * [[MVP Demo Plan]]
   * [[MVP Report]]
+  * [[RAM vm]]
 </details>
 
 <details open>
