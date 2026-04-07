@@ -251,3 +251,7 @@
 | PR #268: Feat/backend/initial setup | laternis | roboticrustacean | laternis, roboticrustacean |
 | PR #269: feat: configure media storage for recipe image and video uploads (#150) | laternis | durakahmetayberk, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
 | PR #270: Add approved lookup APIs for recipe forms | durakahmetayberk | laternis, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
+| PR #271: feat: implement recipe CRUD, edit authorization, and Q&A toggle | laternis | durakahmetayberk, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
+| PR #272: Feat/backend/custom submisson api | durakahmetayberk | laternis, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
+| PR #273: test: add unit tests for auth and recipe API endpoints | laternis | durakahmetayberk, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
+| PR #274: feat: implement search, stories, and API tests for Milestone 3 | laternis | durakahmetayberk, roboticrustacean | durakahmetayberk, laternis, roboticrustacean |
