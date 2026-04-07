@@ -25,15 +25,15 @@ Link: https://github.com/bounswe/bounswe2026group12/wiki/Class-Diagram
 - [[Link to Sequence Diagram 10]](https://github.com/bounswe/bounswe2026group12/wiki/Sequence-Diagram---10)
 
 # Scenarios and Mockups:
-Scenario1: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1
-Scenario2: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2
-Scenario3: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-3
-Scenario4: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-4
+- Scenario1: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-1
+- Scenario2: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-2
+- Scenario3: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-3
+- Scenario4: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-4
 
 # Project Plan, Communication Plan, Responsibility Assignment Matrix:
-Project Plan: https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap
-Team Plan: https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026
+- Project Plan: https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap
+- Team Plan: https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026
 
 # Pre-release Version of Software
-APK Download URL: https://expo.dev/artifacts/eas/mMeMZ14QCTqsGtJ5XYKRy.apk
-Web URL: genipe.com
+- APK Download URL: https://expo.dev/artifacts/eas/mMeMZ14QCTqsGtJ5XYKRy.apk
+- Web URL: genipe.com
