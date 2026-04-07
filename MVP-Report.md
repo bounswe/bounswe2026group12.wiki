@@ -36,4 +36,4 @@ Link: https://github.com/bounswe/bounswe2026group12/wiki/Class-Diagram
 
 # Pre-release Version of Software
 - APK Download URL: https://expo.dev/artifacts/eas/mMeMZ14QCTqsGtJ5XYKRy.apk
-- Web URL: genipe.com
+- Web URL: [genipe.app](https://genipe.app/)
