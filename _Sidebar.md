@@ -37,6 +37,7 @@
   * [[MVP Milestone - Tasks]]
   * [[Test and Coverage Strategy]]
   * [[MVP Demo Plan]]
+  * [[MVP Report]]
 </details>
 
 <details open>
