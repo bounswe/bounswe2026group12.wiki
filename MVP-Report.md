@@ -33,6 +33,7 @@ Link: https://github.com/bounswe/bounswe2026group12/wiki/Class-Diagram
 # Project Plan, Communication Plan, Responsibility Assignment Matrix:
 - Project Plan: https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap
 - Team Plan: https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026
+- RAM: https://github.com/bounswe/bounswe2026group12/wiki/RAM-vm
 
 # Pre-release Version of Software
 - APK Download URL: https://expo.dev/artifacts/eas/mMeMZ14QCTqsGtJ5XYKRy.apk
