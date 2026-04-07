@@ -62,7 +62,7 @@
   * [[Elicitation Questions]]
   * [[Initial User Scenarios]]
   * [[Use Case Diagram (Final)]]
-  * [[Communication Plan]]
+  * [[Team Organization & Project Planning]]
 </details>
 
 
