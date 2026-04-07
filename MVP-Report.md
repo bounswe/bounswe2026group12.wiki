@@ -30,9 +30,8 @@ Link: https://github.com/bounswe/bounswe2026group12/wiki/Class-Diagram
 - Scenario3: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-3
 - Scenario4: https://github.com/bounswe/bounswe2026group12/wiki/Scenario-4
 
-# Project Plan, Communication Plan, Responsibility Assignment Matrix:
-- Project Plan: https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap
-- Team Plan: https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-Structure-and-Milestone-Roadmap-%7C-15.03.2026
+# Team Organization & Project Planning, Responsibility Assignment Matrix:
+- Team Organization & Project Planning: https://github.com/bounswe/bounswe2026group12/wiki/Team-Organization-%26-Project-Planning
 - RAM: https://github.com/bounswe/bounswe2026group12/wiki/RAM-vm
 
 # Pre-release Version of Software
