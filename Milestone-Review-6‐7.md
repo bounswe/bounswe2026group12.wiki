@@ -16,8 +16,6 @@ The **Cross-Generational Recipe & Food Heritage Platform (Genipe)** MVP was deli
 
 ### Summary of Feedback and Reflections
 
-**Demo Feedback (from instructor):**
-
 The application in its current state resembles a recipe-sharing platform, but the actual vision should be a much broader **cultural sharing platform**. Recipes should not be the goal themselves — they should be a vehicle for transmitting culture.
 
 Key feedback points:
