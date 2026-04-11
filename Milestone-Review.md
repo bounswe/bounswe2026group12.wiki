@@ -438,7 +438,6 @@ Non-Code-Related:
 - [Issue #173](https://github.com/bounswe/bounswe2026group12/issues/173): MVP demo preparation & rehearsal
 
 **Pull Requests:**
-- [PR #129](https://github.com/bounswe/bounswe2026group12/pull/129): Emirhan button with Istanbul weather API (stub app)
 - Contributed to backend PRs through collaboration
 
 ---
