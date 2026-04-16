@@ -26,6 +26,8 @@
 * [Meeting for the Team MVP planning | 26.03.2026 ](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-for-the-Team-MVP-planning-%7C-26.03.2026)
 * [Meeting with Customer Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-with-Customer)
 * [Use Case Meeting Report | 28.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Use-Case-Meeting-Report-%7C-28.02.2026)
+* [Meeting with Customer after Demo Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-with-Customer-after-Demo-notes-%7C-15.04.2026)
+* [Planing for Final Milestone Meeting Report | 18.02.2026](https://github.com/bounswe/bounswe2026group12/wiki/Planing-for-Final-Milestone-Meeting-Report-%7C-18.02.2026)
 * [[All Meeting Notes]]
 
 ---
