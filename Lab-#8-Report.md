@@ -1,9 +1,9 @@
 # **Lab 8 Report**
 
-Use of Standards
-[[Use of Standards]]
+### Use of Standards
+[Use of Standards](https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards)
 
-Project Retrospective
+### Project Retrospective
 [Insert Link to the wiki page "Project Retrospective"]
 
 ## **Individual Contributions**
