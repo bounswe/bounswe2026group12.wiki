@@ -114,6 +114,36 @@ DRF can expose or generate a schema; OpenAPI lets us **document endpoints once**
 
 ---
 
+## 8. API Pagination Strategy (Cursor-based)
+
+**Standard**
+**Cursor Pagination mechanism.**
+
+**Why we chose it**
+As the lists of Recipes and Stories grow, pagination becomes mandatory. Specifically for mobile applications utilizing infinite scrolling, cursor-based pagination offers superior performance and prevents data duplication/skipping compared to traditional offset-based methods.
+
+**How it is integrated**
+
+Django REST Framework's CursorPagination is established as the default pagination class for our list viewsets.
+
+API responses include structured next and previous URL links, allowing clients to seamlessly fetch sequential data without calculating page offsets.
+
+---
+
+**9. Modern Media Formats and Optimization**
+
+**Standard**
+**Modern image compression formats like WebP or AVIF.**
+
+**Why we chose it**
+Following the multipart file uploads (mentioned in item 3), it is crucial to dictate how these files are served back to the clients. Delivering assets in WebP/AVIF formats significantly reduces payload sizes, drastically improving response times and adhering to modern web performance standards.
+
+**How it is integrated**
+
+Uploaded media files are processed (either via backend utilities like Pillow or a dedicated CDN) and converted into optimized formats.
+
+Clients receive these fast-loading formats, reducing bandwidth consumption while maintaining visual fidelity across web and mobile.
+
 ## Summary
 
 | Area | Standard / practice | Role in Genipe |
@@ -125,5 +155,9 @@ DRF can expose or generate a schema; OpenAPI lets us **document endpoints once**
 | Discoverability | Schema.org + JSON-LD | Planned for public HTML pages |
 | UX / a11y | Semantic HTML + WCAG/ARIA | Web forms and layout; RN a11y props |
 | Docs | OpenAPI | Planned API documentation |
+| Pagination | Cursor-based Pagination | Consistent, performant infinite scrolling for lists
+| Media | WebP / AVIF | Optimized asset delivery for improved load times
+
+
 
 This set is **directly tied** to how we already communicate (JSON + JWT + multipart) and where we are heading (structured data for recipes/stories, documented API surface).
