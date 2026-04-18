@@ -6,6 +6,10 @@
 ### Project Retrospective
 [Project Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
 
+### Pages Related to Revised Plan
+ * [Milestene Roadmap v2](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap-v2)
+ * [Final Milestone Tasks](https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks)
+
 ## **Individual Contributions**
 
 
