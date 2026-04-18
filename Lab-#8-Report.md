@@ -21,9 +21,9 @@
 * Joined the 16.04.2026 planning meeting that produced [Milestone-Roadmap-v2](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap-v2)                                                                                                           
 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
-* Reviewed and contributed to the https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards page, with focus on the JWT authentication section
-* Added backend scope and testing learnings to the https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective
-* Helped draft the Milestone 4 Q&A/Comments tasks in the https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks checklist
+* Reviewed and contributed to the [Use-of-Standards](https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards) page, with focus on the JWT authentication section
+* Added backend scope and testing learnings to the [Project-Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
+* Helped draft the Milestone 4 Q&A/Comments tasks in the [Final-Milestone---Tasks](https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks) checklist
 * Participated in the customer demo debrief and the 16.04.2026 roadmap planning meeting
 
 ### [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
