@@ -63,7 +63,7 @@
   [Milestone-Roadmap-v2](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap-v2) and the corresponding tasks in
   [Final-Milestone---Tasks](https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks)
 * Added DevOps/deployment retrospective notes to the [Project-Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
-* Participated in the customer demo and the 16.04.2026 roadmap planning meeting                                                                                  
+* Participated in the customer demo and the 16.04.2026 roadmap planning meeting. [#325](https://github.com/bounswe/bounswe2026group12/issues/325)                                                                                  
   
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 * Added backend testing and data model learnings to the [Project-Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
