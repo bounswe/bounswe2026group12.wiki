@@ -392,9 +392,8 @@
                                                                                
   ## 9. References                       
 
-  - [D6 Milestone Review](../wiki/D6-Milestone-Review)                                                                                                                                                          
-  - [D7 Individual Contributions](../wiki/D7-Individual-Contributions)
-  - [Responsibility Assignment Matrix](../wiki/Responsibility-Assignment-Matrix)                                                                                                                                
+  - [Milestone Review](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Review)
+  - [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group12/wiki/RAM-vm)                                                                                                                                
   - [Repository](https://github.com/bounswe/bounswe2026group12)                
   - [Deployed App](https://genipe.app)                                                                                                                                                                          
                                                                                
