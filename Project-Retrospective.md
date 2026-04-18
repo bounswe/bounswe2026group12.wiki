@@ -12,7 +12,7 @@
                                                                                                                                                                                                                 
   ## 2. Methodology                                                                                                                                                                                             
                                                                                
-  This retrospective was compiled asynchronously from four input sources:                                                                                                                                       
+  This retrospective was compiled asynchronously from five input sources:                                                                                                                                       
    
   1. **D6 Milestone Review** — project status, deliverables, testing, team process evaluation                                                                                                                   
   2. **D7 Individual Contributions** — per-member self-assessments             
