@@ -4,7 +4,7 @@
 [Use of Standards](https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards)
 
 ### Project Retrospective
-[Insert Link to the wiki page "Project Retrospective"]
+[Project Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
 
 ## **Individual Contributions**
 
