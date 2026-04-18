@@ -127,7 +127,7 @@
 - System shall support dynamic unit conversion between informal and standard units (3.6.5, 3.6.12)
 - Conversions shall be ingredient-specific (e.g., a cup of flour ≠ a cup of lentils by weight) (3.6.13)
 - Users shall be able to toggle between original and converted measurements on the recipe page (3.6.14)
-- A generic conversion API shall be exposed to clients (3.6.4) 🆕
+- A generic conversion API shall be exposed to clients (3.6.5) 🆕
 
 ### 🆕 Cultural Discovery *(new section)*
 
