@@ -17,7 +17,8 @@
   1. **D6 Milestone Review** — project status, deliverables, testing, team process evaluation                                                                                                                   
   2. **D7 Individual Contributions** — per-member self-assessments             
   3. **Responsibility Assignment Matrix (RAM)** — issue/PR assignee, reviewer, and informed data                                                                                                                
-  4. **Instructor demo feedback** — live feedback received during the MVP demo session                                                                                                                          
+  4. **Instructor demo feedback** — live feedback received during the MVP demo session   
+  5. **Team meetings after demo session and during Lab 8** - meetings where the situation is assessed, and individual feedback is discussed.                                                                                                                      
                                                                                                                                                                                                                 
   Each item is evaluated along the three dimensions required by the course: *activities*, *decisions*, and *managerial practices*, and classified as either **positive** (Went Well) or **negative/unexpected** 
   (Went Badly / Unexpected), along with its impact on the project development lifecycle.                                                                                                                        
