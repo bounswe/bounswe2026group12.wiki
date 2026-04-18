@@ -126,16 +126,12 @@
 ## Sprint Cadence
 
 | Week | Dates | Primary focus |
-
 |------|-------|---------------|
-
 | 1 | Apr 17 – 23 | Tech debt closure, Cultural Onboarding v2, Q&A foundation, realistic mock data |
-
 | 2 | Apr 24 – 30 | M4 close-out (Q&A + Messaging), Substitution + Unit Conversion, Map Discovery v1 |
-
 | 3 | May 1 – 7 | Event-Based Explore, Domain-Aware Search, Rich Filtering, NFR polish, Daily Cultural Content |
-
 | 4 | May 8 – 14 | APK testing, release build, docker-compose, integration tests, final demo rehearsal |
+
 
 ## Key Deliverable Dates
 
