@@ -47,10 +47,13 @@
 
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
+* Created the [Project Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective) page.
+* Created the [Milestone Roadmap v2](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap-v2) page.
+* Created the [Final-Milestone---Tasks](https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks) page.
 * Contributed web frontend experience and MVP usability findings to the [Project-Retrospective](https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective)
 * Helped draft the Story-Centric (D.1) and Map-Based Discovery (D.2) items in [Final-Milestone---Tasks](https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks)
 * Reviewed and contributed to the [Milestone-Roadmap-v2](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Roadmap-v2) during the 16.04.2026 planning meeting
-* Attended the customer demo and took notes on feedback relevant to the web client
+* Attended the customer demo and took notes on feedback relevant to the web client.
  
  
 
