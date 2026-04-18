@@ -36,6 +36,7 @@
   <summary><b>🛠️ Milestone Roadmap</b></summary>
 
   * [[Milestone Roadmap]]
+  * [[Milestone Roadmap v2]]
   * [[MVP Milestone - Tasks]]
   * [[Test and Coverage Strategy]]
   * [[MVP Demo Plan]]
