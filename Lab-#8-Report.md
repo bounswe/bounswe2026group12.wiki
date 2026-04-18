@@ -14,7 +14,7 @@
 
 
 ### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
-* Contributed to the https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards page — authored the sections on HTTP/REST JSON APIs and JWT bearer authentication based on the backend implementation           
+* Contributed to the [Use-of-Standarts](https://github.com/bounswe/bounswe2026group12/wiki/Use-of-Standards) page — authored the sections on HTTP/REST JSON APIs and JWT bearer authentication based on the backend implementation           
 * Participated in the 15.04.2026 customer demo and contributed backend delivery notes to the https://github.com/bounswe/bounswe2026group12/wiki/Project-Retrospective                                                                                                                                                      
 * Helped shape the DevOps / Release Artifacts items (signed APK, docker-compose.prod.yml, production deploy) in the
 https://github.com/bounswe/bounswe2026group12/wiki/Final-Milestone---Tasks checklist                                                                          
