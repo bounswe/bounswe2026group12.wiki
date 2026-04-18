@@ -169,32 +169,83 @@
                                                                                                                                                                                                                 
  ### Contribution Distribution                                                                                                                                                                                 
                                                                                                                                                                                                                 
-  | Member | Role | Notable PRs | Key Issues |                                                                                                                                                                  
-  |--------|------|-------------|------------|                                                                                                                                                                  
-  | Ahmet Akdağ | Backend + DevOps | [#268](https://github.com/bounswe/bounswe2026group12/pull/268) [#269](https://github.com/bounswe/bounswe2026group12/pull/269)                                              
-  [#271](https://github.com/bounswe/bounswe2026group12/pull/271) [#283](https://github.com/bounswe/bounswe2026group12/pull/283) [#287](https://github.com/bounswe/bounswe2026group12/pull/287) |                
-  [#148](https://github.com/bounswe/bounswe2026group12/issues/148) [#156](https://github.com/bounswe/bounswe2026group12/issues/156) [#195](https://github.com/bounswe/bounswe2026group12/issues/195) |          
-  | Eren Can Özkaya | Frontend Web | [#200](https://github.com/bounswe/bounswe2026group12/pull/200) [#201](https://github.com/bounswe/bounswe2026group12/pull/201)                                              
-  [#228](https://github.com/bounswe/bounswe2026group12/pull/228) [#288](https://github.com/bounswe/bounswe2026group12/pull/288) | [#194](https://github.com/bounswe/bounswe2026group12/issues/194)              
-  [#152](https://github.com/bounswe/bounswe2026group12/issues/152) [#170](https://github.com/bounswe/bounswe2026group12/issues/170) |
-  | Mustafa Ocak | Mobile + DevOps | [#199](https://github.com/bounswe/bounswe2026group12/pull/199) [#236](https://github.com/bounswe/bounswe2026group12/pull/236)                                              
-  [#256](https://github.com/bounswe/bounswe2026group12/pull/256) [#303](https://github.com/bounswe/bounswe2026group12/pull/303) | [#192](https://github.com/bounswe/bounswe2026group12/issues/192)              
-  [#158](https://github.com/bounswe/bounswe2026group12/issues/158) [#170](https://github.com/bounswe/bounswe2026group12/issues/170) |
-  | Mustafa Çağan İslam | Frontend Web + Integration | [#284](https://github.com/bounswe/bounswe2026group12/pull/284) [#285](https://github.com/bounswe/bounswe2026group12/pull/285)                            
-  [#286](https://github.com/bounswe/bounswe2026group12/pull/286) [#292](https://github.com/bounswe/bounswe2026group12/pull/292) | [#279](https://github.com/bounswe/bounswe2026group12/issues/279)              
-  [#282](https://github.com/bounswe/bounswe2026group12/issues/282) [#276](https://github.com/bounswe/bounswe2026group12/issues/276) |
-  | Dağlar Tekşen | Frontend Web | [#257](https://github.com/bounswe/bounswe2026group12/pull/257) [#258](https://github.com/bounswe/bounswe2026group12/pull/258)                                                
-  [#259](https://github.com/bounswe/bounswe2026group12/pull/259) [#261](https://github.com/bounswe/bounswe2026group12/pull/261) | [#152](https://github.com/bounswe/bounswe2026group12/issues/152)              
-  [#175](https://github.com/bounswe/bounswe2026group12/issues/175) |
-  | Ufuk Altunbulak | Backend | — | [#149](https://github.com/bounswe/bounswe2026group12/issues/149) [#156](https://github.com/bounswe/bounswe2026group12/issues/156)                                           
-  [#169](https://github.com/bounswe/bounswe2026group12/issues/169) |                                                                                                                                            
-  | Ahmet Ayberk Durak | Backend | [#270](https://github.com/bounswe/bounswe2026group12/pull/270) [#272](https://github.com/bounswe/bounswe2026group12/pull/272) |
-  [#143](https://github.com/bounswe/bounswe2026group12/issues/143) [#144](https://github.com/bounswe/bounswe2026group12/issues/144) [#161](https://github.com/bounswe/bounswe2026group12/issues/161) |          
-  | Emirhan Şimşek | Backend + DevOps | — | [#178](https://github.com/bounswe/bounswe2026group12/issues/178) [#180](https://github.com/bounswe/bounswe2026group12/issues/180)
-  [#157](https://github.com/bounswe/bounswe2026group12/issues/157) |                                                                                                                                            
-  | Uygar Apan | Backend | [#233](https://github.com/bounswe/bounswe2026group12/pull/233) [#235](https://github.com/bounswe/bounswe2026group12/pull/235)
-  [#242](https://github.com/bounswe/bounswe2026group12/pull/242) [#249](https://github.com/bounswe/bounswe2026group12/pull/249) [#250](https://github.com/bounswe/bounswe2026group12/pull/250) |                
-  [#149](https://github.com/bounswe/bounswe2026group12/issues/149) [#151](https://github.com/bounswe/bounswe2026group12/issues/151) [#157](https://github.com/bounswe/bounswe2026group12/issues/157) |
+  <table>                                                                                                                                                                                                       
+  <thead>                                                                                                                                                                                                       
+  <tr><th>Member</th><th>Role</th><th>Notable PRs</th><th>Key Issues</th></tr>                                                                                                                                  
+  </thead>                                                                                                                                                                                                      
+  <tbody>                                                                                                                                                                                                       
+  <tr>                                                                                                                                                                                                          
+  <td>Ahmet Akdağ</td>                                                                                                                                                                                          
+  <td>Backend + DevOps</td>              
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/268">#268</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/269">#269</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/pull/271">#271</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/283">#283</a> <a                                                           
+  href="https://github.com/bounswe/bounswe2026group12/pull/287">#287</a></td>
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/148">#148</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/156">#156</a> <a                                                
+  href="https://github.com/bounswe/bounswe2026group12/issues/195">#195</a></td>                                                                                                                                 
+  </tr>                                  
+  <tr>                                                                                                                                                                                                          
+  <td>Eren Can Özkaya</td>                                                       
+  <td>Frontend Web</td>                                                                                                                                                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/200">#200</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/201">#201</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/pull/228">#228</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/288">#288</a></td>                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/194">#194</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/152">#152</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/issues/170">#170</a></td>                                                                                                                                 
+  </tr>                                                                          
+  <tr>                                                                                                                                                                                                          
+  <td>Mustafa Ocak</td>                                                          
+  <td>Mobile + DevOps</td>               
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/199">#199</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/236">#236</a> <a                                                    
+  href="https://github.com/bounswe/bounswe2026group12/pull/256">#256</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/303">#303</a></td>                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/192">#192</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/158">#158</a> <a                                                
+  href="https://github.com/bounswe/bounswe2026group12/issues/170">#170</a></td>                                                                                                                                 
+  </tr>                                                                          
+  <tr>                                                                                                                                                                                                          
+  <td>Mustafa Çağan İslam</td>                                                   
+  <td>Frontend Web + Integration</td>    
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/284">#284</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/285">#285</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/pull/286">#286</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/292">#292</a></td>                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/279">#279</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/282">#282</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/issues/276">#276</a></td>                                                                                                                                 
+  </tr>                                                                          
+  <tr>                                                                                                                                                                                                          
+  <td>Dağlar Tekşen</td>                                                         
+  <td>Frontend Web</td>                                                                                                                                                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/257">#257</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/258">#258</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/pull/259">#259</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/261">#261</a></td>                                                         
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/152">#152</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/175">#175</a></td>
+  </tr>                                                                                                                                                                                                         
+  <tr>                                                                           
+  <td>Ufuk Altunbulak</td>                                                                                                                                                                                      
+  <td>Backend</td>                                                               
+  <td>—</td>                             
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/149">#149</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/156">#156</a> <a                                                
+  href="https://github.com/bounswe/bounswe2026group12/issues/169">#169</a></td>                                                                                                                                 
+  </tr>                                                                                                                                                                                                         
+  <tr>                                                                                                                                                                                                          
+  <td>Ahmet Ayberk Durak</td>                                                                                                                                                                                   
+  <td>Backend</td>                       
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/270">#270</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/272">#272</a></td>                                                  
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/143">#143</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/144">#144</a> <a                                                
+  href="https://github.com/bounswe/bounswe2026group12/issues/161">#161</a></td>                                                                                                                                 
+  </tr>                                                                                                                                                                                                         
+  <tr>                                                                                                                                                                                                          
+  <td>Emirhan Şimşek</td>                                                        
+  <td>Backend + DevOps</td>              
+  <td>—</td>
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/178">#178</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/180">#180</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/issues/157">#157</a></td>                                                                                                                                 
+  </tr>
+  <tr>                                                                                                                                                                                                          
+  <td>Uygar Apan</td>                                                            
+  <td>Backend</td>                       
+  <td><a href="https://github.com/bounswe/bounswe2026group12/pull/233">#233</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/235">#235</a> <a 
+  href="https://github.com/bounswe/bounswe2026group12/pull/242">#242</a> <a href="https://github.com/bounswe/bounswe2026group12/pull/249">#249</a> <a                                                           
+  href="https://github.com/bounswe/bounswe2026group12/pull/250">#250</a></td>
+  <td><a href="https://github.com/bounswe/bounswe2026group12/issues/149">#149</a> <a href="https://github.com/bounswe/bounswe2026group12/issues/151">#151</a> <a                                                
+  href="https://github.com/bounswe/bounswe2026group12/issues/157">#157</a></td>                                                                                                                                 
+  </tr>                                  
+  </tbody>                                                                                                                                                                                                      
+  </table>                   
                                                                                                                                                                                                                 
   ### RAM Observations                                                         
                                          
