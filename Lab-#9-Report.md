@@ -424,7 +424,9 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 *
 
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
-*
+* Authored TC_UI_SRCH_007 covering region-filter empty-state and result-list rendering
+* drafted the Acceptance Testing Strategy paragraphs on the three-layer structure and risk-prioritisation
+* Confirmed Lighthouse integration for the performance assertions.
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 *
