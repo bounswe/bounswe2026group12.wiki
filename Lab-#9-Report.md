@@ -87,13 +87,23 @@ Each acceptance test follows the **lecture-introduced structured test document f
 
 ### Strategy
 
-Our acceptance testing strategy is **black-box, requirements-traceable, and risk-prioritised**.
+Our acceptance testing strategy is **black-box, requirements-aware, and aligned with our GitHub development workflow**.
 
-- **Black-box.** Tests verify externally observable behaviour against the SRS, not implementation details. A test must pass against any correct implementation — not just our current code paths.
-- **Requirements-traceable.** Every acceptance test references one or more requirement IDs from `wiki/Requirements.md`. We maintain a coverage matrix in the wiki so any requirement without an associated acceptance test is visible. The MVP coverage matrix today shows 100% of M1–M3 requirements covered by at least one automated acceptance test; the final delivery target is 100% across all functional requirements and ≥ 80% across non-functional requirements (the remaining 20% — primarily cultural-fit and elderly-usability checks — are covered by manual scenario-based testing).
-- **Risk-prioritised.** Test priority maps to user impact and reversibility: data-corrupting or authorisation-bypass paths (e.g., non-author edit) are **Very High**; happy-path flows users hit every session (login, search, recipe view) are **High**; secondary flows (linked-recipe preview, region empty state) are **Medium**; cosmetic and polish (theme adaptation, animation timing) are **Low**.
-- **Automate where stable, manual where qualitative.** Functional flows are automated and gate the CI pipeline. Accessibility (4.1.1–4.1.3), cultural appropriateness (M5-02, M5-25), and elderly-friendliness (M6-03) are validated through structured manual tests with checklists, since automated tools (axe-core, Lighthouse) catch only a subset of real-world barriers.
-- **Each team member owns at least one acceptance test.** Ownership lives with the engineer who built the feature, so the test stays in sync with the implementation.
+- **Black-box.** Acceptance tests verify externally observable behaviour against the SRS, not implementation details. A test must pass against any correct implementation — not just the current code paths.
+
+- **Requirements-aware.** While we do not maintain a dedicated coverage matrix, traceability is achieved through our development process: every feature is implemented through a GitHub issue that references requirement IDs from `wiki/Requirements.md`, and the associated tests live in the same feature branch and pull request. This allows reviewers to trace a requirement → issue → implementation → tests directly through the repository history.
+
+- **Process-enforced testing.** As defined in our GitHub Conventions and merging strategy, **no feature branch is merged without tests**. Each implemented feature must include unit tests and, where applicable, API or integration tests. This ensures that all accepted functionality is test-backed before entering the main branch.
+
+- **Risk-prioritised.** Test priority maps to user impact and reversibility:
+  - Data-corrupting or authorisation-bypass paths are **Very High**
+  - Core user flows (login, search, recipe view, editing) are **High**
+  - Secondary flows (previews, empty states) are **Medium**
+  - Cosmetic and polish (theme adaptation, animation timing) are **Low**
+
+- **Automate where stable, manual where qualitative.** Functional behaviour is covered by automated tests that gate pull requests. Accessibility (4.1.1–4.1.3), cultural appropriateness (M5-02, M5-25), and elderly-friendliness (M6-03) are validated through structured manual scenario testing, since automated tools capture only a subset of real-world usability barriers.
+
+- **Test ownership follows feature ownership.** The engineer implementing a feature is responsible for writing and maintaining its tests. Because tests are reviewed and merged together with the feature code, they naturally stay in sync with the implementation over time.
 
 ### Acceptance Criteria
 
