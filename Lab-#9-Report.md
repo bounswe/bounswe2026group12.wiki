@@ -406,9 +406,6 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Status** | Pass |
 | **Notes** | When `#M5-13` story-centric pivot lands, this test will be split: one flow for recipe-as-supporting-element under a story, one for the standalone recipe view. |
 
----
-
-```md
 ## Individual Contributions
 
 > *Each entry covers three threads of work this period: (1) the member's contribution to this Lab 9 deliverable, (2) the M4 sprint work they are driving inside their sub-group, and (3) their participation in the M5 / M6 requirements review carried out within their sub-group (Backend, Frontend, DevOps).*
@@ -461,4 +458,4 @@ Below is one acceptance test per team member, written in the lecture-introduced 
   - *Lab 9:* Authored TC_UI_RECIPE_009 (anonymous recipe-detail render with embedded video), contributed the accessibility paragraph on WCAG AA + keyboard checks, and coordinated the manual-test checklist for the elderly-friendly edit flow.
   - *M4 sprint:* Picking up Frontend work items from the locked M4 backlog around interaction UI (helpful / upvote button with optimistic update) and daily cultural-content home-feed module.
   - *M5 / M6 review:* Participated in Frontend sub-group review of M5 / M6 UI requirements and helped plan resulting issues.
-```
+
