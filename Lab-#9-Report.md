@@ -1,7 +1,7 @@
 # Lab 9 Report
 
 **Project:** Cross-Generational Recipe & Food Heritage Platform
-**Group:** CMPE 451 — Group 12
+**Group:** CMPE 354 — Group 12
 **Date:** 2026-04-30
 
 ---
@@ -276,7 +276,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Name / Title** | `POST /recipes/{id}/comments` returns 403 when the recipe's `qaEnabled` flag is false |
 | **Test Priority** | High |
 | **Name of Module** | Backend — Comments / Q&A (`apps.comments`) — *upcoming, M4-01* |
-| **Designed by** | Uygar (`roboticrustacean`) |
+| **Designed by** | Uygar Apan (`roboticrustacean`) |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | N/A — feature scheduled for `#M4-01` (week 1 of M4 sprint) |
 | **Date of Execution** | N/A |
