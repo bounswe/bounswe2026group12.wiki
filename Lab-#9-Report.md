@@ -446,40 +446,33 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 ### [Ufuk Altunbulak](https://github.com/bounswe/bounswe2026group12/wiki/Ufuk-Altunbulak)
 * Authored **TC_API_REC_002** covering server-side authorisation on recipe updates.
 * Contributed the "negative testing" methodology paragraph to the Data Strategy section.
-* Reviewed the requirement-traceability matrix.
 
 ### [Uygar Apan](https://github.com/bounswe/bounswe2026group12/wiki/Uygar-Apan)
 * Created lab 9 report wiki page using the template.
 * Authored **TC_API_QA_005** designing the Q&A-toggle enforcement test ahead of `#M4-01` implementation.
-* Drafted the Acceptance Testing Strategy paragraph on requirements-traceability.
-* Built the coverage matrix entry for M4 backend work.
+* Drafted the Acceptance Testing Strategy paragraph on requirements-traceability, proof read the report completely.
+
 
 ### [Ahmet Ayberk Durak](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Ayberk-Durak)
 * Authored **TC_API_ING_003** covering the user-submitted ingredient moderation flow.
 * Drafted the section on moderation-aware test data fixtures.
-* Validated the ingredient-DB seeder against the fixture.
 
 ### [Mustafa Çağan İslam](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Çağan-İslam)
 * Authored **TC_UI_STORY_008** covering story creation with linked-recipe mini-search.
 * Contributed the "scenario-based testing" methodology paragraph.
-* Aligned the mini-search test with the upcoming `#M5-14` data-model change.
 
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
 * Authored **TC_UI_SRCH_007** covering region-filter empty-state and result-list rendering.
 * Drafted the Acceptance Testing Strategy paragraphs on the three-layer structure and risk-prioritisation.
-* Confirmed Lighthouse integration for the performance assertions.
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 * Authored **TC_UI_EDIT_006** covering the recipe-edit happy path on web.
 * Contributed the user-perspective acceptance-criteria sub-section anchored in `Initial-User-Scenarios.md`.
-* Drove the Cypress fixture conventions used across the UI tests.
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
 * Authored **TC_API_STORY_004** covering story creation with a linked recipe.
 * Contributed the "production-shape sampling" sub-section under data realism validation.
-* Verified the staging-env replay capture pipeline.
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 * Authored **TC_UI_RECIPE_009** covering the anonymous recipe-detail render and its embedded video.
 * Contributed the accessibility paragraph on WCAG AA + keyboard checks.
-* Coordinated the manual-test checklist for the elderly-friendly edit flow (`#M6-03`).
