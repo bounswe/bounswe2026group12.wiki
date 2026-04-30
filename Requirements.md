@@ -1,4 +1,4 @@
-# Requirements (Draft)
+# Requirements 
 
 # 📋 Software Requirements Specification (SRS)
 
