@@ -311,7 +311,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Link / Defect ID** | Linked to `#M4-01` |
 | **Requirement** | 3.4.1, 3.2.1 |
 | **Status** | Not yet executed (designed) |
-| **Notes** | This is one of the first tests that should run as soon as the M4-01 PR opens; it is the regression guard against silently dropping the `qaEnabled` enforcement when the comment endpoint evolves. |
+| **Notes** | Once the #M4-11 COntactability toggle is implemented this can be tested. |
 
 ---
 
