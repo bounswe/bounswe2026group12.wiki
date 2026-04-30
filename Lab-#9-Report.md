@@ -75,15 +75,24 @@ Items at risk and our mitigation:
 
 ## Acceptance Testing Strategy
 
-### How We Structure Acceptance Tests
+#### How We Structure Acceptance Tests
 
-We organise acceptance tests into three layers, each with a clear ownership boundary:
+Acceptance testing in our project emerges naturally from our GitHub-driven development and testing workflow rather than from a separate QA artifact.
 
-1. **API acceptance tests (backend layer).** Black-box tests that drive the public REST/JWT endpoints with realistic payloads and assert HTTP status, response body shape, and persisted database state. Owned by Backend, written in `pytest` using Django's `APIClient`. These map directly to functional requirements that describe server behaviour (e.g., 3.2.5, 3.7.4, 4.4.1, 4.4.2).
-2. **UI acceptance tests (web frontend layer).** Browser-driven tests that exercise the user-facing flows — recipe edit, search & filter, story creation, recipe detail view. Owned by Frontend, automated with Cypress for the web app. Map to UX-centric requirements (3.2.4, 3.3.1–3.3.7, 3.5.5, 3.6.8) and to non-functional accessibility/performance requirements (4.1.x, 4.2.x).
-3. **End-to-end scenario tests (integration layer).** Full user-journey scripts that span frontend → backend → database, covering the MVP-critical happy paths and the final-milestone composite flows (Q&A, substitution + shopping list, map → recipe, search → story). Owned jointly by Backend, Web and Mobile and gathered under issue `#QA-01`. Run nightly in CI against a seeded ephemeral environment.
+We observe three practical testing layers that correspond to team responsibilities and tooling:
 
-Each acceptance test follows the **lecture-introduced structured test document format**: a dedicated test case with ID, title, priority, module, designer, dates, description, pre-conditions, dependencies, numbered steps, test data, expected and actual results, post-conditions, automation flag, defect link, related requirement IDs, status and notes. The nine tests in section *Example Acceptance Tests* below illustrate this format applied to our project.
+- **API-level acceptance tests (backend).**  
+  Backend features are validated through black-box tests written with `pytest` and Django’s `APIClient`. These tests drive the public REST/JWT endpoints using realistic payloads and assert HTTP status codes, response structure, and database state. These tests cover functional requirements describing server behaviour.
+
+- **UI flow tests (web frontend).**  
+  User-facing flows such as recipe editing, search & filtering, story creation, and detail views are exercised through Cypress browser tests. These validate behaviour from the user’s perspective and map directly to UX-centric requirements and accessibility/performance expectations.
+
+- **Cross-layer integration through CI.**  
+  Because frontend and backend tests run together in CI and every feature PR must include tests before merge, the system is continuously validated as an integrated whole without requiring a separate, manually maintained end-to-end test suite.
+
+Each test is introduced together with the feature that implements the requirement, inside the same issue, branch, and pull request. This provides natural traceability from requirement → issue → implementation → tests through the repository history, consistent with our GitHub Conventions.
+
+Rather than maintaining formal test case documents, we rely on executable automated tests as the authoritative acceptance evidence, supplemented by manual scenario-based checks for accessibility, cultural appropriateness, and elderly usability where automation is insufficient.
 
 ### Strategy
 
