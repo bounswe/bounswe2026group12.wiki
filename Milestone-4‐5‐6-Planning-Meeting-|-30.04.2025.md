@@ -7,7 +7,7 @@
 * [x] Ufuk Altunbulak
 * [x] Ahmet Ayberk Durak
 * [x] Emirhan Şimşek
-* [x] Uygar (`roboticrustacean`)
+* [x] Uygar Apan (`roboticrustacean`)
 * [x] Eren Can Özkaya
 * [x] Mustafa Ocak
 * [x] Mustafa Çağan İslam
