@@ -89,9 +89,9 @@ Each acceptance test follows the **lecture-introduced structured test document f
 
 Our acceptance testing strategy is **black-box, requirements-aware, and aligned with our GitHub development workflow**.
 
-- **Black-box.** Acceptance tests verify externally observable behaviour against the SRS, not implementation details. A test must pass against any correct implementation — not just the current code paths.
+- **Black-box.** Acceptance tests verify externally observable behaviour against the SRS, not implementation details. A test must pass against any correct implementation and not just the current code paths.
 
-- **Requirements-aware.** While we do not maintain a dedicated coverage matrix, traceability is achieved through our development process: every feature is implemented through a GitHub issue that references requirement IDs from `wiki/Requirements.md`, and the associated tests live in the same feature branch and pull request. This allows reviewers to trace a requirement → issue → implementation → tests directly through the repository history.
+- **Requirements-aware.** Traceability is achieved through our development process: every feature is implemented through a GitHub issue that references requirement IDs from `wiki/Requirements.md`, and the associated tests live in the same feature branch and pull request. This allows reviewers to trace a requirement → issue → implementation → tests directly through the repository history.
 
 - **Process-enforced testing.** As defined in our GitHub Conventions and merging strategy, **no feature branch is merged without tests**. Each implemented feature must include unit tests and, where applicable, API or integration tests. This ensures that all accepted functionality is test-backed before entering the main branch.
 
