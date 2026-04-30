@@ -204,12 +204,12 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Construct a POST request to `/api/auth/login/` with JSON body `{"email":"alice@example.com","password":"Recipe!2026"}`. <br>2. Send the request. <br>3. Parse the response body. <br>4. Decode the `access` token using the public key and the configured algorithm (HS256). <br>5. Inspect the decoded claims. |
 | **Test Data** | `{"email":"alice@example.com","password":"Recipe!2026"}` |
 | **Expected Results** | HTTP status 200. Response body contains `access` and `refresh` string fields. Decoded `access` token contains `user_id` matching Alice's ID, an `exp` claim within the configured access-token lifetime, and a valid signature. |
-| **Actual Result** | HTTP 200; `access` and `refresh` returned; decoded `access` carried `user_id=42` and `exp = now + 60min`; signature verified. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | No state change in the DB except the `last_login` timestamp on the user record. No session created server-side (stateless JWT). |
 | **Automated** | Yes (pytest, `apps/users/tests/test_auth_endpoints.py::test_login_returns_valid_jwt`) |
 | **Link / Defect ID** | N/A (passing) |
 | **Requirement** | 3.0.2, 3.1.1 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | Negative paths (wrong password, unknown email, locked account) are covered by sibling tests in the same file. |
 
 ---
@@ -232,12 +232,12 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Authenticate as Bob (use his JWT in the `Authorization: Bearer …` header). <br>2. Send `PATCH /api/recipes/101/` with body `{"title":"Hacked Title"}`. <br>3. Read the response status and body. <br>4. Send `GET /api/recipes/101/` (anonymous). <br>5. Assert the title is unchanged. |
 | **Test Data** | `Authorization: Bearer <Bob's JWT>` ; body `{"title":"Hacked Title"}` |
 | **Expected Results** | HTTP 403 Forbidden with `{"detail":"You do not have permission to perform this action."}`. The recipe's title in the DB and on `GET /api/recipes/101/` remains `"Mercimek Çorbası"`. |
-| **Actual Result** | HTTP 403 returned; recipe title unchanged on subsequent GET. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | DB unchanged. No audit-log side effect besides the standard request log. |
 | **Automated** | Yes (pytest, `apps/recipes/tests/test_recipe_authz.py::test_non_author_cannot_patch`) |
 | **Link / Defect ID** | N/A (passing); related to `#M6-09` server-side edit enforcement audit |
 | **Requirement** | 3.2.5, 4.4.1 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | This is the IDOR-prevention test. It must remain in the suite even after `#M6-09` audit fixes; do not delete. |
 
 ---
@@ -260,7 +260,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. As Alice, `POST /api/ingredients/submit/` with `{"name":"Sumak Tozu"}`. <br>2. Assert HTTP 201 and that the response body contains `status: "pending_review"`. <br>3. As an anonymous user, `GET /api/ingredients/?search=sumak`. Expect "Sumak Tozu" to **not** appear. <br>4. As Mehmet (moderator), `GET /api/admin/ingredients/queue/`. Expect "Sumak Tozu" to appear. <br>5. As Mehmet, `POST /api/admin/ingredients/{id}/approve/`. Expect HTTP 200. <br>6. As an anonymous user, repeat step 3. Expect "Sumak Tozu" to now appear. |
 | **Test Data** | `{"name":"Sumak Tozu"}` ; moderator action body: `{}` |
 | **Expected Results** | Steps 1–5 produce the responses above. After step 6, the ingredient is publicly visible with `status='approved'`. |
-| **Actual Result** | All steps produced expected responses. Ingredient transitioned `pending_review → approved`; visibility flipped on approval. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | DB contains "Sumak Tozu" with `status='approved'`, `submitted_by=Alice`, `approved_by=Mehmet`, `approved_at` timestamp populated. |
 | **Automated** | Yes (pytest, `apps/ingredients/tests/test_user_submission.py::test_pending_then_approved_flow`) |
 | **Link / Defect ID** | N/A; foundational coverage for `#M6-10` moderation queue |
@@ -288,7 +288,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. As Alice, `POST /api/stories/` with `{"title":"Anneannemin Çorbası","body":"Köyde her cuma…","linkedRecipeId":101}`. <br>2. Assert HTTP 201 and the response body includes `id`, `title`, `body`, `linkedRecipe.id=101`, `linkedRecipe.title="Mercimek Çorbası"`. <br>3. `GET /api/stories/{new_story_id}/`; assert linked-recipe preview is present. <br>4. `GET /api/recipes/101/`; assert the response includes the new story id under `linkedStories`. <br>5. Negative case: `POST /api/stories/` with `{"body":"missing title","linkedRecipeId":101}` → expect HTTP 400. |
 | **Test Data** | Positive: `{"title":"Anneannemin Çorbası","body":"Köyde her cuma…","linkedRecipeId":101}` ; Negative: `{"body":"missing title","linkedRecipeId":101}` |
 | **Expected Results** | Step 1: HTTP 201. Steps 2–4: data and back-links as above. Step 5: HTTP 400 with `{"title":["This field is required."]}`. |
-| **Actual Result** | All assertions held. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | Story persisted with `author=Alice`, `linkedRecipeId=101`, `published_at` set. Foreign-key constraint between Story and Recipe enforced. |
 | **Automated** | Yes (pytest, `apps/stories/tests/test_story_endpoints.py::test_story_with_linked_recipe`) |
 | **Link / Defect ID** | foundational coverage for `#M6-08` referential integrity |
@@ -316,7 +316,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. As Bob, `POST /api/recipes/101/comments/` with `{"type":"question","body":"Hangi un kullandın?"}`. <br>2. Assert response. <br>3. As Alice, `PATCH /api/recipes/101/` with `{"qaEnabled":true}`. <br>4. As Bob, retry step 1. <br>5. Assert response. |
 | **Test Data** | `{"type":"question","body":"Hangi un kullandın?"}` |
 | **Expected Results** | Step 2: HTTP 403 with `{"detail":"Q&A is disabled for this recipe."}`. No comment row created. Step 5: HTTP 201 with the created comment payload. |
-| **Actual Result** | N/A (test designed; will run when `#M4-01` lands). |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | After step 5 the Comment table contains exactly one row tied to recipe 101 and author Bob. |
 | **Automated** | Yes (planned, `apps/comments/tests/test_qa_toggle.py::test_post_blocked_when_disabled`) |
 | **Link / Defect ID** | Linked to `#M4-01` |
@@ -344,7 +344,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Navigate to `/recipes/101`. Verify the three-dot menu is visible. <br>2. Click three-dot → "Edit". Expect navigation to `/recipes/101/edit`. <br>3. Assert: title input contains "Mercimek Çorbası"; description textarea contains the seeded description; 5 ingredient rows are rendered, each with the correct ingredient name in the dropdown and the correct amount + unit. <br>4. Change description from "…" to "Köy mercimeği ile yapılır.". <br>5. Change the amount of the first ingredient from `1` to `2`. <br>6. Click "Save". <br>7. Assert a success toast with text "Recipe updated" appears. <br>8. Assert navigation to `/recipes/101`. <br>9. Assert the detail page shows the new description and the new amount on the first ingredient. |
 | **Test Data** | Description: "Köy mercimeği ile yapılır." ; Ingredient 1 amount: 2 |
 | **Expected Results** | All steps render and behave as listed; the detail page shows the updated description and amount immediately after save. |
-| **Actual Result** | All assertions passed in Cypress run. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | Recipe 101's `description` and `ingredients[0].amount` updated in the DB. `updated_at` advanced. |
 | **Automated** | Yes (Cypress, `cypress/e2e/recipe_edit_flow.cy.ts`) |
 | **Link / Defect ID** | N/A |
@@ -372,7 +372,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Navigate to the home page `/`. <br>2. Click the search bar; assert the region dropdown is visible. <br>3. Select region "Antarctica" from the dropdown. <br>4. Submit the search (Enter or Search button). <br>5. Assert URL is `/search?region=Antarctica`. <br>6. Assert the empty-state component is rendered with the text "No results match this filter. Try another region." <br>7. Click "Adjust filters" affordance; assert focus returns to the region dropdown. <br>8. Select "Karadeniz". Submit. <br>9. Assert ≥ 3 result cards rendered, each with a title, a thumbnail `<img>` with non-empty `alt`, and a "Karadeniz" region tag chip. <br>10. Click the first result. <br>11. Assert navigation to `/recipes/{id}` (or `/stories/{id}`) matching the clicked card. |
 | **Test Data** | Region values: `"Antarctica"`, `"Karadeniz"` |
 | **Expected Results** | Empty-state visible at step 6; result cards meet the structural assertions at step 9; navigation succeeds at step 11. |
-| **Actual Result** | All assertions passed. |
+| **Actual Result** | Not yet executed. |
 | **Post-Condition** | No state change. |
 | **Automated** | Yes (Cypress, `cypress/e2e/search_region_filter.cy.ts`) |
 | **Link / Defect ID** | N/A |
@@ -400,7 +400,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Navigate to `/stories/new`. <br>2. Type "Anneannemin Çorbası" into the title input. <br>3. Type "Köyde her cuma akşamı…" into the body textarea. <br>4. Click "Link a recipe". Assert the mini-search modal opens. <br>5. Type "merc" in the mini-search input. Assert "Mercimek Çorbası" appears in the dropdown. <br>6. Click "Mercimek Çorbası". Assert the modal closes and a chip "Linked: Mercimek Çorbası" is shown next to the title. <br>7. Click "Publish". <br>8. Assert navigation to `/stories/{new_id}`. <br>9. Assert the linked-recipe preview card is rendered with title "Mercimek Çorbası" and a thumbnail. <br>10. Click the preview. <br>11. Assert navigation to `/recipes/101`. <br>12. Negative leg: navigate back to `/stories/new`, leave title empty, click "Publish"; assert inline validation message "Title is required." and that no navigation occurs. |
 | **Test Data** | Title: "Anneannemin Çorbası" ; Body: "Köyde her cuma akşamı…" ; Mini-search query: "merc" |
 | **Expected Results** | All steps render and behave as listed; the negative leg blocks publish with an inline message. |
-| **Actual Result** | All assertions passed. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | New story persisted with `author=Alice`, `linkedRecipeId=101`. |
 | **Automated** | Yes (Cypress, `cypress/e2e/story_create_with_link.cy.ts`) |
 | **Link / Defect ID** | N/A (passing) |
@@ -428,7 +428,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Test Steps** | 1. Navigate to `/recipes/101` with no auth cookie / token. <br>2. Assert the page renders without redirecting to `/login`. <br>3. Assert a `<video>` element is present, its `src` is non-empty, and its controls are enabled. <br>4. Assert the description block renders the expected text. <br>5. Assert the ingredient list contains 5 rows, each with name, amount, and unit. <br>6. Assert a "Linked story" preview card is rendered, titled and clickable. <br>7. Click the preview; assert navigation to `/stories/7`. <br>8. Assert the three-dot author-only menu is **not** present anywhere on the page. <br>9. Performance: assert the page's largest contentful paint is ≤ 2 s under normal load. |
 | **Test Data** | None (read-only flow). |
 | **Expected Results** | All structural assertions hold; the author-only menu is absent; LCP within budget. |
-| **Actual Result** | All assertions passed. |
+| **Actual Result** | Not yet executed |
 | **Post-Condition** | No state change. |
 | **Automated** | Yes (Cypress + Lighthouse, `cypress/e2e/recipe_detail_anon.cy.ts`) |
 | **Link / Defect ID** | N/A |
