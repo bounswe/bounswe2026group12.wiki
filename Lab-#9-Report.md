@@ -321,7 +321,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Automated** | Yes (planned, `apps/comments/tests/test_qa_toggle.py::test_post_blocked_when_disabled`) |
 | **Link / Defect ID** | Linked to `#M4-01` |
 | **Requirement** | 3.4.1, 3.2.1 |
-| **Status** | Not yet executed (designed) |
+| **Status** | Not yet executed |
 | **Notes** | Once the #M4-11 COntactability toggle is implemented this can be tested. |
 
 ---
@@ -347,9 +347,9 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Actual Result** | All assertions passed in Cypress run. |
 | **Post-Condition** | Recipe 101's `description` and `ingredients[0].amount` updated in the DB. `updated_at` advanced. |
 | **Automated** | Yes (Cypress, `cypress/e2e/recipe_edit_flow.cy.ts`) |
-| **Link / Defect ID** | N/A (passing) |
+| **Link / Defect ID** | N/A |
 | **Requirement** | 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.2.6, 4.1.3 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | A separate test (TC_UI_EDIT_006b) verifies that opening `/recipes/101/edit` while logged in as Bob produces a 403 view, complementing the API-level test TC_API_REC_002. |
 
 ---
@@ -375,9 +375,9 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Actual Result** | All assertions passed. |
 | **Post-Condition** | No state change. |
 | **Automated** | Yes (Cypress, `cypress/e2e/search_region_filter.cy.ts`) |
-| **Link / Defect ID** | N/A (passing) |
+| **Link / Defect ID** | N/A |
 | **Requirement** | 3.3.1, 3.3.2, 3.3.3, 3.3.4, 3.3.5, 3.3.6, 3.3.7, 3.3.8 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | Performance assertion (results render within 2 s, requirement 4.2.1) is covered by a separate Lighthouse-driven test in the same suite. |
 
 ---
@@ -405,7 +405,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Automated** | Yes (Cypress, `cypress/e2e/story_create_with_link.cy.ts`) |
 | **Link / Defect ID** | N/A (passing) |
 | **Requirement** | 3.5.1, 3.5.2, 3.5.3, 3.5.4, 3.5.5, 3.5.6, 3.3.9 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | The mini-search component is reused by `#M5-14` story-centric feed; this test will need an update once the data-model pivot lands. |
 
 ---
@@ -431,9 +431,9 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Actual Result** | All assertions passed. |
 | **Post-Condition** | No state change. |
 | **Automated** | Yes (Cypress + Lighthouse, `cypress/e2e/recipe_detail_anon.cy.ts`) |
-| **Link / Defect ID** | N/A (passing) |
+| **Link / Defect ID** | N/A |
 | **Requirement** | 3.0.1, 3.1.4, 3.6.8, 3.5.5, 3.5.6, 3.2.2, 4.2.1 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | When `#M5-13` story-centric pivot lands, this test will be split: one flow for recipe-as-supporting-element under a story, one for the standalone recipe view. |
 
 ## **Individual Contributions**
