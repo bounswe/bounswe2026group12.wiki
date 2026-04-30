@@ -1,7 +1,7 @@
 # Lab 9 Report
 
 **Project:** Cross-Generational Recipe & Food Heritage Platform
-**Group:** CMPE 354 — Group 12
+**Group:** CMPE 354 Group 12
 **Date:** 2026-04-30
 
 ---
@@ -27,34 +27,34 @@ The backend test suite currently contains **104 unit and integration tests** all
 
 For the final milestone we will deliver Milestones 4, 5 and 6 in full, plus the six cross-cutting tech-debt items. The detailed plan lives in `new-issues.md` (69 issues total, broken down as M4: 20, M5: 25, M6: 15, TD: 5, QA: 4) and is summarised below.
 
-**Milestone 4 — Social, Interaction & Personalization** (req 3.4.1–3.4.6 + draft D.5–D.7, D.9)
-- Notification infrastructure (FCM / APNs + in-app tray) — `#M4-00` (week-1 blocker for everything else in M4)
-- Q&A / comments backend, web UI, mobile UI — `#M4-01..03`
-- Notifications on new question and reply — `#M4-04..05`
-- Helpful / upvote backend + UI — `#M4-06..07`
-- Messaging data model, web & mobile screens, contactability toggle — `#M4-08..11`
-- Cultural onboarding profile + preference-driven personalization — `#M4-12..14`
-- Rich filter API + UI (positive/negative across culture, event, diet, ingredient) — `#M4-15..16`
-- Daily cultural content service + home-feed module — `#M4-17..18`
-- Profile navigation from cards — `#M4-19`
+**Milestone 4 Social, Interaction & Personalization** (req 3.4.1–3.4.6 + draft D.5–D.7, D.9)
+- Notification infrastructure (FCM / APNs + in-app tray) `#M4-00` (week-1 blocker for everything else in M4)
+- Q&A / comments backend, web UI, mobile UI `#M4-01..03`
+- Notifications on new question and reply `#M4-04..05`
+- Helpful / upvote backend + UI `#M4-06..07`
+- Messaging data model, web & mobile screens, contactability toggle `#M4-08..11`
+- Cultural onboarding profile + preference-driven personalization `#M4-12..14`
+- Rich filter API + UI (positive/negative across culture, event, diet, ingredient) `#M4-15..16`
+- Daily cultural content service + home-feed module `#M4-17..18`
+- Profile navigation from cards `#M4-19`
 
-**Milestone 5 — Advanced Recipe Features & Cultural Discovery** (req 3.6.4, 3.6.5, 3.6.9–3.6.16 + draft D.1–D.4, D.8)
-- Ingredient hierarchy model + culturally grounded substitution seed — `#M5-01..02`
-- Substitution suggestion API + web/mobile UI — `#M5-03..05`
-- Available-ingredient check-off + dynamic shopping list — `#M5-06..07`
-- Conversion engine + ingredient-specific density table + `/convert` API — `#M5-08..10`
-- Unit toggle UI on web and mobile — `#M5-11..12`
-- Story-centric data model and feed (the recipe→story pivot identified post-MVP) — `#M5-13..14`
-- Map discovery backend + UI + region-adaptive theming + region-specific surfacing — `#M5-15..19`
-- Event-based Explore + event-cultural filter combination + domain-aware search — `#M5-20..23`
-- Realistic mock data seed + cultural tag moderation — `#M5-24..25`
+**Milestone 5 Advanced Recipe Features & Cultural Discovery** (req 3.6.4, 3.6.5, 3.6.9–3.6.16 + draft D.1–D.4, D.8)
+- Ingredient hierarchy model + culturally grounded substitution seed `#M5-01..02`
+- Substitution suggestion API + web/mobile UI `#M5-03..05`
+- Available-ingredient check-off + dynamic shopping list `#M5-06..07`
+- Conversion engine + ingredient-specific density table + `/convert` API `#M5-08..10`
+- Unit toggle UI on web and mobile `#M5-11..12`
+- Story-centric data model and feed (the recipe→story pivot identified post-MVP) `#M5-13..14`
+- Map discovery backend + UI + region-adaptive theming + region-specific surfacing `#M5-15..19`
+- Event-based Explore + event-cultural filter combination + domain-aware search `#M5-20..23`
+- Realistic mock data seed + cultural tag moderation `#M5-24..25`
 
-**Milestone 6 — Non-Functional Requirements, Polish & Release** (req 4.1.1–4.4.3 + draft D.10)
-- Typography & contrast audit (WCAG AA), keyboard navigation, elderly-friendly edit flow — `#M6-01..03`
-- Search ≤ 2 s, dropdown ≤ 1 s, save/update ≤ 2 s — `#M6-04..06`
-- Unique IDs (UUIDv7/ULID) + recipe↔story referential integrity — `#M6-07..08`
-- Server-side edit enforcement audit + moderation queue + auto-save draft & restore — `#M6-09..11`
-- Signed APK build, production web deploy, prod compose file, release docs — `#M6-12..15`
+**Milestone 6 Non-Functional Requirements, Polish & Release** (req 4.1.1–4.4.3 + draft D.10)
+- Typography & contrast audit (WCAG AA), keyboard navigation, elderly-friendly edit flow `#M6-01..03`
+- Search ≤ 2 s, dropdown ≤ 1 s, save/update ≤ 2 s `#M6-04..06`
+- Unique IDs (UUIDv7/ULID) + recipe↔story referential integrity `#M6-07..08`
+- Server-side edit enforcement audit + moderation queue + auto-save draft & restore `#M6-09..11`
+- Signed APK build, production web deploy, prod compose file, release docs `#M6-12..15`
 
 ### Plan to Address Un-implemented Requirements
 
@@ -67,9 +67,9 @@ The plan is sequenced around three principles: **unblock dependents first**, **f
 5. **Week 4 (May 12 – May 14):** End-to-end integration test scenarios (`#QA-01`), team-wide bug bash (`#QA-02`), demo rehearsal (`#QA-03`), final report (`#QA-04`), signed APK + production deploy (`#M6-12..15`).
 
 Items at risk and our mitigation:
-- **`#M5-23` Domain-aware search** — depends on both `#M4-15` and `#M5-20`; if either is late, we ship a reduced version restricted to region+event without diet decomposition.
-- **Cultural seed accuracy (`#M5-02`, `#M5-09`)** — no Content team is staffed; backend records sources per item and arranges external review (mentor or named domain contact) before merge; uncited values are blocked at PR review.
-- **Notification infra (`#M4-00`)** — must land in week 1; if it slips, Q&A (`#M4-04`/`#M4-05`) and messaging (`#M4-10`) push notifications degrade gracefully to in-app-only and we file a known-gap entry in the final report.
+- **`#M5-23` Domain-aware search** depends on both `#M4-15` and `#M5-20`; if either is late, we ship a reduced version restricted to region+event without diet decomposition.
+- **Cultural seed accuracy (`#M5-02`, `#M5-09`)** no Content team is staffed; backend records sources per item and arranges external review (mentor or named domain contact) before merge; uncited values are blocked at PR review.
+- **Notification infra (`#M4-00`)** must land in week 1; if it slips, Q&A (`#M4-04`/`#M4-05`) and messaging (`#M4-10`) push notifications degrade gracefully to in-app-only and we file a known-gap entry in the final report.
 
 ---
 
@@ -119,7 +119,7 @@ Our acceptance testing strategy is **black-box, requirements-aware, and aligned 
 We use three classes of acceptance criteria, applied cumulatively to every test:
 
 1. **Functional criteria.** The feature performs the behaviour stated in the requirement, including its happy path, its specified validation rules, and its declared error responses. Pre-conditions, inputs, expected outputs and post-conditions are spelled out in the test. *Pass* requires the actual output to match the expected output exactly (status code, body, side effects on the database, navigated route, rendered content); any deviation is a *Fail*.
-2. **Non-functional criteria.** Where the requirement specifies a budget — search ≤ 2 s (4.2.1), dropdown ≤ 1 s (4.2.2), save ≤ 2 s (4.2.3) — the test asserts the budget under realistic load. WCAG AA contrast (4.1.1) is verified with axe-core; keyboard navigability (4.1.2) is verified with a scripted Tab-order walk.
+2. **Non-functional criteria.** Where the requirement specifies a budget for search ≤ 2 s (4.2.1), dropdown ≤ 1 s (4.2.2), save ≤ 2 s (4.2.3) the test asserts the budget under realistic load. WCAG AA contrast (4.1.1) is verified with axe-core; keyboard navigability (4.1.2) is verified with a scripted Tab-order walk.
 3. **Stakeholder / user-perspective criteria.** Acceptance from the user's perspective is anchored in the four user personas in `wiki/Initial-User-Scenarios.md`. For each major feature we name the persona it serves (e.g., *Ayşe, the elder cook* for the recipe edit flow; *Kerem, the curious student* for cultural discovery) and require the test to follow the persona's actual journey for example language, device, prior knowledge, motivation. A test that passes the functional check but contradicts the persona's journey (e.g., demanding terminology an elderly user won't recognise) is reported as a **stakeholder-criteria fail** even when the API or UI strictly conforms to the SRS.
 
 The verdict for any feature is: **functional pass ∧ non-functional pass ∧ stakeholder pass = release-ready**. Anything else feeds back to engineering with a defect ID and a clear failure class.
@@ -132,17 +132,17 @@ The verdict for any feature is: **functional pass ∧ non-functional pass ∧ st
 
 Our test data is a **layered combination of synthetic, curated, and captured data**. Each layer serves a different testing need.
 
-1. **Curated baseline seed (the canonical fixture).** A version-controlled set of stories, recipes, ingredients, units, and users that every developer and CI run starts from. Loaded by a single seeder script (`manage.py seed_canonical`) that wipes and re-populates the test database in under five seconds. This baseline is the source of truth for deterministic acceptance tests — when a test references "user_alice@example.com" or "recipe id 42", that record is guaranteed to exist with known values.
+1. **Curated baseline seed (the canonical fixture).** A version-controlled set of stories, recipes, ingredients, units, and users that every developer and CI run starts from. Loaded by a single seeder script (`manage.py seed_canonical`) that wipes and re-populates the test database in under five seconds. This baseline is the source of truth for deterministic acceptance tests when a test references "user_alice@example.com" or "recipe id 42", that record is guaranteed to exist with known values.
 2. **Synthetic volume data (for performance and edge cases).** Generated programmatically with `factory_boy` and a small custom factory layer. Covers the boundary cases the curated baseline cannot reasonably enumerate: 10 000-recipe pagination, 500-ingredient long-tail searches, edge values for ingredient amounts (0.0001, 99 999), and Unicode-heavy free-text descriptions (Turkish characters, emoji, RTL scripts). Used for non-functional tests in `#M6-04..06`.
-3. **Culturally curated content (for cultural-discovery and substitution flows).** A hand-curated dataset assembled from Turkish, Mediterranean and Balkan cuisines — substitute pairs (`#M5-02`), per-ingredient density values (`#M5-09`), event-tagged stories (`#M5-20`), regional theming references (`#M5-18`). Each entry is sourced (USDA, TürKomp, named cultural references) and reviewed before merge; uncited values are blocked at PR review. This dataset feeds both the live application seed and the acceptance tests for `#M5-01..23`.
-4. **Replayed real-user data (for resilience).** Anonymised payload captures from the MVP staging environment — mostly malformed inputs, oversize uploads, and rare client-version combinations — replayed against the API to catch regressions the curated and synthetic layers miss.
+3. **Culturally curated content (for cultural-discovery and substitution flows).** A hand-curated dataset assembled from Turkish, Mediterranean and Balkan cuisines, and substitute pairs (`#M5-02`), per-ingredient density values (`#M5-09`), event-tagged stories (`#M5-20`), regional theming references (`#M5-18`). Each entry is sourced (USDA, TürKomp, named cultural references) and reviewed before merge; uncited values are blocked at PR review. This dataset feeds both the live application seed and the acceptance tests for `#M5-01..23`.
+4. **Replayed real-user data (for resilience).** Anonymised payload captures from the MVP staging environment formostly malformed inputs, oversize uploads, and rare client-version combinations, which are replayed against the API to catch regressions the curated and synthetic layers miss.
 
 ### Synthetic vs Existing Datasets
 
 We use **both, deliberately**:
 
-- **Synthetic** for anything where realism matters less than coverage and reproducibility — auth flows, validation errors, performance ceilings, pagination boundaries. Cheap to generate, deterministic, easy to vary.
-- **Existing / curated** for anything where cultural accuracy or stakeholder believability matters — recipes, stories, ingredient relationships, regional content. We do not have an off-the-shelf dataset that fits the project's cross-generational, cross-cultural scope, so the curated layer is hand-built (with sources) rather than imported.
+- **Synthetic** for anything where realism matters less than coverage and reproducibility; auth flows, validation errors, performance ceilings, pagination boundaries. Cheap to generate, deterministic, easy to vary.
+- **Existing / curated** for anything where cultural accuracy or stakeholder believability matters; recipes, stories, ingredient relationships, regional content. We do not have an off-the-shelf dataset that fits the project's cross-generational, cross-cultural scope, so the curated layer is hand-built (with sources) rather than imported.
 
 We explicitly **do not use scraped public recipe corpora** as primary test data. They tend to be culturally narrow (US-Western dominant), unsourced for ingredient densities, and risk introducing licensing complications. They are useful only as inspiration for the curated set.
 
@@ -155,7 +155,7 @@ Test data is constructed and exercised using established testing methodologies, 
 - **Scenario-based testing.** Full user journeys derived from `wiki/Initial-User-Scenarios.md` are scripted as E2E tests (`#QA-01`).
 - **Requirements-based testing.** The coverage matrix (every requirement → at least one test) drives test creation; gaps are visible.
 - **Negative testing.** Authorisation, validation, and rate-limit paths are exercised with malformed and adversarial inputs (non-author editing someone else's recipe, submitting a 0-amount ingredient, registering a duplicate email).
-- **Exploratory testing.** Once during the bug-bash session in week 4 (`#QA-02`), the entire team uses the staging environment as real users with structured charters but no fixed scripts — the best way we know to surface UX issues that scripted tests miss.
+- **Exploratory testing.** Once during the bug-bash session in week 4 (`#QA-02`), the entire team uses the staging environment as real users with structured charters but no fixed scripts, the best way we know to surface UX issues that scripted tests miss.
 
 ### Validating That Test Data Reflects Realistic Usage
 
@@ -175,14 +175,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_API_AUTH_001 — Successful login returns a valid JWT and 200 OK
+### TC_API_AUTH_001 Successful login returns a valid JWT and 200 OK
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_API_AUTH_001 |
 | **Name / Title** | Successful login returns a valid JWT and 200 OK |
 | **Test Priority** | Very High |
-| **Name of Module** | Backend — Authentication (`apps.users`) |
+| **Name of Module** | Backend - Authentication (`apps.users`) |
 | **Designed by** | Ahmet Akdağ |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Ahmet Akdağ |
@@ -203,20 +203,20 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_API_REC_002 — Non-author cannot update someone else's recipe (server-side enforcement)
+### TC_API_REC_002 Non-author cannot update someone else's recipe (server-side enforcement)
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_API_REC_002 |
 | **Name / Title** | Non-author receives 403 when attempting to update another user's recipe |
 | **Test Priority** | Very High |
-| **Name of Module** | Backend — Recipes (`apps.recipes`) |
+| **Name of Module** | Backend - Recipes (`apps.recipes`) |
 | **Designed by** | Ufuk Altunbulak |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Ufuk Altunbulak |
 | **Date of Execution** | 2026-04-30 |
 | **Description of Test** | Verify that the recipe-update endpoint enforces author-only authorisation server-side, independently of any UI restriction. A second logged-in user must be rejected when updating a recipe they do not own. |
-| **Pre-condition** | Two seeded users: Alice (`user_id=42`) — author of recipe `recipe_id=101` "Mercimek Çorbası"; Bob (`user_id=43`) — not the author. Both have valid JWTs. |
+| **Pre-condition** | Two seeded users: Alice (`user_id=42`) - author of recipe `recipe_id=101` "Mercimek Çorbası"; Bob (`user_id=43`) - not the author. Both have valid JWTs. |
 | **Dependencies** | TC_API_AUTH_001 (login flow must work to obtain Bob's token). |
 | **Test Steps** | 1. Authenticate as Bob (use his JWT in the `Authorization: Bearer …` header). <br>2. Send `PATCH /api/recipes/101/` with body `{"title":"Hacked Title"}`. <br>3. Read the response status and body. <br>4. Send `GET /api/recipes/101/` (anonymous). <br>5. Assert the title is unchanged. |
 | **Test Data** | `Authorization: Bearer <Bob's JWT>` ; body `{"title":"Hacked Title"}` |
@@ -231,14 +231,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_API_ING_003 — User-submitted ingredient is created with `pending_review` status
+### TC_API_ING_003 User-submitted ingredient is created with `pending_review` status
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_API_ING_003 |
 | **Name / Title** | New ingredient submitted by a user enters the moderation queue and is not visible in the public dropdown until approved |
 | **Test Priority** | High |
-| **Name of Module** | Backend — Ingredients (`apps.ingredients`) |
+| **Name of Module** | Backend - Ingredients (`apps.ingredients`) |
 | **Designed by** | Ahmet Ayberk Durak |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Ahmet Ayberk Durak |
@@ -259,14 +259,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_API_STORY_004 — Story creation with linked recipe persists the link and renders bidirectionally
+### TC_API_STORY_004 Story creation with linked recipe persists the link and renders bidirectionally
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_API_STORY_004 |
 | **Name / Title** | Story published with a linked recipe persists `linkedRecipeId` and is reachable from both directions |
 | **Test Priority** | High |
-| **Name of Module** | Backend — Stories (`apps.stories`) |
+| **Name of Module** | Backend - Stories (`apps.stories`) |
 | **Designed by** | Emirhan Şimşek |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Emirhan Şimşek |
@@ -287,17 +287,17 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_API_QA_005 — Comment endpoint rejects posts when author has disabled Q&A
+### TC_API_QA_005 Comment endpoint rejects posts when author has disabled Q&A
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_API_QA_005 |
 | **Name / Title** | `POST /recipes/{id}/comments` returns 403 when the recipe's `qaEnabled` flag is false |
 | **Test Priority** | High |
-| **Name of Module** | Backend — Comments / Q&A (`apps.comments`) — *upcoming, M4-01* |
-| **Designed by** | Uygar Apan (`roboticrustacean`) |
+| **Name of Module** | Backend - Comments / Q&A (`apps.comments`) - *upcoming, M4-01* |
+| **Designed by** | Uygar Apan |
 | **Date designed** | 2026-04-29 |
-| **Executed by** | N/A — feature scheduled for `#M4-01` (week 1 of M4 sprint) |
+| **Executed by** | N/A - feature scheduled for `#M4-01` (week 1 of M4 sprint) |
 | **Date of Execution** | N/A |
 | **Description of Test** | Verify the recipe-creator's Q&A toggle is enforced server-side: when `qaEnabled=false` on a recipe, any attempt by an authenticated user to POST a comment or question is rejected with HTTP 403 and an explicit reason. |
 | **Pre-condition** | Recipe `recipe_id=101` exists and its `qaEnabled` field is set to `false` by author Alice. Authenticated user Bob holds a valid JWT. The Comment model and endpoints from `#M4-01` are deployed. |
@@ -315,14 +315,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_UI_EDIT_006 — Recipe Edit Page pre-populates fields and persists changes
+### TC_UI_EDIT_006 Recipe Edit Page pre-populates fields and persists changes
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_UI_EDIT_006 |
 | **Name / Title** | Recipe author opens Edit Page, sees existing data pre-filled, makes changes, saves, sees confirmation and updated detail view |
 | **Test Priority** | Very High |
-| **Name of Module** | Frontend (Web) — Recipe Edit (`/recipes/:id/edit`) |
+| **Name of Module** | Frontend (Web) - Recipe Edit (`/recipes/:id/edit`) |
 | **Designed by** | Eren Can Özkaya |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Eren Can Özkaya |
@@ -343,14 +343,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_UI_SRCH_007 — Region filter empty-state and filter-adjustment flow
+### TC_UI_SRCH_007 Region filter empty-state and filter-adjustment flow
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_UI_SRCH_007 |
 | **Name / Title** | Search with a region that has no content shows the empty-state message and lets the user adjust and re-search |
 | **Test Priority** | High |
-| **Name of Module** | Frontend (Web) — Search & Discovery (`/search`) |
+| **Name of Module** | Frontend (Web) - Search & Discovery (`/search`) |
 | **Designed by** | Mustafa Ocak |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Mustafa Ocak |
@@ -371,14 +371,14 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_UI_STORY_008 — Create story with mini-search-selected linked recipe
+### TC_UI_STORY_008 Create story with mini-search-selected linked recipe
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_UI_STORY_008 |
 | **Name / Title** | User creates a story, finds and links one of her own recipes via the inline mini-search, publishes, and sees the linked recipe preview on the story detail page |
 | **Test Priority** | High |
-| **Name of Module** | Frontend (Web) — Story Creation (`/stories/new`) |
+| **Name of Module** | Frontend (Web) - Story Creation (`/stories/new`) |
 | **Designed by** | Mustafa Çağan İslam |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Mustafa Çağan İslam |
@@ -399,19 +399,19 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 
 ---
 
-### TC_UI_RECIPE_009 — Recipe detail page renders video, description, ingredients, and linked story
+### TC_UI_RECIPE_009 Recipe detail page renders video, description, ingredients, and linked story
 
 | Field | Value |
 |---|---|
 | **Test case ID** | TC_UI_RECIPE_009 |
 | **Name / Title** | Recipe detail page renders all required components (video player, description, ingredient list, linked-story preview) for an anonymous viewer |
 | **Test Priority** | High |
-| **Name of Module** | Frontend (Web) — Recipe Detail (`/recipes/:id`) |
+| **Name of Module** | Frontend (Web) - Recipe Detail (`/recipes/:id`) |
 | **Designed by** | Dağlar Tekşen |
 | **Date designed** | 2026-04-29 |
 | **Executed by** | Dağlar Tekşen |
 | **Date of Execution** | 2026-04-30 |
-| **Description of Test** | Verify that an anonymous (unauthenticated) visitor can open a published recipe detail page and see all the components required by 3.6.8: an embedded playable video, the free-text description, the structured ingredient list with amounts and units, and — when present — a linked-story preview. The three-dot author-only menu must **not** be visible. |
+| **Description of Test** | Verify that an anonymous (unauthenticated) visitor can open a published recipe detail page and see all the components required by 3.6.8: an embedded playable video, the free-text description, the structured ingredient list with amounts and units, and when present a linked-story preview. The three-dot author-only menu must **not** be visible. |
 | **Pre-condition** | Recipe `recipe_id=101` "Mercimek Çorbası" exists, is published, has video URL, description, 5 ingredients, and is linked from story `story_id=7`. The viewer is anonymous (cleared session). |
 | **Dependencies** | None. |
 | **Test Steps** | 1. Navigate to `/recipes/101` with no auth cookie / token. <br>2. Assert the page renders without redirecting to `/login`. <br>3. Assert a `<video>` element is present, its `src` is non-empty, and its controls are enabled. <br>4. Assert the description block renders the expected text. <br>5. Assert the ingredient list contains 5 rows, each with name, amount, and unit. <br>6. Assert a "Linked story" preview card is rendered, titled and clickable. <br>7. Click the preview; assert navigation to `/stories/7`. <br>8. Assert the three-dot author-only menu is **not** present anywhere on the page. <br>9. Performance: assert the page's largest contentful paint is ≤ 2 s under normal load. |
