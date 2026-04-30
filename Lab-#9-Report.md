@@ -265,7 +265,7 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Automated** | Yes (pytest, `apps/ingredients/tests/test_user_submission.py::test_pending_then_approved_flow`) |
 | **Link / Defect ID** | N/A; foundational coverage for `#M6-10` moderation queue |
 | **Requirement** | 3.7.4, 4.4.2 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | Same behaviour applies to user-submitted units (3.7.5); covered by a sibling test. |
 
 ---
@@ -291,9 +291,9 @@ Below is one acceptance test per team member, written in the lecture-introduced 
 | **Actual Result** | All assertions held. |
 | **Post-Condition** | Story persisted with `author=Alice`, `linkedRecipeId=101`, `published_at` set. Foreign-key constraint between Story and Recipe enforced. |
 | **Automated** | Yes (pytest, `apps/stories/tests/test_story_endpoints.py::test_story_with_linked_recipe`) |
-| **Link / Defect ID** | N/A; foundational coverage for `#M6-08` referential integrity |
+| **Link / Defect ID** | foundational coverage for `#M6-08` referential integrity |
 | **Requirement** | 3.5.1, 3.5.2, 3.5.3, 3.5.4, 3.3.9 |
-| **Status** | Pass |
+| **Status** | Not yet executed |
 | **Notes** | The bidirectional back-link in step 4 will need re-verification once `#M5-13` story-centric data model lands; the contract may flip from `linkedStories[]` on Recipe to `recipes[]` on Story. |
 
 ---
