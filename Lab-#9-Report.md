@@ -125,47 +125,58 @@ We use three classes of acceptance criteria, applied cumulatively to every test:
 The verdict for any feature is: **functional pass ∧ non-functional pass ∧ stakeholder pass = release-ready**. Anything else feeds back to engineering with a defect ID and a clear failure class.
 
 ---
-
 ## Data Strategy
 
-### How We Accumulate Test Data
+### How We Plan to Accumulate Test Data
 
-Our test data is a **layered combination of synthetic, curated, and captured data**. Each layer serves a different testing need.
+Our intended test data strategy is a **layered combination of synthetic, curated, and captured data**. Each layer is planned to serve a different testing need as the project matures beyond the current simple mock data used for endpoint validation.
 
-1. **Curated baseline seed (the canonical fixture).** A version-controlled set of stories, recipes, ingredients, units, and users that every developer and CI run starts from. Loaded by a single seeder script (`manage.py seed_canonical`) that wipes and re-populates the test database in under five seconds. This baseline is the source of truth for deterministic acceptance tests when a test references "user_alice@example.com" or "recipe id 42", that record is guaranteed to exist with known values.
-2. **Synthetic volume data (for performance and edge cases).** Generated programmatically with `factory_boy` and a small custom factory layer. Covers the boundary cases the curated baseline cannot reasonably enumerate: 10 000-recipe pagination, 500-ingredient long-tail searches, edge values for ingredient amounts (0.0001, 99 999), and Unicode-heavy free-text descriptions (Turkish characters, emoji, RTL scripts). Used for non-functional tests in `#M6-04..06`.
-3. **Culturally curated content (for cultural-discovery and substitution flows).** A hand-curated dataset assembled from Turkish, Mediterranean and Balkan cuisines, and substitute pairs (`#M5-02`), per-ingredient density values (`#M5-09`), event-tagged stories (`#M5-20`), regional theming references (`#M5-18`). Each entry is sourced (USDA, TürKomp, named cultural references) and reviewed before merge; uncited values are blocked at PR review. This dataset feeds both the live application seed and the acceptance tests for `#M5-01..23`.
-4. **Replayed real-user data (for resilience).** Anonymised payload captures from the MVP staging environment formostly malformed inputs, oversize uploads, and rare client-version combinations, which are replayed against the API to catch regressions the curated and synthetic layers miss.
+1. **Curated baseline seed (the canonical fixture).**  
+   We plan to maintain a version-controlled set of stories, recipes, ingredients, units, and users that every developer and CI run can start from. This will be loaded by a single seeder script (e.g. `manage.py seed_canonical`) that resets and re-populates the test database quickly. The goal is to make this baseline the source of truth for deterministic acceptance tests where references such as specific users or recipe IDs are guaranteed to exist with known values.
+
+2. **Synthetic volume data (for performance and edge cases).**  
+   We plan to generate larger and more varied datasets programmatically using tools such as `factory_boy` and small custom factories. This layer will target boundary cases that the curated baseline cannot realistically enumerate, such as very large pagination sets, long-tail ingredient searches, extreme numeric values, and Unicode-heavy text content. This data will be primarily used for non-functional and performance-oriented tests.
+
+3. **Culturally curated content (for cultural-discovery and substitution flows).**  
+   We plan to assemble a hand-curated dataset representing Turkish, Mediterranean, and Balkan cuisines, including ingredient substitutions, density values, event-tagged stories, and regional references. Each entry is intended to be sourced from reliable references (e.g., USDA, TürKomp, cultural publications) and reviewed before inclusion. This dataset is envisioned to feed both the application seed and acceptance tests related to cultural discovery features.
+
+4. **Replayed real-user data (for resilience).**  
+   After an MVP deployment, we plan to capture anonymised payloads from staging or production environments—especially malformed inputs, oversize uploads, and rare client-version combinations—and replay them against the API to detect regressions that curated and synthetic data might miss.
 
 ### Synthetic vs Existing Datasets
 
-We use **both, deliberately**:
+We intend to use **both synthetic and curated datasets**, each for different purposes:
 
-- **Synthetic** for anything where realism matters less than coverage and reproducibility; auth flows, validation errors, performance ceilings, pagination boundaries. Cheap to generate, deterministic, easy to vary.
-- **Existing / curated** for anything where cultural accuracy or stakeholder believability matters; recipes, stories, ingredient relationships, regional content. We do not have an off-the-shelf dataset that fits the project's cross-generational, cross-cultural scope, so the curated layer is hand-built (with sources) rather than imported.
+- **Synthetic data** will be preferred where coverage, reproducibility, and variability matter more than realism (e.g., validation errors, auth flows, pagination limits, performance ceilings).
+- **Curated datasets** will be preferred where cultural accuracy and stakeholder believability are important (e.g., recipes, stories, ingredient relationships, regional content).
 
-We explicitly **do not use scraped public recipe corpora** as primary test data. They tend to be culturally narrow (US-Western dominant), unsourced for ingredient densities, and risk introducing licensing complications. They are useful only as inspiration for the curated set.
+We do not plan to rely on scraped public recipe corpora as primary test data. Such datasets are often culturally narrow, poorly sourced for quantitative ingredient data, and may introduce licensing concerns. They may be used only as inspiration when building the curated dataset.
 
-### Methodologies
+### Planned Methodologies
 
-Test data is constructed and exercised using established testing methodologies, applied to whichever layer fits:
+As the test data layers mature, we plan to apply established testing methodologies to them:
 
-- **Equivalence partitioning.** Inputs are grouped into classes that the system should treat alike (e.g., positive integer amounts, zero, negative, non-numeric); one representative per class is used in API tests for `#3.7.6`.
-- **Boundary value analysis.** Around every numeric and length boundary (ingredient amount > 0, recipe title length, story body length, search latency budget), tests probe the value at, just below, and just above the boundary.
-- **Scenario-based testing.** Full user journeys derived from `wiki/Initial-User-Scenarios.md` are scripted as E2E tests (`#QA-01`).
-- **Requirements-based testing.** The coverage matrix (every requirement → at least one test) drives test creation; gaps are visible.
-- **Negative testing.** Authorisation, validation, and rate-limit paths are exercised with malformed and adversarial inputs (non-author editing someone else's recipe, submitting a 0-amount ingredient, registering a duplicate email).
-- **Exploratory testing.** Once during the bug-bash session in week 4 (`#QA-02`), the entire team uses the staging environment as real users with structured charters but no fixed scripts, the best way we know to surface UX issues that scripted tests miss.
+- **Equivalence partitioning.** Grouping inputs into classes treated similarly by the system and testing representatives from each class.
+- **Boundary value analysis.** Testing values at, just below, and just above defined numeric and length limits.
+- **Scenario-based testing.** Translating user journeys from `wiki/Initial-User-Scenarios.md` into end-to-end tests.
+- **Requirements-based testing.** Maintaining a coverage matrix where every requirement is mapped to at least one test.
+- **Negative testing.** Exercising authorization, validation, and rate-limiting paths using malformed or adversarial inputs.
+- **Exploratory testing.** Conducting structured bug-bash sessions where team members use the system freely to discover usability and edge-case issues not captured by scripted tests.
 
-### Validating That Test Data Reflects Realistic Usage
+### How We Plan to Validate That Test Data Reflects Realistic Usage
 
-Realism is not assumed; it is verified through three complementary checks:
+Rather than assuming realism, we plan to validate it through the following checks once richer datasets and real usage data are available:
 
-1. **Persona alignment review.** For each major test fixture, we walk through the four user scenarios in `wiki/Initial-User-Scenarios.md` and confirm the data lets each persona complete their journey. If Ayşe (elder cook) cannot find a recipe she would plausibly upload, the seed is missing a culturally relevant item and is amended.
-2. **Domain-reviewer sign-off.** Cultural-content fixtures (`#M5-02`, `#M5-09`, `#M5-24`) are reviewed by a named domain contact (project mentor or external cultural reviewer) before merge. The review note is linked from the PR; merging without sign-off is blocked.
-3. **Production-shape sampling.** Once the MVP went live, we periodically pull anonymised aggregate distributions from the production DB (recipe length, ingredient count per recipe, story-to-recipe linkage rate, search query patterns) and confirm the synthetic and curated layers produce data within the same envelopes. Where they diverge, factories are tuned so synthetic data tracks production reality.
+1. **Persona alignment review.**  
+   For each major test fixture, we plan to verify that the data allows personas defined in `wiki/Initial-User-Scenarios.md` to complete their journeys realistically. Missing culturally relevant or plausible content will be added as needed.
 
-The combined effect is that an acceptance test passing locally has a high probability of also passing against real-user data in production, and a failure surfaces a real defect rather than an artefact of unrealistic fixtures.
+2. **Domain-reviewer sign-off.**  
+   Cultural-content fixtures will be reviewed by a project mentor or external domain reviewer before inclusion. Review notes will be linked in pull requests to ensure traceability.
+
+3. **Production-shape sampling.**  
+   After MVP deployment, we plan to periodically sample anonymised aggregate distributions from the production database (e.g., recipe lengths, ingredient counts, search patterns) and tune synthetic and curated data so they statistically resemble real usage patterns.
+
+The intended outcome of this approach is that, over time, acceptance tests will increasingly reflect realistic user behaviour and surface genuine defects rather than artefacts of simplistic or unrealistic fixtures.
 
 ---
 
