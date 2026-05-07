@@ -74,6 +74,7 @@
   * [[Team Organization & Project Planning]]
   * [[Project Retrospective]]
   * [[Final Milestone - Sprint Plan]]
+  * [[Final Demo Plan]]
 </details>
 
 
