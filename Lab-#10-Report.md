@@ -24,6 +24,7 @@
 
 ### [Mustafa Ocak](https://github.com/bounswe/bounswe2026group12/wiki/Mustafa-Ocak)
 * Co-authored and reviewed final sprint plan with Eren Can [#452](https://github.com/bounswe/bounswe2026group12/issues/452)
+* Discussed and authored parts of Final Demo PLan [Link to Page](https://github.com/bounswe/bounswe2026group12/wiki/Final-Demo-Plan)
 
 ### [Eren Can Özkaya](https://github.com/bounswe/bounswe2026group12/wiki/Eren-Can-Özkaya)
 *
