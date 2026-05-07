@@ -73,6 +73,7 @@
   * [[Use Case Diagram (Final)]]
   * [[Team Organization & Project Planning]]
   * [[Project Retrospective]]
+  * [[Final Milestone - Sprint Plan]]
 </details>
 
 
