@@ -1,4 +1,4 @@
-# Final Sprint Plan — bounswe2026group12
+# Final Sprint Plan
 **Date range:** May 11–12, 2026
 **Final Milestone:** May 14, 2026
 
