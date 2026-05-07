@@ -2,6 +2,8 @@
 
 ## **Final Demo Plan**
 
+[Final Demo Plan - Wiki Page](https://github.com/bounswe/bounswe2026group12/wiki/Final-Demo-Plan)
+
 ## **Individual Contributions**
 
 ### [Ahmet Akdağ](https://github.com/bounswe/bounswe2026group12/wiki/Ahmet-Akdağ)
