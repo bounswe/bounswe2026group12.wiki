@@ -59,6 +59,7 @@
   * [[Lab #7 Report]]
   * [[Lab #8 Report]]
   * [[Lab #9 Report]]
+  * [[Lab #10 Report]]
   * [[Lab Template]]
 </details>
 
