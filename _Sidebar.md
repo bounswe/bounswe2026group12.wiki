@@ -45,6 +45,7 @@
   * [[MVP Report]]
   * [[RAM vm]]
   * [[Milestone Review]]
+  * [[Final Demo Plan]]
 </details>
 
 <details open>
@@ -74,7 +75,6 @@
   * [[Team Organization & Project Planning]]
   * [[Project Retrospective]]
   * [[Final Milestone - Sprint Plan]]
-  * [[Final Demo Plan]]
 </details>
 
 
