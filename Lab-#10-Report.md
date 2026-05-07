@@ -1,4 +1,4 @@
-# **Lab #10 Report**
+# **Lab 10 Report**
 
 ## **Final Demo Plan**
 
