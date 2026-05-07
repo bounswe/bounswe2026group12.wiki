@@ -2,7 +2,7 @@
 
 ## **Final Demo Plan**
 
-During this lab session, our team collaboratively worked on finalizing the plan for our Final Milestone Demo. We discussed the demo structure, defined user scenarios for both web and mobile platforms, outlined a presentation script with role assignments, and prepared a demo-data strategy with realistic data. The detailed plan is documented on the following wiki page:
+During this lab session, our team collaboratively worked on finalizing the plan for our Final Milestone Demo. We discussed the demo structure, defined user scenarios for both web and mobile platforms, outlined a presentation script with role assignments, and prepared a demo-data strategy with realistic data. The detailed plan is documented on the following wiki page (we are still working on improving the final demo plan):
 
 [Final Demo Plan - Wiki Page](https://github.com/bounswe/bounswe2026group12/wiki/Final-Demo-Plan)
 
