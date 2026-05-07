@@ -27,7 +27,8 @@
 *
 
 ### [Emirhan Şimşek](https://github.com/bounswe/bounswe2026group12/wiki/Emirhan-Şimşek)
-*
+* Discussed the last version of our website and app and final MVP.
+* Merged some pull requests and worked on backend issues.
 
 ### [Dağlar Eren Tekşen](https://github.com/bounswe/bounswe2026group12/wiki/Dağlar-Eren-Tekşen)
 *
