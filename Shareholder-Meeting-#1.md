@@ -9,8 +9,6 @@
 **Participants:**
 Ahmet Akdağ, Ahmet Ayberk Durak, Dağlar Tekşen, Emirhan Şimşek, Eren Can Özkaya, Mustafa Çağan İslam, Mustafa Ocak, Ufuk Altunbulak, Uygar Apan  
 
-- **Stakeholder:** Kezban
-
 ---
 
 ## Overview
