@@ -29,6 +29,9 @@
 * [Meeting with Customer after Demo Report | 15.04.2026](https://github.com/bounswe/bounswe2026group12/wiki/Meeting-with-Customer-after-Demo-notes-%7C-15.04.2026)
 * [Planing for Final Milestone Meeting Report | 16.04.2026](https://github.com/bounswe/bounswe2026group12/wiki/Planing-for-Final-Milestone-Meeting-Report-%7C-18.02.2026)
 * [Milestone 4-5-6 Planning Meeting | 30.04.2025](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-4%E2%80%905%E2%80%906-Planning-Meeting-%7C-30.04.2025)
+* [[Shareholder Meeting #1]]
+* [[Shareholder Meeting #2]]
+* [[Shareholder Meeting #3]]
 * [[All Meeting Notes]]
 
 ---
