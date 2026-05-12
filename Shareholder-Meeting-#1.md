@@ -1,6 +1,6 @@
 # Stakeholder meeting notes — Kezban (simulated)
 
-**Persona:** Kezban, 50 — home cook, housewife. Cooks for family most days, moderate smartphone comfort, prefers simple reliable flows over novelty.
+**Guest:** Kezban, 50 — home cook, housewife. Cooks for family most days, moderate smartphone comfort, prefers simple reliable flows over novelty.
 
 **Date:** 24th April 2026
 
