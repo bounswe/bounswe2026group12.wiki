@@ -1,26 +1,24 @@
 # M7 — Test & Coverage Report
 
-This page reports the test results and coverage measured for Milestone 7. All
-numbers were produced by running each layer's test suite locally against the
-M7 codebase.
+These are the Milestone 7 test results. Every number here comes from running the actual suites against the M7 codebase, not from CI logs or estimates. The commands used:
 
-- **Backend:** `coverage run --source=apps manage.py test` + `coverage report`
-- **Frontend:** `react-scripts test --coverage --watchAll=false`
-- **Mobile:** `jest --coverage`
+- Backend: `coverage run --source=apps manage.py test`, then `coverage report`
+- Frontend: `react-scripts test --coverage --watchAll=false`
+- Mobile: `jest --coverage`
 
 | Layer    | Test suites | Tests | Statement coverage |
 |----------|-------------|-------|--------------------|
-| Backend  | —           | 856   | **93%**            |
+| Backend  | n/a         | 856   | **93%**            |
 | Frontend | 100         | 846   | **85.45%**         |
-| Mobile   | 31          | 206   | **22.24%** (see note below) |
+| Mobile   | 31          | 206   | **22.24%** (read the note in section 3) |
 
-Total: **1908 automated tests passing.**
+1908 automated tests, all passing.
 
 ---
 
-## 1. Backend Coverage
+## 1. Backend coverage
 
-Django `manage.py test` with `coverage.py`, scoped to `apps/`.
+Django's own test runner (`manage.py test`) with `coverage.py`, scoped to the `apps/` package.
 
 ```
 Ran 856 tests in 212.760s — OK
@@ -44,15 +42,13 @@ Per-app highlights:
 | stories/views      | 104   | 64%   |
 | common/personalization | 127 | 94% |
 
-Lowest-covered modules: `apps/stories/views.py` (64%), `apps/notifications/signals.py`
-(79%), `seed_test_db.py` management command (0% — dev-only seeding script, not
-exercised by tests by design).
+The three weakest spots: `apps/stories/views.py` at 64%, `apps/notifications/signals.py` at 79%, and the `seed_test_db.py` management command at 0%. That last one is a dev-only seeding script, so no test exercises it on purpose.
 
 ---
 
-## 2. Frontend Coverage
+## 2. Frontend coverage
 
-Jest + React Testing Library via `react-scripts`.
+Jest plus React Testing Library, run through `react-scripts`.
 
 ```
 Test Suites: 100 passed, 100 total
@@ -73,15 +69,13 @@ Per-directory breakdown:
 | src/services            | 79.40   | 69.34    | 86.99   | 88.93   |
 | src/utils               | 98.78   | 87.32    | 100     | 100     |
 
-Lowest-covered areas: `passportService.js` (15.78% — legacy service, mostly
-superseded), recipe/story create & edit pages (~71–88%, large forms with many
-branches), `moderationService.js` (70.83%).
+What drags the average down: `passportService.js` at 15.78% (a legacy service that's mostly been superseded), the recipe and story create/edit pages in the 71-88% range (big forms, lots of branches), and `moderationService.js` at 70.83%.
 
 ---
 
-## 3. Mobile Coverage
+## 3. Mobile coverage
 
-Jest + React Native Testing Library (`jest-expo` preset).
+Jest plus React Native Testing Library, on the `jest-expo` preset.
 
 ```
 Test Suites: 31 passed, 31 total
@@ -89,13 +83,7 @@ Tests:       206 passed, 206 total
 All files:   22.24% Stmts | 19.53% Branch | 18.10% Funcs | 22.48% Lines
 ```
 
-> **Note on the headline number.** Mobile's `collectCoverageFrom` is configured
-> as `src/**/*.{ts,tsx}`, so it counts *every* screen, navigator and context —
-> including UI-only screens that are verified manually (see §4) rather than with
-> Jest. The headline 22% therefore reflects the share of the **whole** mobile
-> source tree under unit test, not the quality of the tested layers. The layers
-> that the M7 mobile test effort actually targeted — services, utils and the
-> passport/timeline components — are well covered:
+> The 22% headline number needs context. Mobile's `collectCoverageFrom` is set to `src/**/*.{ts,tsx}`, so it counts every screen, navigator and context file, including the UI-only screens we verify by hand (section 4) instead of with Jest. So 22% is the share of the *whole* mobile source tree under unit test. It is not a quality score for the parts we did test. The layers the M7 mobile effort actually targeted, the services, the utils, and the passport/timeline components, sit much higher:
 
 | Directory                 | % Stmts | % Branch | % Funcs | % Lines |
 |---------------------------|---------|----------|---------|---------|
@@ -109,17 +97,15 @@ All files:   22.24% Stmts | 19.53% Branch | 18.10% Funcs | 22.48% Lines
 | screens/tabs              | 0       | 0        | 0       | 0       |
 | navigation / context      | 0       | 0        | 0       | 0       |
 
-Mobile screens are validated through the cross-platform manual checklist in §4.
+The screens themselves are covered by the cross-platform manual checklist in section 4.
 
 ---
 
-## 4. Integration / Cross-Platform Test Results (#535)
+## 4. Integration and cross-platform results (#535)
 
-Issue **#535** ran the full integration test and is **closed**. The full stack
-was brought up with Docker Compose and verified in two parts.
+Issue #535 was the full integration test, and it is closed. We brought the whole stack up with Docker Compose and checked it in two parts.
 
-**Part A — API contract verification.** Response shapes of every endpoint group
-were compared against the frontend and mobile service files:
+Part A was the API contract. We compared the response shape of every endpoint group against the frontend and mobile service files:
 
 | Endpoint group   | Result |
 |------------------|--------|
@@ -133,30 +119,28 @@ were compared against the frontend and mobile service files:
 | Cultural content | ✅ daily, categories |
 | Lookups          | ✅ regions, ingredients, units, dietary/event tags, religions |
 
-**Part B — cross-platform E2E flows.** The same actions were performed on web
-and mobile:
+Part B was the cross-platform E2E flow. Same actions, run on web and on mobile:
 
 | Scenario      | Web | Mobile |
 |---------------|-----|--------|
-| Auth flow (register → login → refresh → logout) | ✅ | ✅ |
-| Recipe CRUD (create → publish → search → detail → edit → comment → vote) | ✅ | ✅ |
-| Story CRUD (create → link recipe → publish → search → detail → edit) | ✅ | ✅ |
-| Messaging (start thread → send → inbox → notification) | ✅ | ✅ |
+| Auth flow (register, login, refresh, logout) | ✅ | ✅ |
+| Recipe CRUD (create, publish, search, detail, edit, comment, vote) | ✅ | ✅ |
+| Story CRUD (create, link recipe, publish, search, detail, edit) | ✅ | ✅ |
+| Messaging (start thread, send, inbox, notification) | ✅ | ✅ |
 
 ---
 
-## 5. Bugs Found & Fixed During M7
+## 5. Bugs found and fixed during M7
 
 | Bug | Where | Root cause | Fix |
 |-----|-------|------------|-----|
-| Log out row showed the emoji as literal text (`\u{1F6AA}`) | Mobile — `ProfileTabScreen.tsx` | JSX attribute strings don't process escape sequences | Replaced with the raw `🚪` character |
-| Photos / media images not loading | Mobile — all media | Backend served media over `http://`; Android 9+ blocks cleartext traffic | Backend reverse-proxy headers (`SECURE_PROXY_SSL_HEADER`, `USE_X_FORWARDED_HOST`) so media URLs are emitted as `https://` |
-| "Discover by region" map crashed the app | Mobile — standalone APK | `react-native-maps` needs a Google Maps API key in the manifest; Expo Go bundles one, a standalone APK does not | Added `android.config.googleMaps.apiKey` to `app.json` and rebuilt |
-| Messages sent on web not visible on mobile | Mobile vs web | Web pointed at the production backend, mobile pointed at a local Docker backend — two different databases | Pointed the mobile build at the production backend (`EXPO_PUBLIC_API_URL=https://genipe.app`) |
-| Linked recipe/story preview showed only a placeholder letter ("R"/"S") | Mobile — `StoryDetailScreen` / `LinkedRecipePreviewCard` | Linked-recipe payload didn't include the image; card used an initial fallback | Fetch the linked recipe by id and pass its image into the preview card; fixed card thumbnail sizing |
-| Linked recipe thumbnail stretched vertically | Mobile — `LinkedRecipePreviewCard.tsx` | Thumb style set width only, no fixed height | Fixed `96×96` thumbnail with `alignSelf: 'center'` |
+| Log out row showed the emoji as literal text (`\u{1F6AA}`) | Mobile, `ProfileTabScreen.tsx` | JSX attribute strings don't process escape sequences | Used the raw `🚪` character instead |
+| Photos and media images not loading | Mobile, all media | Backend served media over `http://`; Android 9+ blocks cleartext traffic | Added reverse-proxy headers (`SECURE_PROXY_SSL_HEADER`, `USE_X_FORWARDED_HOST`) so media URLs come out as `https://` |
+| "Discover by region" map crashed the app | Mobile, standalone APK | `react-native-maps` needs a Google Maps API key in the manifest. Expo Go bundles one, a standalone APK does not | Added `android.config.googleMaps.apiKey` to `app.json` and rebuilt |
+| Messages sent on web not visible on mobile | Mobile vs web | Web pointed at the production backend, mobile pointed at a local Docker backend, so two different databases | Pointed the mobile build at production (`EXPO_PUBLIC_API_URL=https://genipe.app`) |
+| Linked recipe/story preview showed only a placeholder letter ("R"/"S") | Mobile, `StoryDetailScreen` / `LinkedRecipePreviewCard` | The linked-recipe payload had no image, so the card fell back to an initial | Fetch the linked recipe by id, pass its image into the preview card |
+| Linked recipe thumbnail stretched vertically | Mobile, `LinkedRecipePreviewCard.tsx` | Thumb style set width only, no fixed height | Fixed `96×96` thumbnail with `alignSelf: 'center'` |
 
 ---
 
-*Generated for Milestone 7. Coverage runs: backend 856 tests / 93%, frontend
-846 tests / 85.45%, mobile 206 tests / 22.24% (see §3 note).*
+*Milestone 7. Coverage runs: backend 856 tests at 93%, frontend 846 tests at 85.45%, mobile 206 tests at 22.24% (see the section 3 note).*
