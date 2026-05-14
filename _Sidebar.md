@@ -43,7 +43,7 @@
   * [[Milestone Roadmap v2]]
   * [[MVP Milestone - Tasks]]
   * [[Final Milestone - Tasks]]
-  * [[Milestone Definitions M4-9]]
+  * [[Milestone Definitions M4-9](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Definitions-M4%E2%80%90M9)]
   * [[Test and Coverage Strategy]]
   * [[MVP Demo Plan]]
   * [[MVP Report]]
