@@ -46,6 +46,8 @@
   * [[Milestone Definitions M4-9](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Definitions-M4%E2%80%90M9)]
   * [[Executive Summary for Final Milestone]]
   * [[Test and Coverage Strategy]]
+  * [[M7-Test-and-Coverage-Report]]
+  * [[Test-and-Coverage-Strategy-v2]]
   * [[MVP Demo Plan]]
   * [[MVP Report]]
   * [[RAM vm]]
