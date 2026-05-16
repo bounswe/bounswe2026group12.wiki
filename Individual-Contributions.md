@@ -3,8 +3,6 @@
 > Final Milestone, bounswe2026group12. All contributions listed below were made since the previous milestone cut-off (M5/M6 due date, **2026-05-07**) and are present in the `final-milestone` tag of 2026-05-12. Member subsections are **sorted alphabetically by surname.** Each member's lists are kept to the **Top 3 per category** strict limit defined in the deliverables spec.
 >
 > Inactive members (no merges in the window) are still listed with a single line acknowledging the lack of activity, per the format guide.
->
-> Kutay Eroğlu had no commits, PRs or issues in this window and is therefore omitted entirely.
 
 ---
 
