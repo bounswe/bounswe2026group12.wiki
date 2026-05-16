@@ -43,8 +43,10 @@
   * [[Milestone Roadmap v2]]
   * [[MVP Milestone - Tasks]]
   * [[Final Milestone - Tasks]]
-  * [[Milestone Definitions M4-9](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Definitions-M4%E2%80%90M9)]
+  * [Milestone Definitions M4-M9](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Definitions-M4%E2%80%90M9)
   * [[Executive Summary for Final Milestone]]
+  * [[Progress Based on Teamwork]]
+  * [[Individual Contributions]]
   * [[Test and Coverage Strategy]]
   * [[M7-Test-and-Coverage-Report]]
   * [[Test-and-Coverage-Strategy-v2]]
@@ -53,6 +55,7 @@
   * [[RAM vm]]
   * [[Milestone Review]]
   * [[Final Demo Plan]]
+  * [[Final Milestone - Sprint Plan]]
 </details>
 
 <details open>
@@ -81,7 +84,6 @@
   * [[Use Case Diagram (Final)]]
   * [[Team Organization & Project Planning]]
   * [[Project Retrospective]]
-  * [[Final Milestone - Sprint Plan]]
 </details>
 
 

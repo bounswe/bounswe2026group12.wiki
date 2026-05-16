@@ -104,6 +104,90 @@
 
 ---
 
+## Milestone 7: Testing & Documentation
+
+### Backend / Frontend / Mobile Test Coverage
+
+- [x]  **Backend test gap analysis + new unit tests:** Audit existing app coverage and close gaps. `[Backend]`
+- [x]  **Full backend API contract verification:** Contract assertions for every public endpoint. `[Backend]`
+- [x]  **Frontend unit-test coverage for all pages and components:** Jest + RTL for every page and reusable widget. `[Web]`
+- [x]  **Mobile Jest + React Native Testing Library setup:** Test infrastructure scaffolding. `[Mobile]`
+- [x]  **Mobile unit tests across services, utils, components, and a screen:** Broad unit-test sweep. `[Mobile]`
+- [x]  **Cross-platform E2E verification:** Full API contract + cross-platform happy-path tests. `[Backend, Web, Mobile]`
+
+### CI / Documentation
+
+- [x]  **Coverage reporting in CI pipeline:** HTML coverage artifact attached to Actions Summary. `[DevOps]`
+- [x]  **Automated test runs on every PR:** CI gating job. `[DevOps]`
+- [x]  **Test & coverage strategy wiki page:** Document the strategy and results. `[Content, Web, Backend, Mobile]`
+- [x]  **Test results report & coverage wiki page:** Publish results. `[Content]`
+
+### Cross-cutting M7 fixes
+
+- [x]  **Moderation 404 fix.** `[Backend]`
+- [x]  **Recipe substitute panel crash fix.** `[Web]`
+- [x]  **Thread read-status fix.** `[Backend, Web]`
+- [x]  **Draft save/publish fix.** `[Backend, Web, Mobile]`
+- [x]  **Server-side logout (token blacklist).** `[Backend]`
+
+---
+
+## Milestone 8: Heritage Feature Suite
+
+### Heritage Core
+
+- [x]  **Heritage Group model + API + admin:** Heritage taxonomy backend. `[Backend]`
+- [x]  **Heritage badge, Heritage page (web), Heritage screen (mobile).** `[Web, Mobile]`
+- [x]  **Heritage Map with region-centric pins, top-region centering, bottom sheet (web + mobile).** `[Web, Mobile]`
+- [x]  **HeritageJourneyStep model & API; journey section on heritage pages (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **CulturalFact model & API; "Did You Know?" cards (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **`heritage_status` + EndangeredNote model; amber badge & listing screen/page.** `[Backend, Web, Mobile]`
+- [x]  **RecipeCulturalContext model & API; "Beyond the Recipe" fields (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **IngredientRoute model & API; animated polyline map overlay (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **CulturalEvent model & API; cultural calendar screen with lunar-to-Gregorian resolution.** `[Backend, Web, Mobile]`
+
+### Ratings & Map
+
+- [x]  **Rating model & API (1–5 stars); rating UI on recipe detail and cards (web + mobile); rating notification.** `[Backend, Web, Mobile]`
+- [x]  **Zoom-to-region: recipe coordinates, region bbox, convenience endpoint, per-recipe pins, unlocated-recipe bar.** `[Backend, Web, Mobile]`
+- [x]  **Story lat/lng on model; story pins on region map (web + mobile).** `[Backend, Web, Mobile]`
+
+### Quality
+
+- [x]  **M8 mobile bug hunt (50 bugs found and filed).** `[Mobile, Backend, Web]`
+- [x]  **Heritage integration & compatibility testing.** `[Backend, Web, Mobile]`
+- [x]  **Heritage demo seed data — groups, journey steps, facts, events, cultural facts catalogue.** `[Content, Backend]`
+
+---
+
+## Milestone 9: Cultural Passport & Polish
+
+### Cultural Passport
+
+- [x]  **CulturalPassport model; GET `/api/users/:username/passport/`; passport cover with calendar-based themes.** `[Backend, Web, Mobile]`
+- [x]  **Stamp model; passport action endpoints; "I Tried This" / "Add to My Passport" / "Save to Passport" buttons.** `[Backend, Web, Mobile]`
+- [x]  **Quest model; progress tracking; quest list with progress bars and rewards (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **Passport timeline event log; chronological event feed UI (web + mobile).** `[Backend, Web, Mobile]`
+- [x]  **Embedded world map showing user's culinary journey (web + mobile).** `[Web, Mobile]`
+- [x]  **Cultures tab with culture detail panel (web + mobile).** `[Web, Mobile]`
+- [x]  **Passport level and points computation; stats bar and level badge.** `[Backend, Web, Mobile]`
+
+### Public Profile & UX
+
+- [x]  **Public user profile endpoint; `/users/:username` with own vs visitor mode; stamp collection tab.** `[Backend, Web, Mobile]`
+- [x]  **Floating cultural prompt balloon with region story modal.** `[Web]`
+- [x]  **Animated cultural highlights cards.** `[Web]`
+- [x]  **Clickable filter chip panels replacing dropdowns (`aria-pressed` toggle pills).** `[Web]`
+
+### Final Polish
+
+- [x]  **Cross-platform consistency pass.** `[Web, Mobile]`
+- [x]  **UX polish — home page redesign, calendar single-month layout, recipe-steps editor.** `[Web, Mobile]`
+- [x]  **Last-round testing on signed APK + production web.** `[Mobile, DevOps]`
+- [x]  **Mobile Google Maps API key declared in `app.json` (standalone-APK fix).** `[Mobile, DevOps]`
+
+---
+
 ## Cross-Cutting: Tech Debt & Fixes (Apr 17 – Apr 24, front-loaded)
 
 - [ ]  **Login flow reliability:** Reproduce demo failures, fix root cause, add regression tests. `[Backend, Web, Mobile]`
