@@ -314,6 +314,9 @@ curl -G http://localhost:8000/api/search/ \
 | 6 | Cultural Passport (web) — cover, stats, stamps tab | [`passport-web-stamps.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/passport-web-stamps.png) |
 | 7 | Heritage Map — 🏛 centre with radiating arrows | [`heritage-map.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/heritage-map.png) |
 | 8 | Floating chat tray (web) — expanded conversation pane | [`floating-chat-tray.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/floating-chat-tray.png) |
+| 9 | Mobile Profile screen — passport cover + stats + Stamps tab (Black Sea bronze) | [`profile-mobile.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/profile-mobile.png) |
+| 10 | Mobile Cultural Passport — Cultures tab with Black Sea | [`passport-mobile.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/passport-mobile.png) |
+| 11 | Mobile Recipe detail — Did You Know cultural fact cards | [`did-you-know-mobile.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/did-you-know-mobile.png) |
 
 ## 4.5 Utilized Standards (W3C)
 
