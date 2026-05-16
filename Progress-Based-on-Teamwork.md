@@ -302,22 +302,18 @@ curl -G http://localhost:8000/api/search/ \
 
 ### Screenshots (new or significantly modified in this milestone)
 
-> Screenshot files live under [`docs/final-milestone/screenshots/`](https://github.com/bounswe/bounswe2026group12/tree/final-milestone/docs/final-milestone/screenshots). When viewing on the wiki, they render inline; in the repository they are linked below.
+> Screenshot files live under [`docs/final-milestone/screenshots/`](https://github.com/bounswe/bounswe2026group12/tree/main/docs/final-milestone/screenshots). All web captures were taken with Playwright against the live production deploy at [https://genipe.app](https://genipe.app), viewport 1440×900, full-page mode.
 
 | # | Screen | File |
 |---|---|---|
-| 1 | Home page — region map + weekly rails + feedback bar + closing banner | `home-redesign.png` |
-| 2 | Cultural Calendar — single-month layout with lunar legend + themed detail | `calendar-single-month.png` |
-| 3 | Cultural Calendar — "Lunar / movable feasts" panel | `calendar-lunar-bucket.png` |
-| 4 | Search page — single-toggle filter pills | `search-toggle-pills.png` |
-| 5 | Recipe detail — star rating + bookmark + "I Tried This" buttons | `recipe-detail-actions.png` |
-| 6 | Cultural Passport (web) — cover, stats, stamps tab | `passport-web-stamps.png` |
-| 7 | Cultural Passport (mobile) — stamps grid + cultures + world map | `passport-mobile.png` |
-| 8 | Heritage Map — 🏛 centre with radiating arrows | `heritage-map.png` |
-| 9 | Region detail bottom sheet (mobile) | `region-detail-sheet.png` |
-| 10 | Floating chat tray (web) | `floating-chat-tray.png` |
-| 11 | Cultural Highlight detail page — Read more landing | `cultural-highlight-detail.png` |
-| 12 | Did You Know cards + ingredient migration overlay (mobile) | `did-you-know-mobile.png` |
+| 1 | Home page — region map + weekly rails + feedback bar + closing banner | [`home-redesign.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/home-redesign.png) |
+| 2 | Cultural Calendar — twelve-month grid with legend | [`calendar-full-year.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/calendar-full-year.png) |
+| 3 | Cultural Calendar — single-month layout | [`calendar-single-month.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/calendar-single-month.png) |
+| 4 | Search page — single-toggle filter pills (Vegan + Vegetarian, `aria-pressed`) | [`search-toggle-pills.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/search-toggle-pills.png) |
+| 5 | Recipe detail — star rating + bookmark + "I Tried This" buttons | [`recipe-detail-actions.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/recipe-detail-actions.png) |
+| 6 | Cultural Passport (web) — cover, stats, stamps tab | [`passport-web-stamps.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/passport-web-stamps.png) |
+| 7 | Heritage Map — 🏛 centre with radiating arrows | [`heritage-map.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/heritage-map.png) |
+| 8 | Floating chat tray (web) — expanded conversation pane | [`floating-chat-tray.png`](https://github.com/bounswe/bounswe2026group12/blob/main/docs/final-milestone/screenshots/floating-chat-tray.png) |
 
 ## 4.5 Utilized Standards (W3C)
 
