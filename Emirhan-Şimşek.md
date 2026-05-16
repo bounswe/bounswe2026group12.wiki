@@ -76,7 +76,6 @@ Backend Developer and Wiki Manager. Responsible for implementing and seeding bac
 1. **Claude (Anthropic):** Used for drafting wiki page content, reviewing API designs, and brainstorming mock data schemas. Assisted in structuring meeting notes and formatting reports.
 2. **GitHub Copilot:** Used for autocomplete assistance during backend development and test writing.
 
-**Prompts:** [Link to prompts stored in the GitHub Wiki]
 
 ---
 
