@@ -75,6 +75,8 @@ Sorted alphabetically by surname, scoped to the current milestone window only. P
 7. Individual Testing Efforts
 8. Additional Information
 
+Also see the AI usage for final milestone window: https://github.com/bounswe/bounswe2026group12/wiki/AI-Usage-%E2%80%94-Final-Milestone-Window
+
 ## 6. Final release of the software
 
 | Item | Value |
