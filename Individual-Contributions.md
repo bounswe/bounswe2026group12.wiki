@@ -335,7 +335,7 @@ Prompt log: the full session for the final-milestone window is available on requ
 
 ### Individual Testing Efforts
 
-- Web test additions inside every feature PR — net new tests at release: 810 across 92 suites. Recent representative test counts:
+- Web test additions inside every feature PR — net new tests at release: 794 across 92 suites. Recent representative test counts:
   - [#887](https://github.com/bounswe/bounswe2026group12/pull/887) calendar polish: +8 tests (single-month layout, scrollIntoView, legend, themed tints)
   - [#885](https://github.com/bounswe/bounswe2026group12/pull/885) home redesign: +30 tests (RegionContentMap, HomeRegionMapSection, HomeRail, HomeWeeklySection, FeedbackBar, HomeClosingBanner, HomePage wiring)
   - [#894](https://github.com/bounswe/bounswe2026group12/pull/894) toggle pills: +2 tests (`aria-pressed` toggle on/off)

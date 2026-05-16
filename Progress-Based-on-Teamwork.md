@@ -385,10 +385,10 @@ All three test layers can be reproduced from the repo root.
 
 > See [`docs/final-milestone/reports/RUN.md`](RUN.md) for the exact one-command invocation. The XML files are the canonical machine-readable submission; the HTML reports are the human-readable companion.
 
-**Latest verification (2026-05-12, on the `final-milestone` tag):**
-- Backend: all Django app suites pass (`apps/recipes`, `apps/stories`, `apps/users`, `apps/search`, `apps/map_discovery`, `apps/heritage`, `apps/passport`, `apps/cultural_content`, `apps/messaging`, `apps/notifications`, `apps/drafts`, `apps/feedback`, `apps/common`). Coverage report attached.
-- Web: **810 tests across 92 suites, all passing.**
-- Mobile: full Jest + RTL suite passing (added in [#726](https://github.com/bounswe/bounswe2026group12/pull/726), expanded in [#756](https://github.com/bounswe/bounswe2026group12/pull/756)).
+**Latest verification (2026-05-16, on the `final-milestone` tag):**
+- Backend: **890 tests, all passing** (`apps/recipes`, `apps/stories`, `apps/users`, `apps/search`, `apps/map_discovery`, `apps/heritage`, `apps/passport`, `apps/cultural_content`, `apps/messaging`, `apps/notifications`, `apps/drafts`, `apps/feedback`, `apps/common`). Coverage report: [`docs/final-milestone/reports/backend-coverage.xml`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/backend-coverage.xml) (Cobertura XML) + [`backend-html/index.html`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/backend-html/index.html).
+- Web: **794 tests across 92 suites, all passing.** Reports: [`web-junit.xml`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/web-junit.xml) + [`web-test-report.html`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/web-test-report.html).
+- Mobile: **202 tests across 31 suites, all passing** (Jest + RTL infra added in [#726](https://github.com/bounswe/bounswe2026group12/pull/726), expanded in [#756](https://github.com/bounswe/bounswe2026group12/pull/756)). Reports: [`mobile-junit.xml`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/mobile-junit.xml) + [`mobile-test-report.html`](https://github.com/bounswe/bounswe2026group12/blob/final-milestone/docs/final-milestone/reports/mobile-test-report.html).
 
 ### 4.6.2 New Test Evidence
 
@@ -428,7 +428,7 @@ The new suites cover the four feature families that were entirely new since M5/M
 
 **Readiness**
 
-The combined suite — backend Django tests + 810 web Jest tests + the mobile Jest/RTL suite — covers every endpoint listed in §4.3, every page/screen mounted in production, every regression bug that bit us in the bug-bash rounds (#639 web, #540 web, #691–#705 mobile), and the full Cultural Passport reward graph. CI gates every PR (#469, #477). On the tag `final-milestone`, all three layers were green. The system is ready for an Official Release.
+The combined suite — 890 backend Django tests + 794 web Jest tests + 202 mobile Jest/RTL tests (**1,886 tests total**) — covers every endpoint listed in §4.3, every page/screen mounted in production, every regression bug that bit us in the bug-bash rounds (#639 web, #540 web, #691–#705 mobile), and the full Cultural Passport reward graph. CI gates every PR (#469, #477). On the tag `final-milestone`, all three layers were green. The system is ready for an Official Release.
 
 ## 4.7 Demo Reflections & Notes
 

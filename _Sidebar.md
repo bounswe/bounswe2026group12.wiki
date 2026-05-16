@@ -42,6 +42,7 @@
   * [[Milestone Roadmap]]
   * [[Milestone Roadmap v2]]
   * [[MVP Milestone - Tasks]]
+  * [[Final Milestone Deliverables]]
   * [[Final Milestone - Tasks]]
   * [Milestone Definitions M4-M9](https://github.com/bounswe/bounswe2026group12/wiki/Milestone-Definitions-M4%E2%80%90M9)
   * [[Executive Summary for Final Milestone]]

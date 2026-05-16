@@ -16,7 +16,7 @@ Headline numbers since the previous milestone (M5/M6 cut-off, **2026-05-07**) up
 | Merged PRs into `main` | **223** |
 | Closed issues | **276** |
 | New backend tests | end-to-end + contract + heritage + passport suites (PRs #741, #744, #746, #753, plus latency budgets in #480–#482) |
-| New frontend tests | 810 web tests across 92 suites (Jest); +full RN suite added on mobile (#726, #756) |
+| New frontend tests | 794 web tests across 92 suites (Jest); 202 mobile tests across 31 suites (Jest + RTL, #726, #756) |
 | Active contributors in window | 8 (out of 10 enrolled — Kutay and Ufuk had no merges) |
 | Deployed services | Backend API, Web SPA, signed mobile APK |
 
