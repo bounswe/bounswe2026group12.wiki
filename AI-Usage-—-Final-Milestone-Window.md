@@ -39,6 +39,10 @@
 
 > Generate a contract test module that hits our public JWT auth endpoints: register, login, refresh, logout with blacklist. Assert status codes and that refresh returns a new access token. Match our existing `APITestCase` style in `apps/users/tests.py`.
 
+**Session E — CI backend test speedup (commit `1b56a2e`)**
+
+> Our Django test suite (823 tests) keeps hitting the CI 8-minute timeout. Switch to a fast password hasher under tests, use `manage.py test --parallel auto`, and make `coverage` parallel-aware so we don't lose coverage data. Bump the job timeout slightly as a safety margin. Co-authored with Claude Opus 4.7 — local run dropped from ~2m51s to ~8s.
+
 ---
 
 ## Altunbulak, Ufuk — Backend QA / Notetaker
