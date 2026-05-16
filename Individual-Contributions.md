@@ -268,7 +268,7 @@ No notable conflicts; the three PRs landed in sequence on clean rebases.
 
 ### AI Transparency & Documentation
 
-_Member to fill in based on personal use._
+Used Cursor for documentation related issues (for speed purposes) and in large code reviews.
 
 ### Individual Testing Efforts
 
