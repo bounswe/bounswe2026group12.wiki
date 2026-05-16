@@ -349,7 +349,6 @@ Web Q&A during the live demo. Prepared the demo plan (`docs/final-milestone/demo
 ---
 
 ## Şimşek, Emirhan (Backend / Mock Data, Timekeeper)
-## Emirhan Şimşek (Backend)
 
 **1. Responsibilities**
 
